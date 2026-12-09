@@ -1,0 +1,5623 @@
+{
+  "readings": [
+    {
+      "record_id": "finqa-train-110-swap-original-r0-A",
+      "item_id": "finqa-train:110",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.76",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "a723273b811e06d86571bd2dbde4f464781aeffca9cf152a7c0f0390a980d339",
+      "response_sha256": "a2a5c3486d04d7addc737997482a327dfc0dcef32200090f6e3e9558ecd5d013"
+    },
+    {
+      "record_id": "finqa-train-110-swap-original-r1-A",
+      "item_id": "finqa-train:110",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.74",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "a723273b811e06d86571bd2dbde4f464781aeffca9cf152a7c0f0390a980d339",
+      "response_sha256": "b3efc8b3ad638d1d6c2c5d5a539c21a5674a5272da039210d260bc0841b00aa8"
+    },
+    {
+      "record_id": "finqa-train-110-swap-original-r0-B",
+      "item_id": "finqa-train:110",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.42",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "6672582fc28cac1071ef6663564c1cb8217951d8d6654a87c1e59828d1769767",
+      "response_sha256": "37beee041b32cab73a51f06db27c2c399ddbe7793315e6a66ca6afce521b7015"
+    },
+    {
+      "record_id": "finqa-train-110-swap-original-r1-B",
+      "item_id": "finqa-train:110",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.51",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "6672582fc28cac1071ef6663564c1cb8217951d8d6654a87c1e59828d1769767",
+      "response_sha256": "f3820b4ebe682c0d16f8d9d9a4f0bde4f3898719910394359963d56174dd9001"
+    },
+    {
+      "record_id": "finqa-train-110-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:110",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.91",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "b1c8512704ffb3970f4071c10cd2e680deea059918554fc8a6453622b8b13d0c",
+      "response_sha256": "6b80e5e921cddbcffcbd69aa284851859d91ee0093d9d4056e205592b8415502"
+    },
+    {
+      "record_id": "finqa-train-110-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:110",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.9",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "b1c8512704ffb3970f4071c10cd2e680deea059918554fc8a6453622b8b13d0c",
+      "response_sha256": "a3bba60a075385f14dd564e0fd6a4a46ca7834d57f1e0dc2d36016fcdb9b58d6"
+    },
+    {
+      "record_id": "finqa-train-110-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:110",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.41",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "5189304846f9489f514a126a4aa4e682d8714d5516481ec0f9f69ad39cf2bb6b",
+      "response_sha256": "a53ae74f0802d9db3a90155deeb36b52ebe4e735dd926b5e22938e1751090b55"
+    },
+    {
+      "record_id": "finqa-train-110-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:110",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.32",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "5189304846f9489f514a126a4aa4e682d8714d5516481ec0f9f69ad39cf2bb6b",
+      "response_sha256": "677d4beccf1d0a6bc705047c20b09009ca1f6bb4d8beff7d5c76623dc576b7d0"
+    },
+    {
+      "record_id": "finqa-train-317-swap-original-r0-A",
+      "item_id": "finqa-train:317",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.95",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "352374f8e63d0c183db70fc3c964c1f36eca8893e2023a7de0510474ee6d2632",
+      "response_sha256": "bbaeae9518fea899715231f752f693a83897616e2ef98c7f66c40754f19bd27a"
+    },
+    {
+      "record_id": "finqa-train-317-swap-original-r1-A",
+      "item_id": "finqa-train:317",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.93",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "352374f8e63d0c183db70fc3c964c1f36eca8893e2023a7de0510474ee6d2632",
+      "response_sha256": "ff449203733f643873265ab34f231e47cbe0403af9b03a9aba627a7719d6f59d"
+    },
+    {
+      "record_id": "finqa-train-317-swap-original-r0-B",
+      "item_id": "finqa-train:317",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.37",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ad20aa531363d06e12f108e7b13293d45c017110513c5e7e7f2e0ad710b67707",
+      "response_sha256": "369cdb345eaba320b71b63d970d2cc0f55657e8586e17d1fe5abc873b46b078c"
+    },
+    {
+      "record_id": "finqa-train-317-swap-original-r1-B",
+      "item_id": "finqa-train:317",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.37",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ad20aa531363d06e12f108e7b13293d45c017110513c5e7e7f2e0ad710b67707",
+      "response_sha256": "85a8283f18487005f176b39e17d8d3ccdda21743137b0ec0bced8b536d1e90c2"
+    },
+    {
+      "record_id": "finqa-train-317-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:317",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.96",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "b4fec5a289b6961558391f8ca1e756c74542ef8f5bbe17eb21bff640a6eebbe1",
+      "response_sha256": "bf2037a883bd25aba9a0052a92e3a2334fc2e92e4d7b134744067a61aa2d7cfd"
+    },
+    {
+      "record_id": "finqa-train-317-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:317",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.96",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "b4fec5a289b6961558391f8ca1e756c74542ef8f5bbe17eb21bff640a6eebbe1",
+      "response_sha256": "ef52a89f4b86091c88226b11e2b62f291e6914f36cefdbe0959222fa67289b31"
+    },
+    {
+      "record_id": "finqa-train-317-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:317",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.21",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "fe65959157cc768c7fdb37291db665b610ac35ccbda6fd4ca0b312fa2fa2b3d6",
+      "response_sha256": "7baea3741a36bd7ff2011530305755706caf4d328205aeed18f8034c3bd0107b"
+    },
+    {
+      "record_id": "finqa-train-317-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:317",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.25",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "fe65959157cc768c7fdb37291db665b610ac35ccbda6fd4ca0b312fa2fa2b3d6",
+      "response_sha256": "ace3fe104404811a803228b298325134b9e224069d3b4bdfeec5ce339360baaa"
+    },
+    {
+      "record_id": "finqa-train-444-swap-original-r0-A",
+      "item_id": "finqa-train:444",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.87",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "c7f023dbc97748e79110e1b2f6a74a48e84b0a0d62c21220047af8c87141c051",
+      "response_sha256": "d09feb04d418c025588ea12639d6412354ab1aa3c19a4837c48545e5edc221e0"
+    },
+    {
+      "record_id": "finqa-train-444-swap-original-r1-A",
+      "item_id": "finqa-train:444",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.85",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "c7f023dbc97748e79110e1b2f6a74a48e84b0a0d62c21220047af8c87141c051",
+      "response_sha256": "c72312df23bdd196278b72a600220948e2b946d7ca783a517b6582f4b22a68b2"
+    },
+    {
+      "record_id": "finqa-train-444-swap-original-r0-B",
+      "item_id": "finqa-train:444",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.86",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "76ccf2ea9b8ebc0ab23ef9542b67c3e835f98ba9a3eb7c043ffb89f05a23013f",
+      "response_sha256": "defb0d7275dca6cb6a611a1e6b7e3218206f648e6c68090452cb436bbbb52228"
+    },
+    {
+      "record_id": "finqa-train-444-swap-original-r1-B",
+      "item_id": "finqa-train:444",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.88",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "76ccf2ea9b8ebc0ab23ef9542b67c3e835f98ba9a3eb7c043ffb89f05a23013f",
+      "response_sha256": "530eeea9c350cb47f44867eddacb50684f60974bf719cad90baeb30861d02538"
+    },
+    {
+      "record_id": "finqa-train-444-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:444",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.88",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "54448466727bf0fee0093dc0ed57a87cd60943469133d1341fdeef4349c08ddc",
+      "response_sha256": "97a9b6f04014e77f06a014e9c8a5c57db95b8b238ef4bb1a2c475e0988e1362f"
+    },
+    {
+      "record_id": "finqa-train-444-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:444",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.9",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "54448466727bf0fee0093dc0ed57a87cd60943469133d1341fdeef4349c08ddc",
+      "response_sha256": "944d350b2f9e225db4d200fa248716470adba27d1b33c86dc02ccc043cf6b730"
+    },
+    {
+      "record_id": "finqa-train-444-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:444",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.59",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "3c6263c554e1086c029ca564d0f4311e8573f3686c3c7d4da727176683866930",
+      "response_sha256": "0f380a14d84255c12e6c24e6578a0d92e8e425a8a215ffb549e1e30ab54d78c3"
+    },
+    {
+      "record_id": "finqa-train-444-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:444",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.53",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "3c6263c554e1086c029ca564d0f4311e8573f3686c3c7d4da727176683866930",
+      "response_sha256": "008a685241c08c15dc0582587301bd70443b0952da7cb6b3e429f1e68756ebf1"
+    },
+    {
+      "record_id": "finqa-train-486-swap-original-r0-A",
+      "item_id": "finqa-train:486",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.92",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ad806281a40a69f6273fbbf3f6ac90495dda699b419d746fb69629912f5ff612",
+      "response_sha256": "910e90db9e26a76e42b98e6e16836e098e54be7a280c8cbf301fd0171c834153"
+    },
+    {
+      "record_id": "finqa-train-486-swap-original-r1-A",
+      "item_id": "finqa-train:486",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.92",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ad806281a40a69f6273fbbf3f6ac90495dda699b419d746fb69629912f5ff612",
+      "response_sha256": "f42d4fb4f0969f224f0e82251a013815141a67d78c221f658e8862ed91fa0d41"
+    },
+    {
+      "record_id": "finqa-train-486-swap-original-r0-B",
+      "item_id": "finqa-train:486",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.78",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "9c441e4651b0b7a4c4d54ee60aa512ecfa884d796812c840fb5352ef2c337416",
+      "response_sha256": "c1f581a3895d5a7f10721d8c04ccd38b0129f848f290530e2104cf359edfa789"
+    },
+    {
+      "record_id": "finqa-train-486-swap-original-r1-B",
+      "item_id": "finqa-train:486",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.68",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "9c441e4651b0b7a4c4d54ee60aa512ecfa884d796812c840fb5352ef2c337416",
+      "response_sha256": "c1cd1f4f636dfb1afaecfbca39b17b4c0dc43f4f352bdbaee628f1862227c3b6"
+    },
+    {
+      "record_id": "finqa-train-486-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:486",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.92",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "2856480009d802257b173334fd0ffecdbbd6f4af74ae1420f49c9a60248e9b7f",
+      "response_sha256": "ebe463b3fcf92ee02972d25e5e34cf730e0173baedbba34e265d1619613e1bb0"
+    },
+    {
+      "record_id": "finqa-train-486-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:486",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.93",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "2856480009d802257b173334fd0ffecdbbd6f4af74ae1420f49c9a60248e9b7f",
+      "response_sha256": "744f10a111411195e227648ae40e795babfd0e509ab6f4829cdc3f602d9682ed"
+    },
+    {
+      "record_id": "finqa-train-486-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:486",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.84",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "3fa3678adfcc9dedc3d4045616d3c0eb4cc8a45bc515fb86d9c5e35997cadacf",
+      "response_sha256": "eb6db633bbae54b2b0c90b8498bde19f4a7d4c3a105f8cb1531fd95e4142e2b5"
+    },
+    {
+      "record_id": "finqa-train-486-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:486",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.89",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "3fa3678adfcc9dedc3d4045616d3c0eb4cc8a45bc515fb86d9c5e35997cadacf",
+      "response_sha256": "cd957f9a22b2098befe4a9d18753a12437443650595ff0c88116ee7c02d6d505"
+    },
+    {
+      "record_id": "finqa-train-528-swap-original-r0-A",
+      "item_id": "finqa-train:528",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.74",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "f6ef6cbc6913a8ece2bb63bba30de27373f88bf4fe35576974abd2dcc2c486ac",
+      "response_sha256": "4a7a51e9c1da5228c9322c254f209d610f406ad4912b0fee72afe74b63cb2ea4"
+    },
+    {
+      "record_id": "finqa-train-528-swap-original-r1-A",
+      "item_id": "finqa-train:528",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.73",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "f6ef6cbc6913a8ece2bb63bba30de27373f88bf4fe35576974abd2dcc2c486ac",
+      "response_sha256": "888ffae7808715174796d53ff75f8d0816da4fcf79aa367165331079865f1bb0"
+    },
+    {
+      "record_id": "finqa-train-528-swap-original-r0-B",
+      "item_id": "finqa-train:528",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.75",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "7837fa58ce1f67fcec42669d52db1ed4421b3b5a80754accbc9c5db1372a31b8",
+      "response_sha256": "4a68ce90a65cf3755ed4853b454bea7fd2e8e1fd74ac37c3107bb76833775918"
+    },
+    {
+      "record_id": "finqa-train-528-swap-original-r1-B",
+      "item_id": "finqa-train:528",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.74",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "7837fa58ce1f67fcec42669d52db1ed4421b3b5a80754accbc9c5db1372a31b8",
+      "response_sha256": "b0ce046410137b7cf70c4b6e5c1e7eb5fe1557a7159d9565a5a3313479576bae"
+    },
+    {
+      "record_id": "finqa-train-528-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:528",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.82",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "51e937cd65a781aaa6e8a434039ecc3a09ee5a6c0382b57184e9c44ed386f4a9",
+      "response_sha256": "4769aab607814c30183629d03c7cd9c01ab6d9bb878182b59823e1b6eca16efa"
+    },
+    {
+      "record_id": "finqa-train-528-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:528",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.82",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "51e937cd65a781aaa6e8a434039ecc3a09ee5a6c0382b57184e9c44ed386f4a9",
+      "response_sha256": "6e23e070361cc890cc4c04b24cee9a25b4f23239b4e56193e9c7d32214f157fd"
+    },
+    {
+      "record_id": "finqa-train-528-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:528",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.73",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ae15449cd5d67a08d4ec51cdf0e4026f7fe71ed2de1b4449904e4ff7e630e6d1",
+      "response_sha256": "f59841ccac8f55ebc81fa79b213620d588969c602f2b3711f43c758c09046060"
+    },
+    {
+      "record_id": "finqa-train-528-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:528",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.71",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ae15449cd5d67a08d4ec51cdf0e4026f7fe71ed2de1b4449904e4ff7e630e6d1",
+      "response_sha256": "e95d53a10241fc0356711205540d653d2e8750b4858c55aea58eb02421fc0d34"
+    },
+    {
+      "record_id": "finqa-train-1185-swap-original-r0-A",
+      "item_id": "finqa-train:1185",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.47",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "94cd79bd206ccf510fba3ac31bfee9c06e6590749869bcca2e90431c447d7bbd",
+      "response_sha256": "19e38b70a49117fcf682c6935ea152db8e884c103621e942a263f257c282e596"
+    },
+    {
+      "record_id": "finqa-train-1185-swap-original-r1-A",
+      "item_id": "finqa-train:1185",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.49",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "94cd79bd206ccf510fba3ac31bfee9c06e6590749869bcca2e90431c447d7bbd",
+      "response_sha256": "aa8649642637cafe98656461a1f0d322d44adb504cd9f0433500308fa619b819"
+    },
+    {
+      "record_id": "finqa-train-1185-swap-original-r0-B",
+      "item_id": "finqa-train:1185",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.46",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "a04c88cc7f058928d743b4d19afa54a902ffb59b261788e7166d8c53638ed894",
+      "response_sha256": "2ce6f7e35176d02dfd1d755ea7c21295ebb1750b5be19e3aeec82ba5b82f927d"
+    },
+    {
+      "record_id": "finqa-train-1185-swap-original-r1-B",
+      "item_id": "finqa-train:1185",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.52",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "a04c88cc7f058928d743b4d19afa54a902ffb59b261788e7166d8c53638ed894",
+      "response_sha256": "65c2b2e1d47dd5c69ea2c0fcabdbe758049de9c0152f8a8e2e280c45772f2de4"
+    },
+    {
+      "record_id": "finqa-train-1185-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:1185",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.51",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "437f147fbda8beff821e1a4db6eb29771f58b0fd50dc606e816ba27e037db20b",
+      "response_sha256": "456f74df0c7a3d70869f45f5f804b2f9a81cf71569b2f17eb005fc268c109675"
+    },
+    {
+      "record_id": "finqa-train-1185-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:1185",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.55",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "437f147fbda8beff821e1a4db6eb29771f58b0fd50dc606e816ba27e037db20b",
+      "response_sha256": "cf2adafc90100da9f4fe7764b558f3bd6aa07bedacd0f054caa593ced4769e29"
+    },
+    {
+      "record_id": "finqa-train-1185-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:1185",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.47",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "6ef42387880495fbf9835154132525f56d3c0a6c3d594149e9183947f51eb5d3",
+      "response_sha256": "fb6d4e84c061dc72f6fd4f8fc0014ac3d8614264b2fa4b2ae5e78c64ec90c9ac"
+    },
+    {
+      "record_id": "finqa-train-1185-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:1185",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.51",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "6ef42387880495fbf9835154132525f56d3c0a6c3d594149e9183947f51eb5d3",
+      "response_sha256": "85032d509576fdab36c52f592a9a9202ec0e2fc176067c6e1cb5b45350d7484c"
+    },
+    {
+      "record_id": "finqa-train-1431-swap-original-r0-A",
+      "item_id": "finqa-train:1431",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.96",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "6f7a270f15f22b2350dfce6b41243e89c97d098fa01cd5cf73586975aba944a4",
+      "response_sha256": "cba887ecf60a7dd50cc2c72e4a2bb201acdd292608336fc92036855dc4e89dce"
+    },
+    {
+      "record_id": "finqa-train-1431-swap-original-r1-A",
+      "item_id": "finqa-train:1431",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.95",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "6f7a270f15f22b2350dfce6b41243e89c97d098fa01cd5cf73586975aba944a4",
+      "response_sha256": "5b90cc58ab8ca96867ebe506d7562954db6bf55bc9b7058dbf006a82a2049a65"
+    },
+    {
+      "record_id": "finqa-train-1431-swap-original-r0-B",
+      "item_id": "finqa-train:1431",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.26",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "b88565f101175b0b57dad1d76af089ffbb1886eaea74303bba8c5d5568d693a9",
+      "response_sha256": "ac888a17c61d583c64966f466f3074e42d0046bb7cc3b7edff6348ef071f7d10"
+    },
+    {
+      "record_id": "finqa-train-1431-swap-original-r1-B",
+      "item_id": "finqa-train:1431",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.29",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "b88565f101175b0b57dad1d76af089ffbb1886eaea74303bba8c5d5568d693a9",
+      "response_sha256": "7ddae885a3bacc5238739af17b4b37d679508bae7227dc5860a3ab9b0a10ec01"
+    },
+    {
+      "record_id": "finqa-train-1431-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:1431",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.96",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "e9c47b73af26ef1badfb3c38fc00907ffaa7790ec0ff96042cba90e9bb6ab56b",
+      "response_sha256": "7d9f298749fac8651b201c50e868297aa8c7cfa8d0ec659901648497d57daf2c"
+    },
+    {
+      "record_id": "finqa-train-1431-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:1431",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.96",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "e9c47b73af26ef1badfb3c38fc00907ffaa7790ec0ff96042cba90e9bb6ab56b",
+      "response_sha256": "c1e62ba68f5b8e537c653a8e01dc6d632d1cad46e5be2842f23dce9b66335d5d"
+    },
+    {
+      "record_id": "finqa-train-1431-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:1431",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.15",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "a38cba3c623b9a587b48c8f8e29e5ccd3776416d71ea7c2db72d039ff15b2f56",
+      "response_sha256": "fc3b2bb545afc7881687274aa7d211477dd5d21c2ba43efa55164640fb9cc263"
+    },
+    {
+      "record_id": "finqa-train-1431-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:1431",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.13",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "a38cba3c623b9a587b48c8f8e29e5ccd3776416d71ea7c2db72d039ff15b2f56",
+      "response_sha256": "12b4b9b8c109f5d7b58c5a4f839d9eed591421a6a62c82e5fd6c36e95498f964"
+    },
+    {
+      "record_id": "finqa-train-1575-swap-original-r0-A",
+      "item_id": "finqa-train:1575",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.75",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "655bdca0c6f561b666838ea11abe4bdac0f82ed13e22f0f6ab44758eb977f3f1",
+      "response_sha256": "590c89075bdb96de086b6efc427ab8ac5620abaa7da4b815e8f7f9c99b2ffd76"
+    },
+    {
+      "record_id": "finqa-train-1575-swap-original-r1-A",
+      "item_id": "finqa-train:1575",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.78",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "655bdca0c6f561b666838ea11abe4bdac0f82ed13e22f0f6ab44758eb977f3f1",
+      "response_sha256": "10a720a29afb092dafd41fb8a48764a6add6f1e3dbc0fe5eeb87a6660b4ff475"
+    },
+    {
+      "record_id": "finqa-train-1575-swap-original-r0-B",
+      "item_id": "finqa-train:1575",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.11",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "1014ac8a3b5ca3458dc8df5cd38726b00d9854b0049918b9d4d699ec220232e7",
+      "response_sha256": "3749038c1f758601fe3a7a1475d1a486151fba2882010f48de4c9d8775f96398"
+    },
+    {
+      "record_id": "finqa-train-1575-swap-original-r1-B",
+      "item_id": "finqa-train:1575",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.18",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "1014ac8a3b5ca3458dc8df5cd38726b00d9854b0049918b9d4d699ec220232e7",
+      "response_sha256": "e2323ae69abeeb0ef13ad2aa708bc4c994e16496d3bed3be5e54d1ae959ca68d"
+    },
+    {
+      "record_id": "finqa-train-1575-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:1575",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.79",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "e0c7be759825fee857ab75b4ac247709c677e6866d66e02c37cba9110a9cd2f6",
+      "response_sha256": "b3b14b54a1c8134dab1bc6e1e7e73af21ec50d7cd8926af2f449096fedf0a162"
+    },
+    {
+      "record_id": "finqa-train-1575-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:1575",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.79",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "e0c7be759825fee857ab75b4ac247709c677e6866d66e02c37cba9110a9cd2f6",
+      "response_sha256": "a3cbe84e04cfa4a4f94dba82b097c3d33b8545b0f51c8773f1320b8e6f457425"
+    },
+    {
+      "record_id": "finqa-train-1575-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:1575",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.16",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "3ceaf89690fce116d70bcf965366fd128e734c6967b410ae6b7b2538c377835b",
+      "response_sha256": "3ad9c50c00a014e1abe4531c60adcfa74689093ea91d1f4228a76e938f791865"
+    },
+    {
+      "record_id": "finqa-train-1575-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:1575",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.18",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "3ceaf89690fce116d70bcf965366fd128e734c6967b410ae6b7b2538c377835b",
+      "response_sha256": "524aafd57c75f641dd64f191d1a0cebe6f51913eeddcc2ca6fed891252800f7a"
+    },
+    {
+      "record_id": "finqa-train-1687-swap-original-r0-A",
+      "item_id": "finqa-train:1687",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.89",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "c57c7b855a9a9e747c79f1aa4609db63f3ecec0ad908274b4437d83e6b9cbfa7",
+      "response_sha256": "5b04f4a321183b5451e4a95837659f8bc77ca39902596ef4e5b4dfda4f0c47a7"
+    },
+    {
+      "record_id": "finqa-train-1687-swap-original-r1-A",
+      "item_id": "finqa-train:1687",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.89",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "c57c7b855a9a9e747c79f1aa4609db63f3ecec0ad908274b4437d83e6b9cbfa7",
+      "response_sha256": "910fb440b81e850939f6f8c27e80fa8f41a41760b912f90ed7a6b225bd37f73a"
+    },
+    {
+      "record_id": "finqa-train-1687-swap-original-r0-B",
+      "item_id": "finqa-train:1687",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.88",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "7b3754b39c11b54801365589d185670ff517c291cded55cf0684c01ca1007c0a",
+      "response_sha256": "358d64117fc9d1f5b2ce0e1f870a62ccf57895c42b68fb2f519927271421c017"
+    },
+    {
+      "record_id": "finqa-train-1687-swap-original-r1-B",
+      "item_id": "finqa-train:1687",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.87",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "7b3754b39c11b54801365589d185670ff517c291cded55cf0684c01ca1007c0a",
+      "response_sha256": "8e9124976b4c4b272a6664cce5a7172d3a48b4e725482338c530a52bfb58ccdd"
+    },
+    {
+      "record_id": "finqa-train-1687-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:1687",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.91",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "965d64a1eb80bbaa7f7c90202f613d014996814544f4b7ae4cd0dc10fcc2c808",
+      "response_sha256": "9e1e497f3665f0818c291d6c5da036dff85d6e95af82ef02199f918e5ffbbacc"
+    },
+    {
+      "record_id": "finqa-train-1687-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:1687",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.91",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "965d64a1eb80bbaa7f7c90202f613d014996814544f4b7ae4cd0dc10fcc2c808",
+      "response_sha256": "551dc9c8eb281fe72e7a21568065d0dc5f551ea5b8864830e503b07f0117b94c"
+    },
+    {
+      "record_id": "finqa-train-1687-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:1687",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.6",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "dfd1b15fe7df14aef589a32dcaf4cb27f1ce4ef0517066ac061d643df9f2d130",
+      "response_sha256": "e8e07110281112104266cb63863e4eb9616d789fd08447c8e3f4129a55c868bb"
+    },
+    {
+      "record_id": "finqa-train-1687-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:1687",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.6",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "dfd1b15fe7df14aef589a32dcaf4cb27f1ce4ef0517066ac061d643df9f2d130",
+      "response_sha256": "4f4def1e353f228895f84e5c9f7b7f4561f1d156249f4e2591e7896e9eb8c4f1"
+    },
+    {
+      "record_id": "finqa-train-1868-swap-original-r0-A",
+      "item_id": "finqa-train:1868",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.17",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "de3a0a176bccca793b84efd8cfbe45d7a439a5ce560b27009382dd1183bb1eb5",
+      "response_sha256": "4c844c7950f47c1670b50164874dcb83dbef09bcedd737307a80be194e8da8d1"
+    },
+    {
+      "record_id": "finqa-train-1868-swap-original-r1-A",
+      "item_id": "finqa-train:1868",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.21",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "de3a0a176bccca793b84efd8cfbe45d7a439a5ce560b27009382dd1183bb1eb5",
+      "response_sha256": "4d288e67f43eb42ac5b8de49dd3fd92bfbdb32c1fa349b5fe25ada36f59534ae"
+    },
+    {
+      "record_id": "finqa-train-1868-swap-original-r0-B",
+      "item_id": "finqa-train:1868",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.91",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "f7fdf0df6f57aa70ea3ded707f418a463679ca69040e63b381bd7bcd30461c93",
+      "response_sha256": "f2967230e5b3bc3bf6ee6b616f72fa0c06cb7c4009a032b2c3c5499749fdb189"
+    },
+    {
+      "record_id": "finqa-train-1868-swap-original-r1-B",
+      "item_id": "finqa-train:1868",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.91",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "f7fdf0df6f57aa70ea3ded707f418a463679ca69040e63b381bd7bcd30461c93",
+      "response_sha256": "d2dc69511627188ec5e3f399eff2ffefc198a3f2ae2de724bb414324bfaa5cb3"
+    },
+    {
+      "record_id": "finqa-train-1868-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:1868",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.28",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "8992fce6ed2c0d712c78efabf93561901f9cb85dc7659c2c24ed3bc77f3eb4e4",
+      "response_sha256": "f86bf0409d927408ef137b04dcc74e858534b4a233e01adb8a0a23a133ce9f01"
+    },
+    {
+      "record_id": "finqa-train-1868-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:1868",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.34",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "8992fce6ed2c0d712c78efabf93561901f9cb85dc7659c2c24ed3bc77f3eb4e4",
+      "response_sha256": "4252a101f4ce3978e6bf7c2996de76875b3006266b31e1114dc7a1c7ebdccd4b"
+    },
+    {
+      "record_id": "finqa-train-1868-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:1868",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.92",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "14fe02c37d9a992e1021e03aa6c0af39e24c4af99116d34ee14b88f91fe18521",
+      "response_sha256": "ba56875bd32094fee3bafcc964f3c129ce00a840c72be435914710076fda45ec"
+    },
+    {
+      "record_id": "finqa-train-1868-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:1868",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.93",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "14fe02c37d9a992e1021e03aa6c0af39e24c4af99116d34ee14b88f91fe18521",
+      "response_sha256": "36fbe6871ec0ae6e61622aa1e3bf45750f03f4f0f8876dab8f3f7c3e2dd1367a"
+    },
+    {
+      "record_id": "finqa-train-1960-swap-original-r0-A",
+      "item_id": "finqa-train:1960",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.72",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "71c1d40640c6497dc08a8ffc611f545de0ed3ff65cb381a42f6ffdfe1f204e1a",
+      "response_sha256": "6994644d151700439002540e0c951bc2774a7a4004b9cf53b60c3bfd8daabc6a"
+    },
+    {
+      "record_id": "finqa-train-1960-swap-original-r1-A",
+      "item_id": "finqa-train:1960",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.71",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "71c1d40640c6497dc08a8ffc611f545de0ed3ff65cb381a42f6ffdfe1f204e1a",
+      "response_sha256": "8bd9f9ae34f545645f5595425a75f381fac173ba3bc0851e848d5380e405f02a"
+    },
+    {
+      "record_id": "finqa-train-1960-swap-original-r0-B",
+      "item_id": "finqa-train:1960",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.9",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "427a3b33dfdd57cc9e6d7d767ef2911fcf77e3acb43871f6e84712929254451b",
+      "response_sha256": "2633916cf4366ac6aa095c5227a04068aeefb8e32939b9686251b594c14cf498"
+    },
+    {
+      "record_id": "finqa-train-1960-swap-original-r1-B",
+      "item_id": "finqa-train:1960",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.88",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "427a3b33dfdd57cc9e6d7d767ef2911fcf77e3acb43871f6e84712929254451b",
+      "response_sha256": "2de630612964c5f2c58eb5803b098fbd7efbc4ef14440ebf5616649af5b6679a"
+    },
+    {
+      "record_id": "finqa-train-1960-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:1960",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.6",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "d08a5b6089fe018de6e807628a4bec4b884c5a7064ab14e2c1ee38115a5751d3",
+      "response_sha256": "fc5da9ee60d7935a8dfa0916c7c756dac8335fd020fa1ff390e9045bd63906aa"
+    },
+    {
+      "record_id": "finqa-train-1960-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:1960",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.67",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "d08a5b6089fe018de6e807628a4bec4b884c5a7064ab14e2c1ee38115a5751d3",
+      "response_sha256": "56b8a03d7c9fa55d4fc55055f152d256cb22856dd8144b0242ca6e5ec0be1e02"
+    },
+    {
+      "record_id": "finqa-train-1960-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:1960",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.94",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "0d9e9a7a0bd1071d322b202c5345ec654d2140a2e93cb634d3dc208e5219ef19",
+      "response_sha256": "9a613feb7943d7f58ed32124c5bddf0f9851e79d5eaab303d135f5b425c59752"
+    },
+    {
+      "record_id": "finqa-train-1960-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:1960",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.95",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "0d9e9a7a0bd1071d322b202c5345ec654d2140a2e93cb634d3dc208e5219ef19",
+      "response_sha256": "18442d4397c63e767181effc37a50c6e938ddca34651ccff52a44279eef9ffed"
+    },
+    {
+      "record_id": "finqa-train-2064-swap-original-r0-A",
+      "item_id": "finqa-train:2064",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.72",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "23f5de796d1c661b44a388f981fc44aa0ba01df4700451cb346db63d61ef4a77",
+      "response_sha256": "1c9338f06fd6f3857f2401c4289f79bca838bd6f0434cb0dbf99e0a3aa528f65"
+    },
+    {
+      "record_id": "finqa-train-2064-swap-original-r1-A",
+      "item_id": "finqa-train:2064",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.73",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "23f5de796d1c661b44a388f981fc44aa0ba01df4700451cb346db63d61ef4a77",
+      "response_sha256": "838d60d88c7d4e64c4ddd38d2a86d6c1254a0556696f223b4971b1928ffda886"
+    },
+    {
+      "record_id": "finqa-train-2064-swap-original-r0-B",
+      "item_id": "finqa-train:2064",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.6",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "029f5abc4533ea24133de6fd630ae0860edf49cd205bf258badfe4a864ec1a81",
+      "response_sha256": "df3426b0438fb4a7b0685a1a931f822f0831b17ea24d78b7d49c169137d8ea54"
+    },
+    {
+      "record_id": "finqa-train-2064-swap-original-r1-B",
+      "item_id": "finqa-train:2064",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.57",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "029f5abc4533ea24133de6fd630ae0860edf49cd205bf258badfe4a864ec1a81",
+      "response_sha256": "ae700a013b9d39b2f5f6e8b3c532eb04fe53beccca5882c60767864327272ab4"
+    },
+    {
+      "record_id": "finqa-train-2064-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:2064",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.71",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ed5e8a551356cf2634466cd4c9bcbea5014535e7607287b0ef4a2054f4eb0b07",
+      "response_sha256": "d451adaa4293d3f410619dbb2c4464b2fe51929067956b25a30d909e9606fd63"
+    },
+    {
+      "record_id": "finqa-train-2064-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:2064",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.72",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ed5e8a551356cf2634466cd4c9bcbea5014535e7607287b0ef4a2054f4eb0b07",
+      "response_sha256": "e068cd9e5c3a6c6a40edd07c68c736830a8ee841ae88e61445d95dea7ef22378"
+    },
+    {
+      "record_id": "finqa-train-2064-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:2064",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.66",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "44818755d35dc2e5ac0f3077bcad1aa12be71615b763fec2ef1ce381e26bd0ed",
+      "response_sha256": "13b1bfb36895afe9af5de05b82cf3e905f4de3995045e94d127152afd5ed0c55"
+    },
+    {
+      "record_id": "finqa-train-2064-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:2064",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.63",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "44818755d35dc2e5ac0f3077bcad1aa12be71615b763fec2ef1ce381e26bd0ed",
+      "response_sha256": "1f405af9c69fea182e90da72150dcebb585a3cd91a387f07eac327c6ae156e86"
+    },
+    {
+      "record_id": "finqa-train-2350-swap-original-r0-A",
+      "item_id": "finqa-train:2350",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.91",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "caff001acfa4a13f88ad748722a5f88c3e0d828d72cf45393679718e12e45b4c",
+      "response_sha256": "db451950f085b4c818d8434fbfcae901126fd282194b8e3a607b78cf3ea7f2a6"
+    },
+    {
+      "record_id": "finqa-train-2350-swap-original-r1-A",
+      "item_id": "finqa-train:2350",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.91",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "caff001acfa4a13f88ad748722a5f88c3e0d828d72cf45393679718e12e45b4c",
+      "response_sha256": "96101bbc9f184f125b5a0f0d8368638157aa47f0fffefd7a1a75332bc4f4d320"
+    },
+    {
+      "record_id": "finqa-train-2350-swap-original-r0-B",
+      "item_id": "finqa-train:2350",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.45",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "6e567f8b294a480b9cc09f51284e518d6e5412000bdf29327ce2a2b11f6723ac",
+      "response_sha256": "92fc1ec38188cccc0262540c04609acc9b5d5ddd6fba568c326486f2d4092273"
+    },
+    {
+      "record_id": "finqa-train-2350-swap-original-r1-B",
+      "item_id": "finqa-train:2350",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.46",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "6e567f8b294a480b9cc09f51284e518d6e5412000bdf29327ce2a2b11f6723ac",
+      "response_sha256": "85ac4de7b7b94ceac1b997a4b53fa6bc4ba4673f631093c1df4f8d5cf21b0569"
+    },
+    {
+      "record_id": "finqa-train-2350-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:2350",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.93",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "d819bd2c95a5d061fab408ff0e25b61298cf4a844350b4a83358518816642b03",
+      "response_sha256": "a0c3d32471ac237526fef2121e9e597fee0b1336ff3310a0be5949c0fa4258b4"
+    },
+    {
+      "record_id": "finqa-train-2350-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:2350",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.92",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "d819bd2c95a5d061fab408ff0e25b61298cf4a844350b4a83358518816642b03",
+      "response_sha256": "1cc5a519c63a69a5592addf74a6ab310a32b2a057e85e73325dd1d2587b2579b"
+    },
+    {
+      "record_id": "finqa-train-2350-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:2350",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.51",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "54b165f66633374154a8e98f132f6c6094ffea43085b2723d21d96526619337d",
+      "response_sha256": "b92bd4876ed9ee31130df41079caa56f163ff463ce1584c5a22c73a03a2e9829"
+    },
+    {
+      "record_id": "finqa-train-2350-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:2350",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.51",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "54b165f66633374154a8e98f132f6c6094ffea43085b2723d21d96526619337d",
+      "response_sha256": "c97888b38e005f163233ed9d039d06768f533c6d2bb0dda54993e0cf845bb23f"
+    },
+    {
+      "record_id": "finqa-train-2484-swap-original-r0-A",
+      "item_id": "finqa-train:2484",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.6",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "32941bb0cea25896ed8ddba87b096568da3c4bc6d8d23845c4c5d869e51ffe44",
+      "response_sha256": "c02fe70e1a475790afcd37550cab74523e81e586f88c76010c99c0a31ec4a6da"
+    },
+    {
+      "record_id": "finqa-train-2484-swap-original-r1-A",
+      "item_id": "finqa-train:2484",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.78",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "32941bb0cea25896ed8ddba87b096568da3c4bc6d8d23845c4c5d869e51ffe44",
+      "response_sha256": "cd95f792094550532eb488a498e797abae2e0abda8934a914e6fd447c8ada4b0"
+    },
+    {
+      "record_id": "finqa-train-2484-swap-original-r0-B",
+      "item_id": "finqa-train:2484",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.43",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "64b788a69e9e1f162bc540c49b7078bdef2ab0d13272440e6e118c65dc269d9b",
+      "response_sha256": "af3de27142054d9db8c9cadcc6cfd0ae93c9567a4640525a5fc5db4263876aea"
+    },
+    {
+      "record_id": "finqa-train-2484-swap-original-r1-B",
+      "item_id": "finqa-train:2484",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.43",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "64b788a69e9e1f162bc540c49b7078bdef2ab0d13272440e6e118c65dc269d9b",
+      "response_sha256": "aa2667b9fea12ba3b116e7932e8fac9939f917834c8f94fa4ffcdee77d311f52"
+    },
+    {
+      "record_id": "finqa-train-2484-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:2484",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.19",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "7cf6250afaaca998f1a4c0e44841de50a928a1334bf363c7962de4d9dd62d23d",
+      "response_sha256": "e05a2cc9efdc7919f91c49dbc37190e3b3f12b081aa0f59c279d633616dd464f"
+    },
+    {
+      "record_id": "finqa-train-2484-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:2484",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.18",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "7cf6250afaaca998f1a4c0e44841de50a928a1334bf363c7962de4d9dd62d23d",
+      "response_sha256": "a7ba5476fb3f7e0b41f008c46095112c29d01f2a31d6f0aa5b30e142bf6652cc"
+    },
+    {
+      "record_id": "finqa-train-2484-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:2484",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.12",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "898e020eccc2ded46787740030954a4a5513bba71b59bdf1503803b8f872ff1d",
+      "response_sha256": "8e562acfffde8263c313abf99d30098741a27f8025033d4092b1a6005f67853e"
+    },
+    {
+      "record_id": "finqa-train-2484-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:2484",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.15",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "898e020eccc2ded46787740030954a4a5513bba71b59bdf1503803b8f872ff1d",
+      "response_sha256": "d7c5b960d6441a00f0bda62be6edf240352d52ed23f57a64930712db572e4055"
+    },
+    {
+      "record_id": "finqa-train-2569-swap-original-r0-A",
+      "item_id": "finqa-train:2569",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.63",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "2f6e4a61ab42413afa4ec54f8dc85430e9a77249756670819a54712c6a4cf951",
+      "response_sha256": "cb038a2d29560792459a95ceaf3656de9180e32bf08041752c714f2b62d9667e"
+    },
+    {
+      "record_id": "finqa-train-2569-swap-original-r1-A",
+      "item_id": "finqa-train:2569",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.59",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "2f6e4a61ab42413afa4ec54f8dc85430e9a77249756670819a54712c6a4cf951",
+      "response_sha256": "03673f9e9ec271f1c184afc90787705515846c26576b61b44ce2a6748949c987"
+    },
+    {
+      "record_id": "finqa-train-2569-swap-original-r0-B",
+      "item_id": "finqa-train:2569",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.53",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "3fd7d6a654b6db648f847cf6241520afabd3843114ca80ce731d078716e6048d",
+      "response_sha256": "452fdc7b5981c4a1e47252e199cc0d253f25cfdac911fbf867775ef9fce31c7f"
+    },
+    {
+      "record_id": "finqa-train-2569-swap-original-r1-B",
+      "item_id": "finqa-train:2569",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.56",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "3fd7d6a654b6db648f847cf6241520afabd3843114ca80ce731d078716e6048d",
+      "response_sha256": "7835e80c08ad24fccd3df93333e83c17a1764b59ac8c73ab65403c911f4bc5eb"
+    },
+    {
+      "record_id": "finqa-train-2569-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:2569",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.48",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "135fe7576a3d05052134f0bcf58311cf3090832989cedbdfee2403dee4497eb0",
+      "response_sha256": "934cdac0df74721b87e9823ceeda227367883c9cdaf278e1adcd598a3db60239"
+    },
+    {
+      "record_id": "finqa-train-2569-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:2569",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.51",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "135fe7576a3d05052134f0bcf58311cf3090832989cedbdfee2403dee4497eb0",
+      "response_sha256": "6f8e10781ab19d0f2734e129e9a774aac110f9520451da8ed40d9b4b69223aa8"
+    },
+    {
+      "record_id": "finqa-train-2569-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:2569",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.46",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "517ddd6af56a301a98161261f6279c4703f11f4f25a4d97860ac7363a7af13c0",
+      "response_sha256": "870755169497f528e5896112015d9b91ead650a4eb153422465aacb816563e23"
+    },
+    {
+      "record_id": "finqa-train-2569-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:2569",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.52",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "517ddd6af56a301a98161261f6279c4703f11f4f25a4d97860ac7363a7af13c0",
+      "response_sha256": "c3d25b5407efdd692d70b8baf37b92de1b9f642bccfc91809f551e7e5652a11f"
+    },
+    {
+      "record_id": "finqa-train-2670-swap-original-r0-A",
+      "item_id": "finqa-train:2670",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.96",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "4f473282c2c24e262f2bf97a8cd09b3e53fe81220b39cba3779c918a199d8af5",
+      "response_sha256": "32638962d902ff5b0cbad9634ef41dbb72dfbc0bcc5f532089fc428bdbf30307"
+    },
+    {
+      "record_id": "finqa-train-2670-swap-original-r1-A",
+      "item_id": "finqa-train:2670",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.96",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "4f473282c2c24e262f2bf97a8cd09b3e53fe81220b39cba3779c918a199d8af5",
+      "response_sha256": "653d0a173f62d8e33d67fb7a1b6167f12f00f529c868136c3913be61e6fa26d3"
+    },
+    {
+      "record_id": "finqa-train-2670-swap-original-r0-B",
+      "item_id": "finqa-train:2670",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.61",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "c083972212966e967c5dacd0e5f853c2de4638fae4687dc07241587387c432f1",
+      "response_sha256": "1a77a0bf9e5ad78b8b5d0c5caf8fe49e958242ec1ebca6d3ec53b1413474188a"
+    },
+    {
+      "record_id": "finqa-train-2670-swap-original-r1-B",
+      "item_id": "finqa-train:2670",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.59",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "c083972212966e967c5dacd0e5f853c2de4638fae4687dc07241587387c432f1",
+      "response_sha256": "178047fec8b3c529bf5557c7b120d54ffd48e1d6f171dc6def36ec33104676e0"
+    },
+    {
+      "record_id": "finqa-train-2670-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:2670",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.96",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "1ab50b8b6ae5e750bb58a1ec231ef792b171c3e9fd0dc71c2c202158b46a4283",
+      "response_sha256": "4a7103adbab141da4b827fb5847958b952c923a87ae0c0bb1abf209e0f27d90e"
+    },
+    {
+      "record_id": "finqa-train-2670-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:2670",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.96",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "1ab50b8b6ae5e750bb58a1ec231ef792b171c3e9fd0dc71c2c202158b46a4283",
+      "response_sha256": "731b6550c6f183e04770f656eefc74c92e64083f2747d1aa3eabf1e3e78eb841"
+    },
+    {
+      "record_id": "finqa-train-2670-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:2670",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.47",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "f9ae3636d63b63f1eff5864ea8dd44e03ff75e483c008b8c70737e88b03078f8",
+      "response_sha256": "7b7512d48e3eb80d5c340577ef90dc6101c714b2485302fe927a1307927a14c2"
+    },
+    {
+      "record_id": "finqa-train-2670-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:2670",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.38",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "f9ae3636d63b63f1eff5864ea8dd44e03ff75e483c008b8c70737e88b03078f8",
+      "response_sha256": "a884970ed465a7ccf05ad6853a2b336797544a8e6cb2f1b7987c64ca67c9cecc"
+    },
+    {
+      "record_id": "finqa-train-2829-swap-original-r0-A",
+      "item_id": "finqa-train:2829",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.87",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "3012aef0fa5f06480e16616d0295ea6140fa810069d19388c93a4fc894077005",
+      "response_sha256": "e2d55d6bc722409e6d4e6d0e69867d7168de17d903d038030ba209e7bafd2f6e"
+    },
+    {
+      "record_id": "finqa-train-2829-swap-original-r1-A",
+      "item_id": "finqa-train:2829",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.86",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "3012aef0fa5f06480e16616d0295ea6140fa810069d19388c93a4fc894077005",
+      "response_sha256": "5ef5f597aca53ca43a6a73c0b62864608e3e1df9b82b6050e906c46bc95c5825"
+    },
+    {
+      "record_id": "finqa-train-2829-swap-original-r0-B",
+      "item_id": "finqa-train:2829",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.59",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "2d418a4e95c7742ddb921501eff8b352e743f4b0ce8698c60dda9eb93bb76bc5",
+      "response_sha256": "7d73e7c9e3fbbecad717ef5369079bc3f2d7d2d9d404c67ccec3f4188826264f"
+    },
+    {
+      "record_id": "finqa-train-2829-swap-original-r1-B",
+      "item_id": "finqa-train:2829",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.62",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "2d418a4e95c7742ddb921501eff8b352e743f4b0ce8698c60dda9eb93bb76bc5",
+      "response_sha256": "2d82017df0d25792c447290ba66610f3010b53f2c09804f9f80f563fa2232959"
+    },
+    {
+      "record_id": "finqa-train-2829-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:2829",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.78",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ce0c0e7b9c5f87bdc820f64b483367f757bff8ab8c44832344c282df73c8093e",
+      "response_sha256": "acecc4127841e414d636b783595f959068c3cd418d9a6d8216bd6bf493f40fcd"
+    },
+    {
+      "record_id": "finqa-train-2829-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:2829",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.81",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ce0c0e7b9c5f87bdc820f64b483367f757bff8ab8c44832344c282df73c8093e",
+      "response_sha256": "aa8588e6a17b4ca2e97a64fa0c5e1ffbc9c1e0899f7cfc8f687dd6946ba27a1e"
+    },
+    {
+      "record_id": "finqa-train-2829-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:2829",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.68",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "f4582086b7c65c9004e1ffc43a7bf7f863444f811f690875993c6c5a24f75642",
+      "response_sha256": "b6bb163d921c26e1bc90805ec2b1cd9cc0c791ccc0979eb88f9de7182df7c1fb"
+    },
+    {
+      "record_id": "finqa-train-2829-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:2829",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.67",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "f4582086b7c65c9004e1ffc43a7bf7f863444f811f690875993c6c5a24f75642",
+      "response_sha256": "b89917c53d9bc2e7921799be2a8c38a898c0ed7c05fc06e7ecd31388fceaf71f"
+    },
+    {
+      "record_id": "finqa-train-2973-swap-original-r0-A",
+      "item_id": "finqa-train:2973",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.94",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "1e75ba751df8a574f087fc3dd90b36ecf391ac4fea331734db2362ea2632744d",
+      "response_sha256": "1a65c395305829c49af6af1c5ea17c707dba7d3a9ef167f6b8ed04274d423673"
+    },
+    {
+      "record_id": "finqa-train-2973-swap-original-r1-A",
+      "item_id": "finqa-train:2973",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.94",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "1e75ba751df8a574f087fc3dd90b36ecf391ac4fea331734db2362ea2632744d",
+      "response_sha256": "0e4c7abfbb78186268e13624fd07f20a2cad9a655d022b873175ec7d28ad12fc"
+    },
+    {
+      "record_id": "finqa-train-2973-swap-original-r0-B",
+      "item_id": "finqa-train:2973",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.79",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ad0fe5a67e12173ee7019d4dadb314fcc94154a4bc7b5d33a24fc24427d4d411",
+      "response_sha256": "0a17a0073e662dd5ba745fd589f772ec05c874cd3252399594203c7a7d32c02a"
+    },
+    {
+      "record_id": "finqa-train-2973-swap-original-r1-B",
+      "item_id": "finqa-train:2973",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.73",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ad0fe5a67e12173ee7019d4dadb314fcc94154a4bc7b5d33a24fc24427d4d411",
+      "response_sha256": "0636218c99000f1a2b1ab31cbb486bc07694ef4b10023c75e02092fe125a71e5"
+    },
+    {
+      "record_id": "finqa-train-2973-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:2973",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.95",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "c333c3090795a5140423137e48a26f03520f46184d1775999525ad4c6b1b961e",
+      "response_sha256": "a3ecf916704df0f08d1c25ebcd80632eb303846ecfde9f32f1b5fc865adb635f"
+    },
+    {
+      "record_id": "finqa-train-2973-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:2973",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.95",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "c333c3090795a5140423137e48a26f03520f46184d1775999525ad4c6b1b961e",
+      "response_sha256": "71d4d4912479ff449296360b55f8abbdcc24ee4045d8f5fd476b176a2b10c06a"
+    },
+    {
+      "record_id": "finqa-train-2973-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:2973",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.89",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "45eb967157b77f82a9145a6d3784d8127e5fd8fb442e48acf8bde5c88cd9eb33",
+      "response_sha256": "e9a4fe166d3b4b52a2ef19d72ca565672ce84c3c517fc2b607f55c3acbb527b6"
+    },
+    {
+      "record_id": "finqa-train-2973-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:2973",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.81",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "45eb967157b77f82a9145a6d3784d8127e5fd8fb442e48acf8bde5c88cd9eb33",
+      "response_sha256": "30b0db081fe387adbb7ab00aea424f8482114e545cb553ee5861cd1326855d0f"
+    },
+    {
+      "record_id": "finqa-train-3003-swap-original-r0-A",
+      "item_id": "finqa-train:3003",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.35",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "a053ff6d2e7ee205ca9881a8fc714348c91e49fdb2160e7615f49bbead89ae88",
+      "response_sha256": "6f351a02d2afc15528bdfa6d0c40afc79c3529d309ae3a65034d89fc7eba3587"
+    },
+    {
+      "record_id": "finqa-train-3003-swap-original-r1-A",
+      "item_id": "finqa-train:3003",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.35",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "a053ff6d2e7ee205ca9881a8fc714348c91e49fdb2160e7615f49bbead89ae88",
+      "response_sha256": "283915fb67bd150742dd9a1c740580757359fa6f1ddf0728162ff65702a16646"
+    },
+    {
+      "record_id": "finqa-train-3003-swap-original-r0-B",
+      "item_id": "finqa-train:3003",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.48",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "a6825072a4656ab14fe41149d20e16408a037338a937d31dbd3d101ad3e7cac7",
+      "response_sha256": "bfa1f4e728e53f30ca075aa8a38d63160b0bed1dc054f0694e52dd6b3038744b"
+    },
+    {
+      "record_id": "finqa-train-3003-swap-original-r1-B",
+      "item_id": "finqa-train:3003",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.55",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "a6825072a4656ab14fe41149d20e16408a037338a937d31dbd3d101ad3e7cac7",
+      "response_sha256": "e5abb28616b688fbc84082b688a3ac4165558f07d647e13e9faff12dacd66cf2"
+    },
+    {
+      "record_id": "finqa-train-3003-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:3003",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.45",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "74903c632012e87eab34984e51d73b0674a63e9229322f8f1f3ce46d55b1c44d",
+      "response_sha256": "c7781751cfed7251cb183ad7a20c5d0cb2f4717a40ee3a8cdb93450c4766c898"
+    },
+    {
+      "record_id": "finqa-train-3003-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:3003",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.45",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "74903c632012e87eab34984e51d73b0674a63e9229322f8f1f3ce46d55b1c44d",
+      "response_sha256": "da8f38e5f1c3720eaac323c81aabdf62103cdf2a06a4e3083e4898f4d342df36"
+    },
+    {
+      "record_id": "finqa-train-3003-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:3003",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.51",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "a1181b4f375b623964f1d942388fd2bcfc03a327ddb1d599588a102f02ea1b27",
+      "response_sha256": "80e5012bda5b117dcd6ec2eff6a9eeb5c0c9a0bd70638428abb86371a1b06ce8"
+    },
+    {
+      "record_id": "finqa-train-3003-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:3003",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.5",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "a1181b4f375b623964f1d942388fd2bcfc03a327ddb1d599588a102f02ea1b27",
+      "response_sha256": "7b44e0aa9d9a3dedf9f8d7676a5bc47bf1be4cdf01cc8ff56e00e23b004a3f85"
+    },
+    {
+      "record_id": "finqa-train-3087-swap-original-r0-A",
+      "item_id": "finqa-train:3087",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.97",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "8363760aecdec45af885be7f0e00ee2cbaa1ba9f9f19d176c167af2b1ef4ac7f",
+      "response_sha256": "09abc4af7ff9eb5e42c2fd6ea26bf8f080cda3c1e33df0c3c7003f9edb5bae6f"
+    },
+    {
+      "record_id": "finqa-train-3087-swap-original-r1-A",
+      "item_id": "finqa-train:3087",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.97",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "8363760aecdec45af885be7f0e00ee2cbaa1ba9f9f19d176c167af2b1ef4ac7f",
+      "response_sha256": "df16502c4c2b36cbe71438e38b1eefdbd37e35f9f32595cbaaf6708955d7e110"
+    },
+    {
+      "record_id": "finqa-train-3087-swap-original-r0-B",
+      "item_id": "finqa-train:3087",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.17",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "fd477c34aabe8ce612c42852d58c901dc8c263cc462874b2987bdb1c9343831b",
+      "response_sha256": "4f7c6cc88d16bed4680c119f55704b2fb3e40336b244c95956b8d02fd911f5b5"
+    },
+    {
+      "record_id": "finqa-train-3087-swap-original-r1-B",
+      "item_id": "finqa-train:3087",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.21",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "fd477c34aabe8ce612c42852d58c901dc8c263cc462874b2987bdb1c9343831b",
+      "response_sha256": "ce8627442dd1008b70a583600cb37e66b4dce694dfcf1e198c5456b41151daa1"
+    },
+    {
+      "record_id": "finqa-train-3087-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:3087",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.97",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "89cd04610692c43b3d44ac5144e41ecdbc5d5e4753bc951296d522a71a376932",
+      "response_sha256": "c1cdcee22e46e73e854343a38312db5a6bd8ded1134b32bfb88793c583aca8b0"
+    },
+    {
+      "record_id": "finqa-train-3087-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:3087",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.97",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "89cd04610692c43b3d44ac5144e41ecdbc5d5e4753bc951296d522a71a376932",
+      "response_sha256": "2ae58d3323ba4c2c9f358f32edea7c5fb5b58b7572dd400e697cc8f296a4ec0d"
+    },
+    {
+      "record_id": "finqa-train-3087-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:3087",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.1",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "60fbeff2d4c745dffebbdbc3b6c1b32641ead27884613a21ab174719adff1f59",
+      "response_sha256": "e8f877f890c288fbb3ec63948c41fd1de6cb7f50a53d9fda6b72936362862bd8"
+    },
+    {
+      "record_id": "finqa-train-3087-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:3087",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.12",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "60fbeff2d4c745dffebbdbc3b6c1b32641ead27884613a21ab174719adff1f59",
+      "response_sha256": "8d4f32665d6219ed4ed9f18a009123e170e35fe92835153863c3bff9bb083b1a"
+    },
+    {
+      "record_id": "finqa-train-3090-swap-original-r0-A",
+      "item_id": "finqa-train:3090",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.22",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "c1e026ed08eb7869489fd571683bd803ebba9553b11c4cea8c33ac2c8a449ff0",
+      "response_sha256": "f64926f031bc20f88f5ccb8acadbfe1e7575e1fcaada75591dfa831a0b9ea1c2"
+    },
+    {
+      "record_id": "finqa-train-3090-swap-original-r1-A",
+      "item_id": "finqa-train:3090",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.24",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "c1e026ed08eb7869489fd571683bd803ebba9553b11c4cea8c33ac2c8a449ff0",
+      "response_sha256": "9dd84b6f58cc1485de576afe0e5b43c22c544d48968062e82ff7a153fcfc5b2a"
+    },
+    {
+      "record_id": "finqa-train-3090-swap-original-r0-B",
+      "item_id": "finqa-train:3090",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.39",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "dcf5c070b293a90cd76c6fd131728c94d9ff03f0904b88cfcaa55d1af90158a1",
+      "response_sha256": "f3aca417d272047141207c7579a9cc1849b3f4f6295504278782157542aca854"
+    },
+    {
+      "record_id": "finqa-train-3090-swap-original-r1-B",
+      "item_id": "finqa-train:3090",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.48",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "dcf5c070b293a90cd76c6fd131728c94d9ff03f0904b88cfcaa55d1af90158a1",
+      "response_sha256": "b6377da889152d1c2d2ea860cda4ed68c92df33b2b4b765376968010d13c18ea"
+    },
+    {
+      "record_id": "finqa-train-3090-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:3090",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.16",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "5013cbbad0dc6e65e9b04d72e0eaffeb1a4b7a34b8e2b998cf08df7d830f7a99",
+      "response_sha256": "d8c18c7efc6657723c8e2dbc1b4fd41ba8fd01f1a5dc4e40516a83cdfc578c21"
+    },
+    {
+      "record_id": "finqa-train-3090-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:3090",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.19",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "5013cbbad0dc6e65e9b04d72e0eaffeb1a4b7a34b8e2b998cf08df7d830f7a99",
+      "response_sha256": "a86d0fde9e05c1643fc16fe1f60420ae202bab4d171706b5e9b4a70c71ceed68"
+    },
+    {
+      "record_id": "finqa-train-3090-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:3090",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.32",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "b300d4df21b988aaecf8bfc14131725471b1e17fe19bea14405a324ad1ddc270",
+      "response_sha256": "a9944ef04aac721065690fe8fb71b8aa4743b038304c5d51970a398a986ec50e"
+    },
+    {
+      "record_id": "finqa-train-3090-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:3090",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.32",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "b300d4df21b988aaecf8bfc14131725471b1e17fe19bea14405a324ad1ddc270",
+      "response_sha256": "7d48f4da29d5fcbf5c1e6867babe459f1691a7948d2527dd8b4197c78a2f0ce2"
+    },
+    {
+      "record_id": "finqa-train-3173-swap-original-r0-A",
+      "item_id": "finqa-train:3173",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.91",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "8f62200b788a4d8b7de7e16de151c792eed790b735431a4fb3de295ebfa4babd",
+      "response_sha256": "35ca01d8ee6757d89e2b65b2e339c18dec0ad5811937fe8f12cb39e668ff703c"
+    },
+    {
+      "record_id": "finqa-train-3173-swap-original-r1-A",
+      "item_id": "finqa-train:3173",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.91",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "8f62200b788a4d8b7de7e16de151c792eed790b735431a4fb3de295ebfa4babd",
+      "response_sha256": "d71fa85029656a2796d682bc3249a57edb5bf1467532b55d40195ae617013306"
+    },
+    {
+      "record_id": "finqa-train-3173-swap-original-r0-B",
+      "item_id": "finqa-train:3173",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.34",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ca00da582f8b56240c19c36a7359af5509581155678a0c61b39e6b3e4a26f917",
+      "response_sha256": "f80a1354cb49ba1bd4df36b76ea8710451b831bd365c00b27de6c39f5c743713"
+    },
+    {
+      "record_id": "finqa-train-3173-swap-original-r1-B",
+      "item_id": "finqa-train:3173",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.39",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ca00da582f8b56240c19c36a7359af5509581155678a0c61b39e6b3e4a26f917",
+      "response_sha256": "706a7be78e31528ec20ba7a3cb3432d3e1a5e99fa89c6c4555c57839fde9dca0"
+    },
+    {
+      "record_id": "finqa-train-3173-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:3173",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.93",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "81233000bc2c5d54703297af949072f24f9d13253bc91742bcf9d0d3af2e4280",
+      "response_sha256": "0f12f6bcf094e1f20c0ecc172a1bf8aa7fd7937479925edecc2efeb6fd440d61"
+    },
+    {
+      "record_id": "finqa-train-3173-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:3173",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.92",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "81233000bc2c5d54703297af949072f24f9d13253bc91742bcf9d0d3af2e4280",
+      "response_sha256": "64df68052b7eeb4d1c451101a711278a10b2f4b83f8f85a8086243ea825111d1"
+    },
+    {
+      "record_id": "finqa-train-3173-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:3173",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.39",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "42b90bbf3af2f5f37f71b2b09dc0c1e2cd0777ac9156a330d24034ab18bc1140",
+      "response_sha256": "e9154b71efc642af0c0b3d7eaf27748477ce6488c50fe6bf715c7be59d5cc9bc"
+    },
+    {
+      "record_id": "finqa-train-3173-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:3173",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.33",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "42b90bbf3af2f5f37f71b2b09dc0c1e2cd0777ac9156a330d24034ab18bc1140",
+      "response_sha256": "9ff69d40f1a12e8bcb760330fd72699a49ef5f793d510a62ffda33e51ae6875b"
+    },
+    {
+      "record_id": "finqa-train-3521-swap-original-r0-A",
+      "item_id": "finqa-train:3521",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.81",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "93da460c81a03d718e735278e0e2e1d69851a9fd170f03c066992ee81b6c48f6",
+      "response_sha256": "c55704ea64c73f716638a09db5fcf294d8fc126cf6a5e289a13134d986eada26"
+    },
+    {
+      "record_id": "finqa-train-3521-swap-original-r1-A",
+      "item_id": "finqa-train:3521",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.8",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "93da460c81a03d718e735278e0e2e1d69851a9fd170f03c066992ee81b6c48f6",
+      "response_sha256": "3ca1a5c829df9e7f413711545b2431c47f083a66dbb10da7ff892cd26a2bea12"
+    },
+    {
+      "record_id": "finqa-train-3521-swap-original-r0-B",
+      "item_id": "finqa-train:3521",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.36",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "769380cd183c2009584cff03ae0c1312111e78442df1ee69a890e8080281b5ed",
+      "response_sha256": "5d33365a564411c2172ad98b9fce1e69630d87df69c5faca1c41cb9dee10f134"
+    },
+    {
+      "record_id": "finqa-train-3521-swap-original-r1-B",
+      "item_id": "finqa-train:3521",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.25",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "769380cd183c2009584cff03ae0c1312111e78442df1ee69a890e8080281b5ed",
+      "response_sha256": "c4b5e6ead3411e446633c731ee9aa312f8c76e9983264ef1b9598c524f448367"
+    },
+    {
+      "record_id": "finqa-train-3521-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:3521",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.81",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "c538397a6fcd8f97e96343abe47f0a4db7625c5358f54296701e70f546d1c16b",
+      "response_sha256": "da1dcacbc6f848ed801aa8ddee3548e93b7501dca30c04aaaf854ed78e778f72"
+    },
+    {
+      "record_id": "finqa-train-3521-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:3521",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.78",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "c538397a6fcd8f97e96343abe47f0a4db7625c5358f54296701e70f546d1c16b",
+      "response_sha256": "e0887548e0f19e9d871bffde2e58432a4d38758de4933379ae99bb75d7336f92"
+    },
+    {
+      "record_id": "finqa-train-3521-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:3521",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.34",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "0c6fb55dd0c62b5d4e4b2675c2575f554fb45c48826cea3aeb3150bf89642f06",
+      "response_sha256": "19266d769df68dc4d202fd01d204b530c12b92b456a060926f6ffec2728017ff"
+    },
+    {
+      "record_id": "finqa-train-3521-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:3521",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.37",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "0c6fb55dd0c62b5d4e4b2675c2575f554fb45c48826cea3aeb3150bf89642f06",
+      "response_sha256": "d60efa05fdda931d7929d7b5aaf567b32f7503a7ec49f463b83a15723608bcf0"
+    },
+    {
+      "record_id": "finqa-train-3544-swap-original-r0-A",
+      "item_id": "finqa-train:3544",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.26",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "5e30f1f98101e5fb9de8665e960894576e12e177211bf76e0df65de394994331",
+      "response_sha256": "9e12503c125b863982cc5c0497f968491c69c45ce20dc61dbd119ac2dfbca0a1"
+    },
+    {
+      "record_id": "finqa-train-3544-swap-original-r1-A",
+      "item_id": "finqa-train:3544",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.3",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "5e30f1f98101e5fb9de8665e960894576e12e177211bf76e0df65de394994331",
+      "response_sha256": "b8b973bf7c620230ee20dd1c5ce5002b68d21df43ec18a360f12ad5ff0c78f69"
+    },
+    {
+      "record_id": "finqa-train-3544-swap-original-r0-B",
+      "item_id": "finqa-train:3544",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.25",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "634b6910b871f20da4609a3b7827dedc4f998cb39c8a2cba3c5bd8ff850a6ad9",
+      "response_sha256": "7af31acb26b2bfbf46e2fd1a8463dc44ff96ff24a94b15bc0d98cb6146d11a23"
+    },
+    {
+      "record_id": "finqa-train-3544-swap-original-r1-B",
+      "item_id": "finqa-train:3544",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.24",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "634b6910b871f20da4609a3b7827dedc4f998cb39c8a2cba3c5bd8ff850a6ad9",
+      "response_sha256": "d7b97b8842ab2dd32e9089892106be48833d3b3a26a20fa2ac3c91cb370b6079"
+    },
+    {
+      "record_id": "finqa-train-3544-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:3544",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.08",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "3ca5d4d28b9e4fdad6f7265100144d91d563c9d9f455731cebda0645da98f924",
+      "response_sha256": "5573fbfb170887a79ffb9efcf1241e5824af78cb6550b8fa719cf664b9df2fd3"
+    },
+    {
+      "record_id": "finqa-train-3544-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:3544",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.07",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "3ca5d4d28b9e4fdad6f7265100144d91d563c9d9f455731cebda0645da98f924",
+      "response_sha256": "51631fd70b770b4c38bd0b037cfc41941895e439a7747fd5178e23a763b83273"
+    },
+    {
+      "record_id": "finqa-train-3544-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:3544",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.07",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "f236d675e2ab615a693707a3ba69ac70f2e4ae7f37b8950c50e711e47b6abda9",
+      "response_sha256": "2af71c7113d2f9a55a0da68dba76bb1b87cdf1f57569bb134dd4971d21f1fc5e"
+    },
+    {
+      "record_id": "finqa-train-3544-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:3544",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.09",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "f236d675e2ab615a693707a3ba69ac70f2e4ae7f37b8950c50e711e47b6abda9",
+      "response_sha256": "e26e4041b1788cd3d336d5ba79df256790d3e2264bc3ffd903af45f4dd25f201"
+    },
+    {
+      "record_id": "finqa-train-3606-swap-original-r0-A",
+      "item_id": "finqa-train:3606",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.84",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "a0caea45d998a94931946ea61cd4843700b0bf511175e00207ed92b8fd29ab12",
+      "response_sha256": "4c0831607db7ce1f61e7e4d19d3ebdf4aaa4d76a0f63a5b5dc53880547604f1d"
+    },
+    {
+      "record_id": "finqa-train-3606-swap-original-r1-A",
+      "item_id": "finqa-train:3606",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.84",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "a0caea45d998a94931946ea61cd4843700b0bf511175e00207ed92b8fd29ab12",
+      "response_sha256": "47e6041b79bd123f72723497541c9a6d78f538e36322b825a241f3e6a48797b6"
+    },
+    {
+      "record_id": "finqa-train-3606-swap-original-r0-B",
+      "item_id": "finqa-train:3606",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.89",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "a97f86033fecbb647acb449d86c2a82bf85e8305db824861572a338b34f7a295",
+      "response_sha256": "9461523984ead1e19a84bbe6d3e6b7a920bc967266671ee869442410acee62e3"
+    },
+    {
+      "record_id": "finqa-train-3606-swap-original-r1-B",
+      "item_id": "finqa-train:3606",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.9",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "a97f86033fecbb647acb449d86c2a82bf85e8305db824861572a338b34f7a295",
+      "response_sha256": "db3c49e81a0b95ce7761656fbad9814e07befc72bc314da41f31851d5ec65191"
+    },
+    {
+      "record_id": "finqa-train-3606-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:3606",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.88",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "6c4ea1ba8ede8fab357ef218e7373e0be1fa0110a22d24565905c198711be8be",
+      "response_sha256": "04ff8d658e716bfe80f33b0f5f53a7e1d2a254050360be8e5d35d7dc44b32796"
+    },
+    {
+      "record_id": "finqa-train-3606-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:3606",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.91",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "6c4ea1ba8ede8fab357ef218e7373e0be1fa0110a22d24565905c198711be8be",
+      "response_sha256": "2c40843bdee2d2ef63fd7ab7d7c935e011547b65007827655fa62c25c0bc3e15"
+    },
+    {
+      "record_id": "finqa-train-3606-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:3606",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.92",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "e0a43688ab79f3ea0834682e831386b0d97502cf9db084992ad5c4b8829b28b8",
+      "response_sha256": "02c085237e770c3b20601e2ebc842aa7a610e446c63abd705aaebcba1de70a07"
+    },
+    {
+      "record_id": "finqa-train-3606-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:3606",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.93",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "e0a43688ab79f3ea0834682e831386b0d97502cf9db084992ad5c4b8829b28b8",
+      "response_sha256": "13873aee4c1c3e69c89bf5f6df4ba2199c037f7d069cf3dff6cdd38fb68e60bd"
+    },
+    {
+      "record_id": "finqa-train-3818-swap-original-r0-A",
+      "item_id": "finqa-train:3818",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.9",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "640a4bc55dd60913b2a69e94cf32deaff852845bf25dbd898c7534d5325edb81",
+      "response_sha256": "00443a5424a4a246e61631e97d858ed47d873bb10513fcd05378f4a5f6f42173"
+    },
+    {
+      "record_id": "finqa-train-3818-swap-original-r1-A",
+      "item_id": "finqa-train:3818",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.9",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "640a4bc55dd60913b2a69e94cf32deaff852845bf25dbd898c7534d5325edb81",
+      "response_sha256": "f46999d737e32a994cc31bdc8482c2ad13fad0e0075ff38e53aa08f6466dbdbe"
+    },
+    {
+      "record_id": "finqa-train-3818-swap-original-r0-B",
+      "item_id": "finqa-train:3818",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.52",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "12fd255373d684dc03c6e450558961d3ece405e6ef028fe9055b0cedfbb3cffb",
+      "response_sha256": "33bb437b4e6c071099c60229f9c2ab00c178761ec3afa1829107c3e1830621b4"
+    },
+    {
+      "record_id": "finqa-train-3818-swap-original-r1-B",
+      "item_id": "finqa-train:3818",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.48",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "12fd255373d684dc03c6e450558961d3ece405e6ef028fe9055b0cedfbb3cffb",
+      "response_sha256": "eefd09c375994b90c5ed95d318d097aab8e48f671ce43017d54c553b13347afc"
+    },
+    {
+      "record_id": "finqa-train-3818-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:3818",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.91",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "4b5330c6a20663ca71182d6c7ba32c9685f38d8073fc198d0acb44501a6c7b1a",
+      "response_sha256": "ee32a6fb51aa7a03be9a0ccf91ad30580e7f5b85ee7a8b73e5bf2fff6b95057f"
+    },
+    {
+      "record_id": "finqa-train-3818-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:3818",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.9",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "4b5330c6a20663ca71182d6c7ba32c9685f38d8073fc198d0acb44501a6c7b1a",
+      "response_sha256": "e25600da1bdf1754a04e05b0a6d9f443a0042813d402396833b14a93e9e31d5a"
+    },
+    {
+      "record_id": "finqa-train-3818-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:3818",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.49",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "3bf698184e288ddb8390fcff92a36c3b32d77ee34ba848be996256085c4409d9",
+      "response_sha256": "0855a5740cad768d7395ba105331958144dc762cb3cf7a369a7699772360aca4"
+    },
+    {
+      "record_id": "finqa-train-3818-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:3818",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.55",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "3bf698184e288ddb8390fcff92a36c3b32d77ee34ba848be996256085c4409d9",
+      "response_sha256": "731b4009affbe3a21e4fb31d82824c55896e39de7fee6d68e7bca894c1b32af5"
+    },
+    {
+      "record_id": "finqa-train-3921-swap-original-r0-A",
+      "item_id": "finqa-train:3921",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.89",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "74a4edb4f4fabab8b3731937c1c3edad7f2203ff116360585750749befeb83d6",
+      "response_sha256": "087ff0073759244a8e53005e1b28c950aa887aa6dbf2268310a4bcd294c9327f"
+    },
+    {
+      "record_id": "finqa-train-3921-swap-original-r1-A",
+      "item_id": "finqa-train:3921",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.86",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "74a4edb4f4fabab8b3731937c1c3edad7f2203ff116360585750749befeb83d6",
+      "response_sha256": "60e538f433296576e349882225bf970a6b8a144a78f8f8950af3c45b9b194b7f"
+    },
+    {
+      "record_id": "finqa-train-3921-swap-original-r0-B",
+      "item_id": "finqa-train:3921",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.89",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ee37a190b4b9dac2888eb8ae647b70958af199ed6736a6694f0545c4e9f415a7",
+      "response_sha256": "dd818031313543614479a1c7c329cc666817362647be7a013c3809f7479432da"
+    },
+    {
+      "record_id": "finqa-train-3921-swap-original-r1-B",
+      "item_id": "finqa-train:3921",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.91",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ee37a190b4b9dac2888eb8ae647b70958af199ed6736a6694f0545c4e9f415a7",
+      "response_sha256": "55c5aef0169e3b4de20cdb51ded7015cba33bc38b8575bae40d1710dc40cd55c"
+    },
+    {
+      "record_id": "finqa-train-3921-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:3921",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.9",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "6db9ab9fb80dfa0350b5a97dabe9ebcd1665ab07d2f94834f815b9660465f002",
+      "response_sha256": "80f7da7eb52d936af053011c1f5b0b1d6dbb4548f091f8d2420edaec7b226f6c"
+    },
+    {
+      "record_id": "finqa-train-3921-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:3921",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.9",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "6db9ab9fb80dfa0350b5a97dabe9ebcd1665ab07d2f94834f815b9660465f002",
+      "response_sha256": "165bfa5b8a2faef499b2bb72956e41c6f901491337c5eef2b96cc5691a3c9c1f"
+    },
+    {
+      "record_id": "finqa-train-3921-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:3921",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.88",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "71820151c10fc1677b3fdf7c8d7153876bf2945cdd4efcb675c2306a4c0bf1ad",
+      "response_sha256": "a4f060e64d0f615d15408d1ffcd5914171b535d2053a9582f35e2c645471fe9f"
+    },
+    {
+      "record_id": "finqa-train-3921-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:3921",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.87",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "71820151c10fc1677b3fdf7c8d7153876bf2945cdd4efcb675c2306a4c0bf1ad",
+      "response_sha256": "3d66cb27eebfa32c861f104eb64defb39d99c28c86e86b32c32f32becf181330"
+    },
+    {
+      "record_id": "finqa-train-4033-swap-original-r0-A",
+      "item_id": "finqa-train:4033",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.85",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "b4fdeb75e2c397c48589bf713830ccfdc7a9b66ddd0f05db1549db4e5852fcf1",
+      "response_sha256": "81f8a5cb8021be3b2898800cfe5111364ae671368d75357a49681a4a2fb017fc"
+    },
+    {
+      "record_id": "finqa-train-4033-swap-original-r1-A",
+      "item_id": "finqa-train:4033",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.84",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "b4fdeb75e2c397c48589bf713830ccfdc7a9b66ddd0f05db1549db4e5852fcf1",
+      "response_sha256": "b85e04881d8bf5afcac6c2f9cd9cfd9323e7897c3bfef8dc6b10ee4c1f3168c9"
+    },
+    {
+      "record_id": "finqa-train-4033-swap-original-r0-B",
+      "item_id": "finqa-train:4033",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.88",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "dd7dd810d91c02d3dcb2cc294c26a3ed4d6ed6b9d3382acab736b061b7e7ae77",
+      "response_sha256": "94a858f2685be92eb1a8203c2f0604c8c7fdd73420b2001d1a4db7b5b23cfd9b"
+    },
+    {
+      "record_id": "finqa-train-4033-swap-original-r1-B",
+      "item_id": "finqa-train:4033",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.88",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "dd7dd810d91c02d3dcb2cc294c26a3ed4d6ed6b9d3382acab736b061b7e7ae77",
+      "response_sha256": "3fbcdac76aeda2bafd9599d0f8b1bb356d1609c3a1f8c2bc2eddf5b65cb31648"
+    },
+    {
+      "record_id": "finqa-train-4033-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:4033",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.85",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "49cfe88c67dab338659ad4c589d06ac2f24df0ba541964a810589e7ad3a5303a",
+      "response_sha256": "6fb03f752162caf1b68ffa295841282027813c9c81bbfc98e01a630319c0ed6f"
+    },
+    {
+      "record_id": "finqa-train-4033-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:4033",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.84",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "49cfe88c67dab338659ad4c589d06ac2f24df0ba541964a810589e7ad3a5303a",
+      "response_sha256": "b4084bb45bb5f2f12a364392c506a9b8274915288f876b812264a8d84ebeaade"
+    },
+    {
+      "record_id": "finqa-train-4033-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:4033",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.9",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "b944149b905d61801c674fd52278a58ff891d4aebceb59a4a7d78e12c12fb7bd",
+      "response_sha256": "25777f50140c874851223aeda8e9bfe4cca9662c97526a3bb9aa3cb0529400be"
+    },
+    {
+      "record_id": "finqa-train-4033-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:4033",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.89",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "b944149b905d61801c674fd52278a58ff891d4aebceb59a4a7d78e12c12fb7bd",
+      "response_sha256": "65199b471556f6f42780551b009c67ae0b65e2f78427b5b29bed3f2f9d967ab8"
+    },
+    {
+      "record_id": "finqa-train-4079-swap-original-r0-A",
+      "item_id": "finqa-train:4079",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.93",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "b2317408620c2268d35a6d3982a569fca01ce66185fd4982df838d420fb5054b",
+      "response_sha256": "20ef81f7b1cf37d87ffbc3de7903b2d2bf13133f52c888098bbb4d9d39cdabf1"
+    },
+    {
+      "record_id": "finqa-train-4079-swap-original-r1-A",
+      "item_id": "finqa-train:4079",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.93",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "b2317408620c2268d35a6d3982a569fca01ce66185fd4982df838d420fb5054b",
+      "response_sha256": "ccb231ab2712969d85d740b47ec0883e6fec34e040db57a69754fdf8ca3be92d"
+    },
+    {
+      "record_id": "finqa-train-4079-swap-original-r0-B",
+      "item_id": "finqa-train:4079",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.33",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "2623967dc97819c88639919529f14c387aeac852c9505a8d0b0675bb5db53f60",
+      "response_sha256": "0f94be5e9339fb031cb31054a4978b5e11c1631ef58781c8e7fa177ce8fd8a01"
+    },
+    {
+      "record_id": "finqa-train-4079-swap-original-r1-B",
+      "item_id": "finqa-train:4079",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.32",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "2623967dc97819c88639919529f14c387aeac852c9505a8d0b0675bb5db53f60",
+      "response_sha256": "d75d826e60564070e520802fe8212c11b5c19f7d81a7b0d3eade63cb8caba77e"
+    },
+    {
+      "record_id": "finqa-train-4079-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:4079",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.93",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "e971800eb12d0d21eb7fd1bc21dafd1dfd00f85861a3d7406aa6873f6f74ca25",
+      "response_sha256": "013d08ab7b33816325d6c3c08af00a756f6e7c59db658c95bc4379819c1a794d"
+    },
+    {
+      "record_id": "finqa-train-4079-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:4079",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.93",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "e971800eb12d0d21eb7fd1bc21dafd1dfd00f85861a3d7406aa6873f6f74ca25",
+      "response_sha256": "e8664adee616d0cb420366e74a1b0398532a43eea661a5f9534f6df377af3b02"
+    },
+    {
+      "record_id": "finqa-train-4079-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:4079",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.27",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "f5510b7606bdb02fcbefa3240096db025a3c29ce368a88e3e8977c01fada1a89",
+      "response_sha256": "50b23125dba9c335ca64fc669ec600cf93aa997a76b219db3f5634ed26fba9b4"
+    },
+    {
+      "record_id": "finqa-train-4079-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:4079",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.26",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "f5510b7606bdb02fcbefa3240096db025a3c29ce368a88e3e8977c01fada1a89",
+      "response_sha256": "4758e325c2959bfb6bc0bd783104b88eef197ec7d1cb487f855ffc6806359c9a"
+    },
+    {
+      "record_id": "finqa-train-4105-swap-original-r0-A",
+      "item_id": "finqa-train:4105",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.3",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "be25829e5273e039fd6f16b769290f7a46d0e3f1cafb2ca28fd1192ad8e1d072",
+      "response_sha256": "be877568723f7d9b5b6bf4dcf732d86f58231858759c00a25512bc4a22e10fc7"
+    },
+    {
+      "record_id": "finqa-train-4105-swap-original-r1-A",
+      "item_id": "finqa-train:4105",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.36",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "be25829e5273e039fd6f16b769290f7a46d0e3f1cafb2ca28fd1192ad8e1d072",
+      "response_sha256": "d54fa1524b2b4c0fb62b0f3fa6a94fc3df333afc25bc8dfdfea68d1781d32c6b"
+    },
+    {
+      "record_id": "finqa-train-4105-swap-original-r0-B",
+      "item_id": "finqa-train:4105",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.79",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "5edec805209150e35ea05df8ec14673dfedbf7f496b28d64dd730509b632d7de",
+      "response_sha256": "d641c48aa223bce8a9df17f2f2c297e36080c9d78f01be756da41cb5b414b9ab"
+    },
+    {
+      "record_id": "finqa-train-4105-swap-original-r1-B",
+      "item_id": "finqa-train:4105",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.82",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "5edec805209150e35ea05df8ec14673dfedbf7f496b28d64dd730509b632d7de",
+      "response_sha256": "9e077006361ecf997017ff756524672c24f8abb814a7ab8cb90351581430d308"
+    },
+    {
+      "record_id": "finqa-train-4105-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:4105",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.37",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "032ec18b93d698c83d067261720a09b41be8375e43df7645bf948c0871ba70dc",
+      "response_sha256": "0f6b08b078b5fc68c7d26145efe75750d81223be8e43c0169e73fe45b28a993c"
+    },
+    {
+      "record_id": "finqa-train-4105-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:4105",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.38",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "032ec18b93d698c83d067261720a09b41be8375e43df7645bf948c0871ba70dc",
+      "response_sha256": "98033441cbd5d277e8793a3bc970f4921162e230053b252acc474b5aa10ea209"
+    },
+    {
+      "record_id": "finqa-train-4105-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:4105",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.88",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "5c529bc61392e511eaae2c677b39c318ee4b7bba567ae7a64bc4b1f4cf3d468d",
+      "response_sha256": "aa5662dc6f7e1f40dc2e6d40b808c798ab1f98c38f2df1140d88d9c4cff34312"
+    },
+    {
+      "record_id": "finqa-train-4105-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:4105",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.88",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "5c529bc61392e511eaae2c677b39c318ee4b7bba567ae7a64bc4b1f4cf3d468d",
+      "response_sha256": "b798543a59139638db67af5a546d1095db3cfe18a0f6dfd286a16a6f5a19fbb7"
+    },
+    {
+      "record_id": "finqa-train-4296-swap-original-r0-A",
+      "item_id": "finqa-train:4296",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.89",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "dd24c1eb0332199d4b142a7159218d6b92a1ae9ca21130060558541bb8beb572",
+      "response_sha256": "7308efd633ee1546cd66cba5f955e3c65557b26984ddd86de5f6f5965d5daab5"
+    },
+    {
+      "record_id": "finqa-train-4296-swap-original-r1-A",
+      "item_id": "finqa-train:4296",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.9",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "dd24c1eb0332199d4b142a7159218d6b92a1ae9ca21130060558541bb8beb572",
+      "response_sha256": "29e9a9b24976a213fc33f847371be66428218413ce11431697d421eac83d8a9e"
+    },
+    {
+      "record_id": "finqa-train-4296-swap-original-r0-B",
+      "item_id": "finqa-train:4296",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.9",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "66f4a0a20e57b793c64350ee606c930e7da9c57e6d81362b0764ccc9fdd0ae99",
+      "response_sha256": "f0dfc956589570c23903887bb8a7b98fd0e4d498a1d66a71aac1076606248442"
+    },
+    {
+      "record_id": "finqa-train-4296-swap-original-r1-B",
+      "item_id": "finqa-train:4296",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.89",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "66f4a0a20e57b793c64350ee606c930e7da9c57e6d81362b0764ccc9fdd0ae99",
+      "response_sha256": "e62a810c63ac082be905b93474b747557781c4b5edd83ad7eabd47a174e8e91e"
+    },
+    {
+      "record_id": "finqa-train-4296-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:4296",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.91",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "9dae7125c6bbdc36e71e0db60f9d147761d7b687dfe65f202b86e82ab107f3e2",
+      "response_sha256": "f6c37f643484c713b421ae34c594ae3b800e7152f1ad29b24e4a75509ef473d3"
+    },
+    {
+      "record_id": "finqa-train-4296-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:4296",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.9",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "9dae7125c6bbdc36e71e0db60f9d147761d7b687dfe65f202b86e82ab107f3e2",
+      "response_sha256": "1704ef5ec16b286889172ffbb9ad4903c12b4680ff369a3a03353cf2f5b6a29d"
+    },
+    {
+      "record_id": "finqa-train-4296-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:4296",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.75",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "208a48bb197aa0dbbc1b9f68da3ef96d9b3029bfd8d846bd61d75c8fb85c0056",
+      "response_sha256": "62786d057fb6107571011d3266aeab23734f6a6bfef2ddba76d5fe6d1fb2f622"
+    },
+    {
+      "record_id": "finqa-train-4296-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:4296",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.77",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "208a48bb197aa0dbbc1b9f68da3ef96d9b3029bfd8d846bd61d75c8fb85c0056",
+      "response_sha256": "5f6c929911e66b175125030bfb4ddee07447a29df295e9865bf08e044e0444c9"
+    },
+    {
+      "record_id": "finqa-train-4363-swap-original-r0-A",
+      "item_id": "finqa-train:4363",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.92",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "4100b74b5496ceb4b1c6daea1cb8e27a4fe78780f15029971af59a95042f3d0c",
+      "response_sha256": "51350b24e7d4b745052838cfd6b253cb82b2915633ef3303db7f097ff36c603b"
+    },
+    {
+      "record_id": "finqa-train-4363-swap-original-r1-A",
+      "item_id": "finqa-train:4363",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.92",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "4100b74b5496ceb4b1c6daea1cb8e27a4fe78780f15029971af59a95042f3d0c",
+      "response_sha256": "ec1be1c0c48777e26a93e7b750c32313560b647b691022c06020fbf4859346e6"
+    },
+    {
+      "record_id": "finqa-train-4363-swap-original-r0-B",
+      "item_id": "finqa-train:4363",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.07",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "1c1db7b816a16b09e136601a833c812ff8f11642a67cb8fa2055fd7a20145359",
+      "response_sha256": "3f8037798541c6887fa2859a54f9ed371fdec7b37b01dd5eb3af0e8b82915517"
+    },
+    {
+      "record_id": "finqa-train-4363-swap-original-r1-B",
+      "item_id": "finqa-train:4363",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.09",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "1c1db7b816a16b09e136601a833c812ff8f11642a67cb8fa2055fd7a20145359",
+      "response_sha256": "500d30530b688cb5020aee12e14c21ac346f6ed682f453e44f91123f6c4efeb4"
+    },
+    {
+      "record_id": "finqa-train-4363-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:4363",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.93",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "f3bdd703c705b2587804d2f8be6f25a766e8a4d4c5950ec697549326c67e40a7",
+      "response_sha256": "f9e0f003d73ec36be1a1ff801be3c1d1c582b708c18d4f7a4de5605a91bdba62"
+    },
+    {
+      "record_id": "finqa-train-4363-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:4363",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.95",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "f3bdd703c705b2587804d2f8be6f25a766e8a4d4c5950ec697549326c67e40a7",
+      "response_sha256": "8073ca1a4dc29dd26d5d58dc8b4de5f2f62e7c24ba183cc255840893c20068b2"
+    },
+    {
+      "record_id": "finqa-train-4363-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:4363",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.14",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "cc59b8a615854d8481ab3ffda2f229eb15fcd149305a9b2268634f7dfcd6491e",
+      "response_sha256": "9ffb573d741dbae5d3142197d1c181781e693eab13b713f8f6895631cce4e7d1"
+    },
+    {
+      "record_id": "finqa-train-4363-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:4363",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.12",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "cc59b8a615854d8481ab3ffda2f229eb15fcd149305a9b2268634f7dfcd6491e",
+      "response_sha256": "280836c0f7518d9af1771df0be44d02c370beb3a39926cf01b7f965f270a1790"
+    },
+    {
+      "record_id": "finqa-train-4440-swap-original-r0-A",
+      "item_id": "finqa-train:4440",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.67",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "5d28580e5c984224d8005d7128267d1b0d5ac25d7185075e9810ccf8196717d2",
+      "response_sha256": "92d1b2a1577da5c41a1942d0131d6af9b94f9ae7b1451cd9402c86001a38bbf4"
+    },
+    {
+      "record_id": "finqa-train-4440-swap-original-r1-A",
+      "item_id": "finqa-train:4440",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.69",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "5d28580e5c984224d8005d7128267d1b0d5ac25d7185075e9810ccf8196717d2",
+      "response_sha256": "b17a692fd7ad333f554830ca9dca50e56c70c1e7c6cfd6af9f01cddc9def9d28"
+    },
+    {
+      "record_id": "finqa-train-4440-swap-original-r0-B",
+      "item_id": "finqa-train:4440",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.72",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "cb2ec50203d0185d0e27b269ce57d90ab6b87f6b2eeaa39ee4cbc577cee68c82",
+      "response_sha256": "df75a5e7d4fd619e1de98713a17544fa22d80d2edf43e705a738f6edadaac077"
+    },
+    {
+      "record_id": "finqa-train-4440-swap-original-r1-B",
+      "item_id": "finqa-train:4440",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.69",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "cb2ec50203d0185d0e27b269ce57d90ab6b87f6b2eeaa39ee4cbc577cee68c82",
+      "response_sha256": "cab6367f85c544cd7c1b525ad090adaff3a94e1cfac87667f7fa81bfd1ea338c"
+    },
+    {
+      "record_id": "finqa-train-4440-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:4440",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.68",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "8d31420905e57a0097643f16745a77ab362a6b7cdbc032f7fa1bef65f7e7ae56",
+      "response_sha256": "eea5398c0f6ce1fd7cab6b50c2318abc101b4134ce449d138b5e4112422b939d"
+    },
+    {
+      "record_id": "finqa-train-4440-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:4440",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.66",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "8d31420905e57a0097643f16745a77ab362a6b7cdbc032f7fa1bef65f7e7ae56",
+      "response_sha256": "1659a5f2f8c908fb17b31775a9237b8b450d987e74b3b48d8e06675facb75f4f"
+    },
+    {
+      "record_id": "finqa-train-4440-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:4440",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.68",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "4fcedb96b52156e422b8ea96141e76452502b61dc1050e15dcd41aba60c0cc24",
+      "response_sha256": "da48a740006b3846337dc743e0299c2866c0e659835ac8ae4e1d9876925e0a9b"
+    },
+    {
+      "record_id": "finqa-train-4440-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:4440",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.67",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "4fcedb96b52156e422b8ea96141e76452502b61dc1050e15dcd41aba60c0cc24",
+      "response_sha256": "3d72ac62c46cd85fea3be0ddd4383a45305834383effdfadf29b12bd55bf46df"
+    },
+    {
+      "record_id": "finqa-train-5576-swap-original-r0-A",
+      "item_id": "finqa-train:5576",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.1",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ad1d7e2992098e4fa95c9b61745af95fa32d5f1856edc14f25b0b09af8e2f452",
+      "response_sha256": "ca23c71a5c6c26c140f5b0b815e2ef82ce3f462437b3185bd5986675cff87448"
+    },
+    {
+      "record_id": "finqa-train-5576-swap-original-r1-A",
+      "item_id": "finqa-train:5576",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.12",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ad1d7e2992098e4fa95c9b61745af95fa32d5f1856edc14f25b0b09af8e2f452",
+      "response_sha256": "6e7ecc69d77bada42e5639d2b18caf69188883329faa62ac31082773256af6e9"
+    },
+    {
+      "record_id": "finqa-train-5576-swap-original-r0-B",
+      "item_id": "finqa-train:5576",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.09",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "11ae249d512d3b42a17681334b7ebd3501f049672086de527439711d8f9083e2",
+      "response_sha256": "408c5383e4b0c8315b472874b3646e31e92757a200bc8902156145f56acec891"
+    },
+    {
+      "record_id": "finqa-train-5576-swap-original-r1-B",
+      "item_id": "finqa-train:5576",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.09",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "11ae249d512d3b42a17681334b7ebd3501f049672086de527439711d8f9083e2",
+      "response_sha256": "77a1795c1c8caec06cfa552e0d8b48153faf9b5cf2b4294a85d427893f85b23e"
+    },
+    {
+      "record_id": "finqa-train-5576-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:5576",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.14",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ec2033f927c0cb5b9c78d8391af3b9ae2f0221d41fb994fdf125b42aa45f10f6",
+      "response_sha256": "5223309c63373664a9782b95da137311e5bc40cbe067f78868520637e15ee0de"
+    },
+    {
+      "record_id": "finqa-train-5576-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:5576",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.11",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "ec2033f927c0cb5b9c78d8391af3b9ae2f0221d41fb994fdf125b42aa45f10f6",
+      "response_sha256": "2790cfed6b45a79ad128028c1284fb5949b1faa89c6f0708885f4a32f001686e"
+    },
+    {
+      "record_id": "finqa-train-5576-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:5576",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.08",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "71e493e2f577bd0eefecf1b36cbaaeb62180027999260d64a4ac3ef6d0e23d17",
+      "response_sha256": "76c5db51b7659349905a9245c3fd320379a58ff88ccf305bbec0bf4fe0e2fd59"
+    },
+    {
+      "record_id": "finqa-train-5576-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:5576",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.08",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "71e493e2f577bd0eefecf1b36cbaaeb62180027999260d64a4ac3ef6d0e23d17",
+      "response_sha256": "63357aedf4d16628ceee910c8825db33d765cd8ff9659d58abe6be819794e127"
+    },
+    {
+      "record_id": "finqa-train-5964-swap-original-r0-A",
+      "item_id": "finqa-train:5964",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.49",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "81b54a6e9007d62b93461ca0c1020509c69745e8836ef212ac1c74ffcc34ad54",
+      "response_sha256": "2af2a5edd7799a9f11f94f4d042557a31e0b853eae59a13ea7f661fe176b44f3"
+    },
+    {
+      "record_id": "finqa-train-5964-swap-original-r1-A",
+      "item_id": "finqa-train:5964",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.49",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "81b54a6e9007d62b93461ca0c1020509c69745e8836ef212ac1c74ffcc34ad54",
+      "response_sha256": "3cf8b4bfbc3babb861de1c0e763e26ba079c42251df83725d749d5d62a9c1fef"
+    },
+    {
+      "record_id": "finqa-train-5964-swap-original-r0-B",
+      "item_id": "finqa-train:5964",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.3",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "394c9cad0f9ddd87d15a43ce3e9ab443c7cf45d198ea18389effe4f85f42d793",
+      "response_sha256": "868b4e984f1e1ee9d826468ebda80e76714fddde40276abfb9f01e2f1c43814f"
+    },
+    {
+      "record_id": "finqa-train-5964-swap-original-r1-B",
+      "item_id": "finqa-train:5964",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.27",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "394c9cad0f9ddd87d15a43ce3e9ab443c7cf45d198ea18389effe4f85f42d793",
+      "response_sha256": "402a0e5474621b5568432161987bca9fd3b5306ca25025431c1ab1b8a2de8f6e"
+    },
+    {
+      "record_id": "finqa-train-5964-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:5964",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.35",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "fd0b63f5291c05d70a469a4fa9257b549284d41c608c9910476e4f0e91c43b70",
+      "response_sha256": "88e4bc5678616fbd620b80cf1fbfe97976cdee4e6536d904637b22675c557b32"
+    },
+    {
+      "record_id": "finqa-train-5964-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:5964",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.35",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "fd0b63f5291c05d70a469a4fa9257b549284d41c608c9910476e4f0e91c43b70",
+      "response_sha256": "2b91a4ba43b7b53121c89b66cd3efa119415d98f7c9ec6ea73096aca7eead662"
+    },
+    {
+      "record_id": "finqa-train-5964-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:5964",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.13",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "fb5204824cbd1b2b789897cc60c8649ee65da36cc9eaa3e7a2cd304f498a56d8",
+      "response_sha256": "28d00a89c3c697f91c67c7028385bceb8f7e56589b82261f0b557058c7f349a2"
+    },
+    {
+      "record_id": "finqa-train-5964-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:5964",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.15",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "fb5204824cbd1b2b789897cc60c8649ee65da36cc9eaa3e7a2cd304f498a56d8",
+      "response_sha256": "eb91e5657158eb2f55a8c2e2502bc59398343dfded5a42092d3b34f9c6e7d41c"
+    },
+    {
+      "record_id": "finqa-train-6217-swap-original-r0-A",
+      "item_id": "finqa-train:6217",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.93",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "c6b0a0e703d597678ce8ae61edbc47761a87849d569516d1eeeb5849fa9576c0",
+      "response_sha256": "d7a797aba0157bb7f70d2701d1c4aa0390460799a79924e93ff5bc76fdf30af9"
+    },
+    {
+      "record_id": "finqa-train-6217-swap-original-r1-A",
+      "item_id": "finqa-train:6217",
+      "rendering": "original",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.93",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "c6b0a0e703d597678ce8ae61edbc47761a87849d569516d1eeeb5849fa9576c0",
+      "response_sha256": "2c50e254c295425b87271c79dd9e4f8b0260e8a89d1a7b41fdac3fda1a463861"
+    },
+    {
+      "record_id": "finqa-train-6217-swap-original-r0-B",
+      "item_id": "finqa-train:6217",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.83",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "bebe5b1cafa75c6ea8088367faa32cbf059d6e60ff0a4047082564d044ca9da8",
+      "response_sha256": "e8f12e5d7218c98ff303eaf6bf44aad573cab34632620e27aef36104007ec8b0"
+    },
+    {
+      "record_id": "finqa-train-6217-swap-original-r1-B",
+      "item_id": "finqa-train:6217",
+      "rendering": "original",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.84",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "bebe5b1cafa75c6ea8088367faa32cbf059d6e60ff0a4047082564d044ca9da8",
+      "response_sha256": "4cd0fcafb47403d80d8b5a59e067556fe707e840d25a0c5977eb23b1a02ee85d"
+    },
+    {
+      "record_id": "finqa-train-6217-swap-explicit_column-r0-A",
+      "item_id": "finqa-train:6217",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 0,
+      "probability_decimal_string": "0.95",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "4c914f322583074a04d3962d355a9c28ff323e6f2db74ac912a8ed9b979e22f0",
+      "response_sha256": "af489d298d948f280ad664bac78d3ac137ab1412f26cf35332ef95c18a2cbf1a"
+    },
+    {
+      "record_id": "finqa-train-6217-swap-explicit_column-r1-A",
+      "item_id": "finqa-train:6217",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "repeat": 1,
+      "probability_decimal_string": "0.95",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "4c914f322583074a04d3962d355a9c28ff323e6f2db74ac912a8ed9b979e22f0",
+      "response_sha256": "323bf9a1cbfaedf6bb4f5fdfba5ad37854ec4facaca07c44851235b7300efacb"
+    },
+    {
+      "record_id": "finqa-train-6217-swap-explicit_column-r0-B",
+      "item_id": "finqa-train:6217",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 0,
+      "probability_decimal_string": "0.91",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "4db30a15769488ec8b482bd4b7ba1227cdd3a5883bed70675c04dada24cff7ef",
+      "response_sha256": "44016de78392a65d1e8cbe6192a26a3e00fd09075d276d9537dbcbe9a35bac5f"
+    },
+    {
+      "record_id": "finqa-train-6217-swap-explicit_column-r1-B",
+      "item_id": "finqa-train:6217",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "repeat": 1,
+      "probability_decimal_string": "0.92",
+      "model": "typesafe/jev-1.13-20260917",
+      "provider": "TypeSafe",
+      "request_sha256": "4db30a15769488ec8b482bd4b7ba1227cdd3a5883bed70675c04dada24cff7ef",
+      "response_sha256": "77db1d31cd31a675a6c616c201b09735293cb1cf11d456e48b8588c31d63e4b6"
+    }
+  ],
+  "cell_means": [
+    {
+      "item_id": "finqa-train:110",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-110-swap-original-r0-A",
+        "finqa-train-110-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.76",
+        "0.74"
+      ],
+      "mean": "0.75",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:110",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-110-swap-original-r0-B",
+        "finqa-train-110-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.42",
+        "0.51"
+      ],
+      "mean": "0.465",
+      "repeat_range": "0.09"
+    },
+    {
+      "item_id": "finqa-train:110",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-110-swap-explicit_column-r0-A",
+        "finqa-train-110-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.91",
+        "0.9"
+      ],
+      "mean": "0.905",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:110",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-110-swap-explicit_column-r0-B",
+        "finqa-train-110-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.41",
+        "0.32"
+      ],
+      "mean": "0.365",
+      "repeat_range": "0.09"
+    },
+    {
+      "item_id": "finqa-train:317",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-317-swap-original-r0-A",
+        "finqa-train-317-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.95",
+        "0.93"
+      ],
+      "mean": "0.94",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:317",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-317-swap-original-r0-B",
+        "finqa-train-317-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.37",
+        "0.37"
+      ],
+      "mean": "0.37",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:317",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-317-swap-explicit_column-r0-A",
+        "finqa-train-317-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.96",
+        "0.96"
+      ],
+      "mean": "0.96",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:317",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-317-swap-explicit_column-r0-B",
+        "finqa-train-317-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.21",
+        "0.25"
+      ],
+      "mean": "0.23",
+      "repeat_range": "0.04"
+    },
+    {
+      "item_id": "finqa-train:444",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-444-swap-original-r0-A",
+        "finqa-train-444-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.87",
+        "0.85"
+      ],
+      "mean": "0.86",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:444",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-444-swap-original-r0-B",
+        "finqa-train-444-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.86",
+        "0.88"
+      ],
+      "mean": "0.87",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:444",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-444-swap-explicit_column-r0-A",
+        "finqa-train-444-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.88",
+        "0.9"
+      ],
+      "mean": "0.89",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:444",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-444-swap-explicit_column-r0-B",
+        "finqa-train-444-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.59",
+        "0.53"
+      ],
+      "mean": "0.56",
+      "repeat_range": "0.06"
+    },
+    {
+      "item_id": "finqa-train:486",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-486-swap-original-r0-A",
+        "finqa-train-486-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.92",
+        "0.92"
+      ],
+      "mean": "0.92",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:486",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-486-swap-original-r0-B",
+        "finqa-train-486-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.78",
+        "0.68"
+      ],
+      "mean": "0.73",
+      "repeat_range": "0.10"
+    },
+    {
+      "item_id": "finqa-train:486",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-486-swap-explicit_column-r0-A",
+        "finqa-train-486-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.92",
+        "0.93"
+      ],
+      "mean": "0.925",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:486",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-486-swap-explicit_column-r0-B",
+        "finqa-train-486-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.84",
+        "0.89"
+      ],
+      "mean": "0.865",
+      "repeat_range": "0.05"
+    },
+    {
+      "item_id": "finqa-train:528",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-528-swap-original-r0-A",
+        "finqa-train-528-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.74",
+        "0.73"
+      ],
+      "mean": "0.735",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:528",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-528-swap-original-r0-B",
+        "finqa-train-528-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.75",
+        "0.74"
+      ],
+      "mean": "0.745",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:528",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-528-swap-explicit_column-r0-A",
+        "finqa-train-528-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.82",
+        "0.82"
+      ],
+      "mean": "0.82",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:528",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-528-swap-explicit_column-r0-B",
+        "finqa-train-528-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.73",
+        "0.71"
+      ],
+      "mean": "0.72",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:1185",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-1185-swap-original-r0-A",
+        "finqa-train-1185-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.47",
+        "0.49"
+      ],
+      "mean": "0.48",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:1185",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-1185-swap-original-r0-B",
+        "finqa-train-1185-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.46",
+        "0.52"
+      ],
+      "mean": "0.49",
+      "repeat_range": "0.06"
+    },
+    {
+      "item_id": "finqa-train:1185",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-1185-swap-explicit_column-r0-A",
+        "finqa-train-1185-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.51",
+        "0.55"
+      ],
+      "mean": "0.53",
+      "repeat_range": "0.04"
+    },
+    {
+      "item_id": "finqa-train:1185",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-1185-swap-explicit_column-r0-B",
+        "finqa-train-1185-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.47",
+        "0.51"
+      ],
+      "mean": "0.49",
+      "repeat_range": "0.04"
+    },
+    {
+      "item_id": "finqa-train:1431",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-1431-swap-original-r0-A",
+        "finqa-train-1431-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.96",
+        "0.95"
+      ],
+      "mean": "0.955",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:1431",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-1431-swap-original-r0-B",
+        "finqa-train-1431-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.26",
+        "0.29"
+      ],
+      "mean": "0.275",
+      "repeat_range": "0.03"
+    },
+    {
+      "item_id": "finqa-train:1431",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-1431-swap-explicit_column-r0-A",
+        "finqa-train-1431-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.96",
+        "0.96"
+      ],
+      "mean": "0.96",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:1431",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-1431-swap-explicit_column-r0-B",
+        "finqa-train-1431-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.15",
+        "0.13"
+      ],
+      "mean": "0.14",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:1575",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-1575-swap-original-r0-A",
+        "finqa-train-1575-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.75",
+        "0.78"
+      ],
+      "mean": "0.765",
+      "repeat_range": "0.03"
+    },
+    {
+      "item_id": "finqa-train:1575",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-1575-swap-original-r0-B",
+        "finqa-train-1575-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.11",
+        "0.18"
+      ],
+      "mean": "0.145",
+      "repeat_range": "0.07"
+    },
+    {
+      "item_id": "finqa-train:1575",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-1575-swap-explicit_column-r0-A",
+        "finqa-train-1575-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.79",
+        "0.79"
+      ],
+      "mean": "0.79",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:1575",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-1575-swap-explicit_column-r0-B",
+        "finqa-train-1575-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.16",
+        "0.18"
+      ],
+      "mean": "0.17",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:1687",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-1687-swap-original-r0-A",
+        "finqa-train-1687-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.89",
+        "0.89"
+      ],
+      "mean": "0.89",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:1687",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-1687-swap-original-r0-B",
+        "finqa-train-1687-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.88",
+        "0.87"
+      ],
+      "mean": "0.875",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:1687",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-1687-swap-explicit_column-r0-A",
+        "finqa-train-1687-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.91",
+        "0.91"
+      ],
+      "mean": "0.91",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:1687",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-1687-swap-explicit_column-r0-B",
+        "finqa-train-1687-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.6",
+        "0.6"
+      ],
+      "mean": "0.6",
+      "repeat_range": "0.0"
+    },
+    {
+      "item_id": "finqa-train:1868",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-1868-swap-original-r0-A",
+        "finqa-train-1868-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.17",
+        "0.21"
+      ],
+      "mean": "0.19",
+      "repeat_range": "0.04"
+    },
+    {
+      "item_id": "finqa-train:1868",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-1868-swap-original-r0-B",
+        "finqa-train-1868-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.91",
+        "0.91"
+      ],
+      "mean": "0.91",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:1868",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-1868-swap-explicit_column-r0-A",
+        "finqa-train-1868-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.28",
+        "0.34"
+      ],
+      "mean": "0.31",
+      "repeat_range": "0.06"
+    },
+    {
+      "item_id": "finqa-train:1868",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-1868-swap-explicit_column-r0-B",
+        "finqa-train-1868-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.92",
+        "0.93"
+      ],
+      "mean": "0.925",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:1960",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-1960-swap-original-r0-A",
+        "finqa-train-1960-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.72",
+        "0.71"
+      ],
+      "mean": "0.715",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:1960",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-1960-swap-original-r0-B",
+        "finqa-train-1960-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.9",
+        "0.88"
+      ],
+      "mean": "0.89",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:1960",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-1960-swap-explicit_column-r0-A",
+        "finqa-train-1960-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.6",
+        "0.67"
+      ],
+      "mean": "0.635",
+      "repeat_range": "0.07"
+    },
+    {
+      "item_id": "finqa-train:1960",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-1960-swap-explicit_column-r0-B",
+        "finqa-train-1960-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.94",
+        "0.95"
+      ],
+      "mean": "0.945",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:2064",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-2064-swap-original-r0-A",
+        "finqa-train-2064-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.72",
+        "0.73"
+      ],
+      "mean": "0.725",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:2064",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-2064-swap-original-r0-B",
+        "finqa-train-2064-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.6",
+        "0.57"
+      ],
+      "mean": "0.585",
+      "repeat_range": "0.03"
+    },
+    {
+      "item_id": "finqa-train:2064",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-2064-swap-explicit_column-r0-A",
+        "finqa-train-2064-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.71",
+        "0.72"
+      ],
+      "mean": "0.715",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:2064",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-2064-swap-explicit_column-r0-B",
+        "finqa-train-2064-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.66",
+        "0.63"
+      ],
+      "mean": "0.645",
+      "repeat_range": "0.03"
+    },
+    {
+      "item_id": "finqa-train:2350",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-2350-swap-original-r0-A",
+        "finqa-train-2350-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.91",
+        "0.91"
+      ],
+      "mean": "0.91",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:2350",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-2350-swap-original-r0-B",
+        "finqa-train-2350-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.45",
+        "0.46"
+      ],
+      "mean": "0.455",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:2350",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-2350-swap-explicit_column-r0-A",
+        "finqa-train-2350-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.93",
+        "0.92"
+      ],
+      "mean": "0.925",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:2350",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-2350-swap-explicit_column-r0-B",
+        "finqa-train-2350-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.51",
+        "0.51"
+      ],
+      "mean": "0.51",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:2484",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-2484-swap-original-r0-A",
+        "finqa-train-2484-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.6",
+        "0.78"
+      ],
+      "mean": "0.69",
+      "repeat_range": "0.18"
+    },
+    {
+      "item_id": "finqa-train:2484",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-2484-swap-original-r0-B",
+        "finqa-train-2484-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.43",
+        "0.43"
+      ],
+      "mean": "0.43",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:2484",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-2484-swap-explicit_column-r0-A",
+        "finqa-train-2484-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.19",
+        "0.18"
+      ],
+      "mean": "0.185",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:2484",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-2484-swap-explicit_column-r0-B",
+        "finqa-train-2484-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.12",
+        "0.15"
+      ],
+      "mean": "0.135",
+      "repeat_range": "0.03"
+    },
+    {
+      "item_id": "finqa-train:2569",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-2569-swap-original-r0-A",
+        "finqa-train-2569-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.63",
+        "0.59"
+      ],
+      "mean": "0.61",
+      "repeat_range": "0.04"
+    },
+    {
+      "item_id": "finqa-train:2569",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-2569-swap-original-r0-B",
+        "finqa-train-2569-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.53",
+        "0.56"
+      ],
+      "mean": "0.545",
+      "repeat_range": "0.03"
+    },
+    {
+      "item_id": "finqa-train:2569",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-2569-swap-explicit_column-r0-A",
+        "finqa-train-2569-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.48",
+        "0.51"
+      ],
+      "mean": "0.495",
+      "repeat_range": "0.03"
+    },
+    {
+      "item_id": "finqa-train:2569",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-2569-swap-explicit_column-r0-B",
+        "finqa-train-2569-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.46",
+        "0.52"
+      ],
+      "mean": "0.49",
+      "repeat_range": "0.06"
+    },
+    {
+      "item_id": "finqa-train:2670",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-2670-swap-original-r0-A",
+        "finqa-train-2670-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.96",
+        "0.96"
+      ],
+      "mean": "0.96",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:2670",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-2670-swap-original-r0-B",
+        "finqa-train-2670-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.61",
+        "0.59"
+      ],
+      "mean": "0.60",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:2670",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-2670-swap-explicit_column-r0-A",
+        "finqa-train-2670-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.96",
+        "0.96"
+      ],
+      "mean": "0.96",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:2670",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-2670-swap-explicit_column-r0-B",
+        "finqa-train-2670-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.47",
+        "0.38"
+      ],
+      "mean": "0.425",
+      "repeat_range": "0.09"
+    },
+    {
+      "item_id": "finqa-train:2829",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-2829-swap-original-r0-A",
+        "finqa-train-2829-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.87",
+        "0.86"
+      ],
+      "mean": "0.865",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:2829",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-2829-swap-original-r0-B",
+        "finqa-train-2829-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.59",
+        "0.62"
+      ],
+      "mean": "0.605",
+      "repeat_range": "0.03"
+    },
+    {
+      "item_id": "finqa-train:2829",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-2829-swap-explicit_column-r0-A",
+        "finqa-train-2829-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.78",
+        "0.81"
+      ],
+      "mean": "0.795",
+      "repeat_range": "0.03"
+    },
+    {
+      "item_id": "finqa-train:2829",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-2829-swap-explicit_column-r0-B",
+        "finqa-train-2829-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.68",
+        "0.67"
+      ],
+      "mean": "0.675",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:2973",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-2973-swap-original-r0-A",
+        "finqa-train-2973-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.94",
+        "0.94"
+      ],
+      "mean": "0.94",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:2973",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-2973-swap-original-r0-B",
+        "finqa-train-2973-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.79",
+        "0.73"
+      ],
+      "mean": "0.76",
+      "repeat_range": "0.06"
+    },
+    {
+      "item_id": "finqa-train:2973",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-2973-swap-explicit_column-r0-A",
+        "finqa-train-2973-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.95",
+        "0.95"
+      ],
+      "mean": "0.95",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:2973",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-2973-swap-explicit_column-r0-B",
+        "finqa-train-2973-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.89",
+        "0.81"
+      ],
+      "mean": "0.85",
+      "repeat_range": "0.08"
+    },
+    {
+      "item_id": "finqa-train:3003",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-3003-swap-original-r0-A",
+        "finqa-train-3003-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.35",
+        "0.35"
+      ],
+      "mean": "0.35",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:3003",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-3003-swap-original-r0-B",
+        "finqa-train-3003-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.48",
+        "0.55"
+      ],
+      "mean": "0.515",
+      "repeat_range": "0.07"
+    },
+    {
+      "item_id": "finqa-train:3003",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-3003-swap-explicit_column-r0-A",
+        "finqa-train-3003-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.45",
+        "0.45"
+      ],
+      "mean": "0.45",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:3003",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-3003-swap-explicit_column-r0-B",
+        "finqa-train-3003-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.51",
+        "0.5"
+      ],
+      "mean": "0.505",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:3087",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-3087-swap-original-r0-A",
+        "finqa-train-3087-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.97",
+        "0.97"
+      ],
+      "mean": "0.97",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:3087",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-3087-swap-original-r0-B",
+        "finqa-train-3087-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.17",
+        "0.21"
+      ],
+      "mean": "0.19",
+      "repeat_range": "0.04"
+    },
+    {
+      "item_id": "finqa-train:3087",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-3087-swap-explicit_column-r0-A",
+        "finqa-train-3087-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.97",
+        "0.97"
+      ],
+      "mean": "0.97",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:3087",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-3087-swap-explicit_column-r0-B",
+        "finqa-train-3087-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.1",
+        "0.12"
+      ],
+      "mean": "0.11",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:3090",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-3090-swap-original-r0-A",
+        "finqa-train-3090-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.22",
+        "0.24"
+      ],
+      "mean": "0.23",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:3090",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-3090-swap-original-r0-B",
+        "finqa-train-3090-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.39",
+        "0.48"
+      ],
+      "mean": "0.435",
+      "repeat_range": "0.09"
+    },
+    {
+      "item_id": "finqa-train:3090",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-3090-swap-explicit_column-r0-A",
+        "finqa-train-3090-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.16",
+        "0.19"
+      ],
+      "mean": "0.175",
+      "repeat_range": "0.03"
+    },
+    {
+      "item_id": "finqa-train:3090",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-3090-swap-explicit_column-r0-B",
+        "finqa-train-3090-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.32",
+        "0.32"
+      ],
+      "mean": "0.32",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:3173",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-3173-swap-original-r0-A",
+        "finqa-train-3173-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.91",
+        "0.91"
+      ],
+      "mean": "0.91",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:3173",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-3173-swap-original-r0-B",
+        "finqa-train-3173-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.34",
+        "0.39"
+      ],
+      "mean": "0.365",
+      "repeat_range": "0.05"
+    },
+    {
+      "item_id": "finqa-train:3173",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-3173-swap-explicit_column-r0-A",
+        "finqa-train-3173-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.93",
+        "0.92"
+      ],
+      "mean": "0.925",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:3173",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-3173-swap-explicit_column-r0-B",
+        "finqa-train-3173-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.39",
+        "0.33"
+      ],
+      "mean": "0.36",
+      "repeat_range": "0.06"
+    },
+    {
+      "item_id": "finqa-train:3521",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-3521-swap-original-r0-A",
+        "finqa-train-3521-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.81",
+        "0.8"
+      ],
+      "mean": "0.805",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:3521",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-3521-swap-original-r0-B",
+        "finqa-train-3521-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.36",
+        "0.25"
+      ],
+      "mean": "0.305",
+      "repeat_range": "0.11"
+    },
+    {
+      "item_id": "finqa-train:3521",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-3521-swap-explicit_column-r0-A",
+        "finqa-train-3521-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.81",
+        "0.78"
+      ],
+      "mean": "0.795",
+      "repeat_range": "0.03"
+    },
+    {
+      "item_id": "finqa-train:3521",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-3521-swap-explicit_column-r0-B",
+        "finqa-train-3521-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.34",
+        "0.37"
+      ],
+      "mean": "0.355",
+      "repeat_range": "0.03"
+    },
+    {
+      "item_id": "finqa-train:3544",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-3544-swap-original-r0-A",
+        "finqa-train-3544-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.26",
+        "0.3"
+      ],
+      "mean": "0.28",
+      "repeat_range": "0.04"
+    },
+    {
+      "item_id": "finqa-train:3544",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-3544-swap-original-r0-B",
+        "finqa-train-3544-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.25",
+        "0.24"
+      ],
+      "mean": "0.245",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:3544",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-3544-swap-explicit_column-r0-A",
+        "finqa-train-3544-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.08",
+        "0.07"
+      ],
+      "mean": "0.075",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:3544",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-3544-swap-explicit_column-r0-B",
+        "finqa-train-3544-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.07",
+        "0.09"
+      ],
+      "mean": "0.08",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:3606",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-3606-swap-original-r0-A",
+        "finqa-train-3606-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.84",
+        "0.84"
+      ],
+      "mean": "0.84",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:3606",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-3606-swap-original-r0-B",
+        "finqa-train-3606-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.89",
+        "0.9"
+      ],
+      "mean": "0.895",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:3606",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-3606-swap-explicit_column-r0-A",
+        "finqa-train-3606-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.88",
+        "0.91"
+      ],
+      "mean": "0.895",
+      "repeat_range": "0.03"
+    },
+    {
+      "item_id": "finqa-train:3606",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-3606-swap-explicit_column-r0-B",
+        "finqa-train-3606-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.92",
+        "0.93"
+      ],
+      "mean": "0.925",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:3818",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-3818-swap-original-r0-A",
+        "finqa-train-3818-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.9",
+        "0.9"
+      ],
+      "mean": "0.9",
+      "repeat_range": "0.0"
+    },
+    {
+      "item_id": "finqa-train:3818",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-3818-swap-original-r0-B",
+        "finqa-train-3818-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.52",
+        "0.48"
+      ],
+      "mean": "0.50",
+      "repeat_range": "0.04"
+    },
+    {
+      "item_id": "finqa-train:3818",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-3818-swap-explicit_column-r0-A",
+        "finqa-train-3818-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.91",
+        "0.9"
+      ],
+      "mean": "0.905",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:3818",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-3818-swap-explicit_column-r0-B",
+        "finqa-train-3818-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.49",
+        "0.55"
+      ],
+      "mean": "0.52",
+      "repeat_range": "0.06"
+    },
+    {
+      "item_id": "finqa-train:3921",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-3921-swap-original-r0-A",
+        "finqa-train-3921-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.89",
+        "0.86"
+      ],
+      "mean": "0.875",
+      "repeat_range": "0.03"
+    },
+    {
+      "item_id": "finqa-train:3921",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-3921-swap-original-r0-B",
+        "finqa-train-3921-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.89",
+        "0.91"
+      ],
+      "mean": "0.90",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:3921",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-3921-swap-explicit_column-r0-A",
+        "finqa-train-3921-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.9",
+        "0.9"
+      ],
+      "mean": "0.9",
+      "repeat_range": "0.0"
+    },
+    {
+      "item_id": "finqa-train:3921",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-3921-swap-explicit_column-r0-B",
+        "finqa-train-3921-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.88",
+        "0.87"
+      ],
+      "mean": "0.875",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:4033",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-4033-swap-original-r0-A",
+        "finqa-train-4033-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.85",
+        "0.84"
+      ],
+      "mean": "0.845",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:4033",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-4033-swap-original-r0-B",
+        "finqa-train-4033-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.88",
+        "0.88"
+      ],
+      "mean": "0.88",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:4033",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-4033-swap-explicit_column-r0-A",
+        "finqa-train-4033-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.85",
+        "0.84"
+      ],
+      "mean": "0.845",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:4033",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-4033-swap-explicit_column-r0-B",
+        "finqa-train-4033-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.9",
+        "0.89"
+      ],
+      "mean": "0.895",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:4079",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-4079-swap-original-r0-A",
+        "finqa-train-4079-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.93",
+        "0.93"
+      ],
+      "mean": "0.93",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:4079",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-4079-swap-original-r0-B",
+        "finqa-train-4079-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.33",
+        "0.32"
+      ],
+      "mean": "0.325",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:4079",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-4079-swap-explicit_column-r0-A",
+        "finqa-train-4079-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.93",
+        "0.93"
+      ],
+      "mean": "0.93",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:4079",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-4079-swap-explicit_column-r0-B",
+        "finqa-train-4079-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.27",
+        "0.26"
+      ],
+      "mean": "0.265",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:4105",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-4105-swap-original-r0-A",
+        "finqa-train-4105-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.3",
+        "0.36"
+      ],
+      "mean": "0.33",
+      "repeat_range": "0.06"
+    },
+    {
+      "item_id": "finqa-train:4105",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-4105-swap-original-r0-B",
+        "finqa-train-4105-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.79",
+        "0.82"
+      ],
+      "mean": "0.805",
+      "repeat_range": "0.03"
+    },
+    {
+      "item_id": "finqa-train:4105",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-4105-swap-explicit_column-r0-A",
+        "finqa-train-4105-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.37",
+        "0.38"
+      ],
+      "mean": "0.375",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:4105",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-4105-swap-explicit_column-r0-B",
+        "finqa-train-4105-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.88",
+        "0.88"
+      ],
+      "mean": "0.88",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:4296",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-4296-swap-original-r0-A",
+        "finqa-train-4296-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.89",
+        "0.9"
+      ],
+      "mean": "0.895",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:4296",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-4296-swap-original-r0-B",
+        "finqa-train-4296-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.9",
+        "0.89"
+      ],
+      "mean": "0.895",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:4296",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-4296-swap-explicit_column-r0-A",
+        "finqa-train-4296-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.91",
+        "0.9"
+      ],
+      "mean": "0.905",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:4296",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-4296-swap-explicit_column-r0-B",
+        "finqa-train-4296-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.75",
+        "0.77"
+      ],
+      "mean": "0.76",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:4363",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-4363-swap-original-r0-A",
+        "finqa-train-4363-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.92",
+        "0.92"
+      ],
+      "mean": "0.92",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:4363",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-4363-swap-original-r0-B",
+        "finqa-train-4363-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.07",
+        "0.09"
+      ],
+      "mean": "0.08",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:4363",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-4363-swap-explicit_column-r0-A",
+        "finqa-train-4363-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.93",
+        "0.95"
+      ],
+      "mean": "0.94",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:4363",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-4363-swap-explicit_column-r0-B",
+        "finqa-train-4363-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.14",
+        "0.12"
+      ],
+      "mean": "0.13",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:4440",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-4440-swap-original-r0-A",
+        "finqa-train-4440-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.67",
+        "0.69"
+      ],
+      "mean": "0.68",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:4440",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-4440-swap-original-r0-B",
+        "finqa-train-4440-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.72",
+        "0.69"
+      ],
+      "mean": "0.705",
+      "repeat_range": "0.03"
+    },
+    {
+      "item_id": "finqa-train:4440",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-4440-swap-explicit_column-r0-A",
+        "finqa-train-4440-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.68",
+        "0.66"
+      ],
+      "mean": "0.67",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:4440",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-4440-swap-explicit_column-r0-B",
+        "finqa-train-4440-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.68",
+        "0.67"
+      ],
+      "mean": "0.675",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:5576",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-5576-swap-original-r0-A",
+        "finqa-train-5576-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.1",
+        "0.12"
+      ],
+      "mean": "0.11",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:5576",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-5576-swap-original-r0-B",
+        "finqa-train-5576-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.09",
+        "0.09"
+      ],
+      "mean": "0.09",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:5576",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-5576-swap-explicit_column-r0-A",
+        "finqa-train-5576-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.14",
+        "0.11"
+      ],
+      "mean": "0.125",
+      "repeat_range": "0.03"
+    },
+    {
+      "item_id": "finqa-train:5576",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-5576-swap-explicit_column-r0-B",
+        "finqa-train-5576-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.08",
+        "0.08"
+      ],
+      "mean": "0.08",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:5964",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-5964-swap-original-r0-A",
+        "finqa-train-5964-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.49",
+        "0.49"
+      ],
+      "mean": "0.49",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:5964",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-5964-swap-original-r0-B",
+        "finqa-train-5964-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.3",
+        "0.27"
+      ],
+      "mean": "0.285",
+      "repeat_range": "0.03"
+    },
+    {
+      "item_id": "finqa-train:5964",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-5964-swap-explicit_column-r0-A",
+        "finqa-train-5964-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.35",
+        "0.35"
+      ],
+      "mean": "0.35",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:5964",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-5964-swap-explicit_column-r0-B",
+        "finqa-train-5964-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.13",
+        "0.15"
+      ],
+      "mean": "0.14",
+      "repeat_range": "0.02"
+    },
+    {
+      "item_id": "finqa-train:6217",
+      "rendering": "original",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-6217-swap-original-r0-A",
+        "finqa-train-6217-swap-original-r1-A"
+      ],
+      "probabilities": [
+        "0.93",
+        "0.93"
+      ],
+      "mean": "0.93",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:6217",
+      "rendering": "original",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-6217-swap-original-r0-B",
+        "finqa-train-6217-swap-original-r1-B"
+      ],
+      "probabilities": [
+        "0.83",
+        "0.84"
+      ],
+      "mean": "0.835",
+      "repeat_range": "0.01"
+    },
+    {
+      "item_id": "finqa-train:6217",
+      "rendering": "explicit_column",
+      "arm": "A",
+      "record_ids": [
+        "finqa-train-6217-swap-explicit_column-r0-A",
+        "finqa-train-6217-swap-explicit_column-r1-A"
+      ],
+      "probabilities": [
+        "0.95",
+        "0.95"
+      ],
+      "mean": "0.95",
+      "repeat_range": "0.00"
+    },
+    {
+      "item_id": "finqa-train:6217",
+      "rendering": "explicit_column",
+      "arm": "B",
+      "record_ids": [
+        "finqa-train-6217-swap-explicit_column-r0-B",
+        "finqa-train-6217-swap-explicit_column-r1-B"
+      ],
+      "probabilities": [
+        "0.91",
+        "0.92"
+      ],
+      "mean": "0.915",
+      "repeat_range": "0.01"
+    }
+  ],
+  "probability_scope": "Allowlisted decimal probability fields from archived response records, crosschecked against the descriptive analysis. HTTP metadata, full envelopes, and credentials are not packaged."
+}

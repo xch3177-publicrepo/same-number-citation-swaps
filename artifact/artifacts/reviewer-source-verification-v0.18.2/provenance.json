@@ -1,0 +1,110 @@
+{
+  "status": "PREPARED_NOT_EXTERNALLY_REVIEWED",
+  "scope": "Unblinded follow-up inspection packet only; not a complete submission package.",
+  "run_id": "g1-source-swap-v2",
+  "dataset": {
+    "dataset": "czyssrs/FinQA",
+    "revision": "0f16e2867befa6840783e58be38c9efb9229d742",
+    "split": "train",
+    "url": "https://raw.githubusercontent.com/czyssrs/FinQA/0f16e2867befa6840783e58be38c9efb9229d742/dataset/train.json",
+    "sha256": "49f237eb9779b569473b26b08048867d04635a7cc39ad6a7a5664c55bb428db6",
+    "records": 6251,
+    "license": "MIT"
+  },
+  "population": {
+    "excluded_prior_pages": 178,
+    "structural_candidates": 116,
+    "unique_page_candidates": 91,
+    "selected": 36,
+    "rule": "Structural screen; no constant operands; both operands are leading cell numbers; at least one operand has another same-value cell; one question per page in SHA256('g1-swap-v2:train:<index>') order."
+  },
+  "requested_model": "typesafe/jev-1.13",
+  "returned_models": [
+    "typesafe/jev-1.13-20260917"
+  ],
+  "question_schema": {
+    "support": {
+      "type": "noul",
+      "instructions_file": "common-instruction.md"
+    }
+  },
+  "source_files": {
+    "manifest": {
+      "repository_relative_path": "data/manifests/g1-source-swap-v2.json",
+      "sha256": "5016ab2db75659f6d71cb121e15394f9b1337d283554bff85af2522f383df396"
+    },
+    "run": {
+      "repository_relative_path": "runs/g1-source-swap-v2/evaluation/run.json",
+      "sha256": "deae0aa6a881d037c6ef5fe3b146bbe5f30d6b3455061e4b35952b2a75a8b1c2"
+    },
+    "responses": {
+      "repository_relative_path": "runs/g1-source-swap-v2/evaluation/responses.json",
+      "sha256": "465ab5959de77f4f29fb09c1538eb8fcb600341180458b46242723336acdc1b9"
+    },
+    "config": {
+      "repository_relative_path": "config/g1-source-swap-v2.json",
+      "sha256": "c47a53e70aa40fbacc105df1c984e7588023faf2496ae56a4ad7598cba2def50"
+    },
+    "review_cases": {
+      "repository_relative_path": "research/g1-source-swap-v2/reviewer/cases.json",
+      "sha256": "2c03ed162b932266f991e7702626cd11e52183823ebe45b3c716f0bc848890b8"
+    },
+    "returned_answers": {
+      "repository_relative_path": "research/g1-source-swap-v2/returned-review/answers.json",
+      "sha256": "833184f56fd30e21b8f2a75dfcf36d6c2b8987ab883c6bf15afa49d5f738e066"
+    },
+    "mapping": {
+      "repository_relative_path": "research/g1-source-swap-v2/reviewer-blinding-key.json",
+      "sha256": "1880bd7d4a15681d0b95a609d0a7f8fe0f5a4e182d9d80d176f67f2816fde8c5"
+    },
+    "analysis": {
+      "repository_relative_path": "research/g1-v0182-review-2026-09-30/analysis.json",
+      "sha256": "1871747472bceeaa5d59cc38d46e149465277d7282dffae03a05c2faac8969f9"
+    },
+    "boundary_json": {
+      "repository_relative_path": "research/g1-v0182-review-2026-09-30/source-boundary-audit.json",
+      "sha256": "7887e6c04d74724e68fa10858dffc1bfbc31b2e1c0b4fb138cfe89055a67055c"
+    },
+    "boundary_md": {
+      "repository_relative_path": "research/g1-v0182-review-2026-09-30/source-boundary-audit.md",
+      "sha256": "26875b9d9dc242667e155e863759a7812687dc81a795ca5268f64cca56abcaab"
+    },
+    "all_cases_md": {
+      "repository_relative_path": "research/g1-v0182-review-2026-09-30/all-case-probabilities.md",
+      "sha256": "00a57dc4a6442df5961a4ea392c17a1f65d3a477fd511944a06688fff7157e21"
+    },
+    "sensitivity_md": {
+      "repository_relative_path": "research/g1-v0182-review-2026-09-30/sensitivity-tables.md",
+      "sha256": "19c39468c33269b68c5b46afe63f6b1a34455712eed750f70b4dc535bb58d8d0"
+    },
+    "finqa_license": {
+      "repository_relative_path": "data/licenses/finqa-MIT.txt",
+      "sha256": "92c0e67bd762c15c07ba60de09558338315a8ebf99aac4f51f487179809ac087"
+    },
+    "common_instruction": {
+      "repository_relative_path": "prompts/g1-source-support-v1.md",
+      "sha256": "b83445b4ecb785091aa5986f4094a0c2370cfbebe23d14f56e4a74425908e099"
+    }
+  },
+  "builder": {
+    "repository_relative_path": "research/g1-v0182-review-2026-09-30/build_inspection_packet.py",
+    "sha256": "1117a9f7e00092c5c4afa58b3df109e9cdcaf7cd4046b6af8b23665ff98c07f9"
+  },
+  "packaged_scope": {
+    "cases": 36,
+    "unique_rendering_arm_input_cells": 144,
+    "technical_probability_readings": 288,
+    "means": 144,
+    "common_instruction_count": 1
+  },
+  "validation": {
+    "two_repeats_have_identical_serialized_state": true,
+    "all_saved_states_match_manifest_serialization": true,
+    "all_288_saved_requests_use_exact_common_instruction": true,
+    "all_mean_values_recomputed_with_decimal": true,
+    "all_probabilities_match_archived_decimal_fields": true,
+    "all_72_mapped_arm_labels_match_analysis": true
+  },
+  "redaction_policy": "Allowlisted scientific fields only; omit reviewer alias/identity, HTTP headers, environment settings, transport metadata, and private absolute paths. Original archived answers are unchanged.",
+  "interpretation": "Technical repeats are not independent source samples. Probabilities are reported values, not established calibration. Primary labels are unchanged; exclusions are descriptive and do not certify a gold standard."
+}

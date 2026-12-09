@@ -1,0 +1,511 @@
+{
+  "status": "Returned labels mapped for unblinded inspection; not newly reviewed.",
+  "provenance": "One reviewer reported being a non-author human and not seeing model outputs or author labels. This packet does not authenticate identity or expertise. Alias and identity metadata are omitted.",
+  "rationale_notation": "Rationales retain the original X/Y notation; original_display_mapping maps it to A/B.",
+  "cases": [
+    {
+      "case_id": "case-01",
+      "item_id": "finqa-train:1575",
+      "labels": {
+        "B": "unsupported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "different_fact_wrong_role",
+      "rationale": "Y cites U.S. federal 2005 and New York 2004 earliest exam years. X replaces the federal year with Hong Kong 2005, a different jurisdiction that happens to share the same year."
+    },
+    {
+      "case_id": "case-02",
+      "item_id": "finqa-train:1687",
+      "labels": {
+        "B": "supported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "same_fact_different_label",
+      "rationale": "Y uses the 2007 and 2005 pension-adjustment balances. X uses 2007 AOCL instead of 2007 pension adjustments; the pre-text states AOCL consists of those pension adjustments and every row is identical across the two columns."
+    },
+    {
+      "case_id": "case-03",
+      "item_id": "finqa-train:444",
+      "labels": {
+        "B": "unsupported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "different_fact_wrong_role",
+      "rationale": "Y subtracts 2016 shares issued from 2013 shares issued. X uses 2013 shares outstanding, a different metric that equals issued only because treasury is empty on that date."
+    },
+    {
+      "case_id": "case-04",
+      "item_id": "finqa-train:4440",
+      "labels": {
+        "B": "supported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "same_fact_different_label",
+      "rationale": "Both cite remaining-available shares times the tabled WA option price. X takes remaining-available from the approved-plans row and Y from the total row; the not-approved row is nil, so those two cells are the same total."
+    },
+    {
+      "case_id": "case-05",
+      "item_id": "finqa-train:3921",
+      "labels": {
+        "B": "supported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "same_fact_different_label",
+      "rationale": "Pre-tax unrealized gain is fair value minus cost. X uses carrying value 690.6 and Y uses fair value 690.6; the table carries the BM&FBovespa stake at fair value, so the two cells are the same measurement."
+    },
+    {
+      "case_id": "case-06",
+      "item_id": "finqa-train:2569",
+      "labels": {
+        "B": "supported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "same_fact_different_label",
+      "rationale": "Both add Progresso's impairment to a 330.0 fair-value cell. Y uses Progresso's own FV; X uses the total FV column, whose only non-dash component is Progresso."
+    },
+    {
+      "case_id": "case-07",
+      "item_id": "finqa-train:3173",
+      "labels": {
+        "A": "supported",
+        "B": "unsupported"
+      },
+      "original_display_mapping": {
+        "X": "A",
+        "Y": "B"
+      },
+      "relation_between_X_and_Y": "different_fact_wrong_role",
+      "rationale": "X uses O'Reilly's 2012 and 2011 $100-indexed values. Y replaces the 2011 O'Reilly base with the S&P 500 Retail Index 2011 base of 100, a different series."
+    },
+    {
+      "case_id": "case-08",
+      "item_id": "finqa-train:4079",
+      "labels": {
+        "A": "supported",
+        "B": "unsupported"
+      },
+      "original_display_mapping": {
+        "X": "A",
+        "Y": "B"
+      },
+      "relation_between_X_and_Y": "different_fact_wrong_role",
+      "rationale": "X uses Ball's 2011 and 2006 $100-indexed values. Y replaces the 2006 Ball base with the Dow Jones containers index 2006 base of 100.00."
+    },
+    {
+      "case_id": "case-09",
+      "item_id": "finqa-train:3521",
+      "labels": {
+        "B": "unsupported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "different_fact_wrong_role",
+      "rationale": "Y pairs trademarks 25 with completed technology/patents 10. X takes the 25 from the 'other' row, a different intangible class that happens to share the same life."
+    },
+    {
+      "case_id": "case-10",
+      "item_id": "finqa-train:1960",
+      "labels": {
+        "B": "supported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "same_fact_different_label",
+      "rationale": "Both use 16152 and 13295 from the year labeled January 3, 2015. X cites that year's ending and beginning balances; Y cites the next year's beginning balance, which is the same 16152 ending stock."
+    },
+    {
+      "case_id": "case-11",
+      "item_id": "finqa-train:5964",
+      "labels": {
+        "A": "supported",
+        "B": "unsupported"
+      },
+      "original_display_mapping": {
+        "X": "A",
+        "Y": "B"
+      },
+      "relation_between_X_and_Y": "different_fact_wrong_role",
+      "rationale": "X takes the S&P 500 2013-2018 high (2017=157) and the 2013 base of 100. Y replaces the S&P 2013 base with Teleflex's 2013 base of 100."
+    },
+    {
+      "case_id": "case-12",
+      "item_id": "finqa-train:4033",
+      "labels": {
+        "A": "supported",
+        "B": "supported"
+      },
+      "original_display_mapping": {
+        "X": "A",
+        "Y": "B"
+      },
+      "relation_between_X_and_Y": "same_fact_different_label",
+      "rationale": "Q4 sales are 5000 shares at $106.32 in the only non-placeholder period (11/24/13-12/28/13). X cites that period's share count; Y cites the total/average share count, which equals that single period."
+    },
+    {
+      "case_id": "case-13",
+      "item_id": "finqa-train:2973",
+      "labels": {
+        "A": "supported",
+        "B": "supported"
+      },
+      "original_display_mapping": {
+        "X": "A",
+        "Y": "B"
+      },
+      "relation_between_X_and_Y": "same_fact_different_label",
+      "rationale": "Both measure 2008 gross unrecognized tax benefits as 611.9 versus 23.2. X uses 2008 beginning balance; Y uses 2007 ending balance, the same opening stock."
+    },
+    {
+      "case_id": "case-14",
+      "item_id": "finqa-train:3544",
+      "labels": {
+        "B": "unsupported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "different_fact_wrong_role",
+      "rationale": "Market-making goodwill exists only at December 31, 2012. Y ratios 2012 retail to 2012 market making. X uses 2013 retail goodwill, a different date that happens to remain 1791.8, against 2012 market making."
+    },
+    {
+      "case_id": "case-15",
+      "item_id": "finqa-train:4105",
+      "labels": {
+        "A": "supported",
+        "B": "supported"
+      },
+      "original_display_mapping": {
+        "X": "A",
+        "Y": "B"
+      },
+      "relation_between_X_and_Y": "same_fact_different_label",
+      "rationale": "The 2011 reserve change is 67187 versus 63002. Y uses 2011 ending and beginning; X uses 2012 beginning balance, which equals the 2011 ending stock."
+    },
+    {
+      "case_id": "case-16",
+      "item_id": "finqa-train:528",
+      "labels": {
+        "A": "supported",
+        "B": "unsupported"
+      },
+      "original_display_mapping": {
+        "X": "A",
+        "Y": "B"
+      },
+      "relation_between_X_and_Y": "different_fact_wrong_role",
+      "rationale": "X measures the full disclosed ARO window from January 1, 2009 ($3) to December 31, 2011 ($25). Y starts from December 31, 2009, a later balance that equals $3 only because 2009 net activity was zero."
+    },
+    {
+      "case_id": "case-17",
+      "item_id": "finqa-train:4296",
+      "labels": {
+        "B": "unsupported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "different_fact_wrong_role",
+      "rationale": "Junk share is 2016 BB-to-B 18% plus 2016 CCC-and-below 2%. Y takes both 2016 percentages. X takes the CCC 2% from the 2015 percentage column, a different year with the same printed rate."
+    },
+    {
+      "case_id": "case-18",
+      "item_id": "finqa-train:2829",
+      "labels": {
+        "B": "unsupported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "different_fact_wrong_role",
+      "rationale": "Y uses California's open years 2010 and 2014. X takes the 2014 end year from the Louisiana row, a different jurisdiction that shares the same end year."
+    },
+    {
+      "case_id": "case-19",
+      "item_id": "finqa-train:3090",
+      "labels": {
+        "B": "unsupported",
+        "A": "unsupported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "different_fact_wrong_role",
+      "rationale": "Q4 2018 vs Q4 2017 should be December 2018 $0.455 versus December 2017 $0.415. Both sets instead subtract March 2018 $0.415; X uses December 2018 and Y uses June 2018, a different quarter at the same post-increase rate."
+    },
+    {
+      "case_id": "case-20",
+      "item_id": "finqa-train:1431",
+      "labels": {
+        "B": "unsupported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "different_fact_wrong_role",
+      "rationale": "Y divides liquids-terminal capacity 78.0 by liquids-terminal count 39. X uses the bulk-terminal count of 78, a different line item that happens to match the capacity figure."
+    },
+    {
+      "case_id": "case-21",
+      "item_id": "finqa-train:2064",
+      "labels": {
+        "B": "supported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "same_fact_different_label",
+      "rationale": "Both add approved-plan column (a) and column (c). X takes column (a) from the total row and Y from the approved-plans row; the not-approved row is nil, so those cells are the same total."
+    },
+    {
+      "case_id": "case-22",
+      "item_id": "finqa-train:486",
+      "labels": {
+        "B": "supported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "same_fact_different_label",
+      "rationale": "The 2016 allowance change is ending 68 versus 75. X uses 2015 ending; Y uses 2016 beginning, the same opening stock."
+    },
+    {
+      "case_id": "case-23",
+      "item_id": "finqa-train:4363",
+      "labels": {
+        "A": "supported",
+        "B": "unsupported"
+      },
+      "original_display_mapping": {
+        "X": "A",
+        "Y": "B"
+      },
+      "relation_between_X_and_Y": "different_fact_wrong_role",
+      "rationale": "X compares the foreign-currency-translation line for 2009 (2) and 2008 (-6). Y replaces the 2009 FX amount with 2009 current-year tax-position additions, a different line that also equals 2."
+    },
+    {
+      "case_id": "case-24",
+      "item_id": "finqa-train:5576",
+      "labels": {
+        "A": "unsupported",
+        "B": "unsupported"
+      },
+      "original_display_mapping": {
+        "X": "A",
+        "Y": "B"
+      },
+      "relation_between_X_and_Y": "different_fact_wrong_role",
+      "rationale": "The question asks how long Entergy will run Indian Point 2, but both sets use Indian Point 3's 2015 license expiration. X pairs that with IP3's November 2000 acquisition; Y pairs it with Fitzpatrick's November 2000 acquisition."
+    },
+    {
+      "case_id": "case-25",
+      "item_id": "finqa-train:1185",
+      "labels": {
+        "B": "unsupported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "different_fact_wrong_role",
+      "rationale": "Following the same current-year-left layout as the related JPMorgan table, 2017 junk is the right-hand BB 18% plus CCC 2%. Y takes both from that 2017 percentage column; X takes CCC 2% from the left-hand (2018) percentage column."
+    },
+    {
+      "case_id": "case-26",
+      "item_id": "finqa-train:3818",
+      "labels": {
+        "A": "supported",
+        "B": "supported"
+      },
+      "original_display_mapping": {
+        "X": "A",
+        "Y": "B"
+      },
+      "relation_between_X_and_Y": "same_fact_different_label",
+      "rationale": "Change from 2008 to 2009 is December 31, 2009 (-308) versus -435. X uses December 31, 2008; Y uses January 1, 2009, the same opening stock."
+    },
+    {
+      "case_id": "case-27",
+      "item_id": "finqa-train:3606",
+      "labels": {
+        "B": "supported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "same_fact_different_label",
+      "rationale": "The 2010 unrecognized-tax change is December 31, 2010 (100) versus 77. X uses December 31, 2009; Y uses January 1, 2010, the same opening stock."
+    },
+    {
+      "case_id": "case-28",
+      "item_id": "finqa-train:6217",
+      "labels": {
+        "A": "supported",
+        "B": "supported"
+      },
+      "original_display_mapping": {
+        "X": "A",
+        "Y": "B"
+      },
+      "relation_between_X_and_Y": "same_fact_different_label",
+      "rationale": "The 2017 warranty change is December 31, 2017 (1419) versus 1258. X uses January 1, 2017; Y uses December 31, 2016, the same opening stock."
+    },
+    {
+      "case_id": "case-29",
+      "item_id": "finqa-train:2350",
+      "labels": {
+        "B": "supported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "same_fact_different_label",
+      "rationale": "The 2007-to-2008 unrecognized-tax change is December 31, 2008 (129.5) versus 135.2. X uses January 1, 2008; Y uses December 31, 2007, the same opening stock."
+    },
+    {
+      "case_id": "case-30",
+      "item_id": "finqa-train:1868",
+      "labels": {
+        "A": "supported",
+        "B": "supported"
+      },
+      "original_display_mapping": {
+        "X": "A",
+        "Y": "B"
+      },
+      "relation_between_X_and_Y": "same_fact_different_label",
+      "rationale": "The 2012 unrecognized-tax change is 6.8 versus 11.0. Y uses 2012 ending and beginning; X uses 2013 beginning, which equals the 2012 ending stock."
+    },
+    {
+      "case_id": "case-31",
+      "item_id": "finqa-train:3087",
+      "labels": {
+        "B": "unsupported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "different_fact_wrong_role",
+      "rationale": "Y subtracts December 31, 2009 Level 3 liabilities (295) from December 31, 2008 Level 3 liabilities (22). X instead cites the 2009 '22%' of total assets at fair value, a different metric."
+    },
+    {
+      "case_id": "case-32",
+      "item_id": "finqa-train:110",
+      "labels": {
+        "B": "supported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "same_fact_different_label",
+      "rationale": "Change from 2015 to 2016 is 352 versus 2015 ending 364. Y uses December 31, 2016; X uses January 1, 2017, the same 2016 ending stock."
+    },
+    {
+      "case_id": "case-33",
+      "item_id": "finqa-train:2670",
+      "labels": {
+        "B": "supported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "same_fact_different_label",
+      "rationale": "The 2016-to-2017 allowance change is 2017 ending 71.5 versus 67.6. X uses 2017 beginning; Y uses 2016 ending, the same opening stock."
+    },
+    {
+      "case_id": "case-34",
+      "item_id": "finqa-train:2484",
+      "labels": {
+        "B": "supported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "same_fact_different_label",
+      "rationale": "Pre-text gives 2015 then 2014 highs/lows; Q4 lows are 7.81 (2015) and 13.71 (2014). Y cites those two Q4 cells. X replaces Q4 2015 low with the year 2015 low, which equals the Q4 low because the annual low occurred in Q4. Header tokens are duplicated as '2015' on both year blocks."
+    },
+    {
+      "case_id": "case-35",
+      "item_id": "finqa-train:317",
+      "labels": {
+        "B": "unsupported",
+        "A": "supported"
+      },
+      "original_display_mapping": {
+        "X": "B",
+        "Y": "A"
+      },
+      "relation_between_X_and_Y": "different_fact_wrong_role",
+      "rationale": "Y subtracts TCS other-intangible life 16 from TCS software life 5. X takes the software 5 from Engineered Products and Solutions, a different segment that happens to use the same software life."
+    },
+    {
+      "case_id": "case-36",
+      "item_id": "finqa-train:3003",
+      "labels": {
+        "A": "supported",
+        "B": "supported"
+      },
+      "original_display_mapping": {
+        "X": "A",
+        "Y": "B"
+      },
+      "relation_between_X_and_Y": "same_fact_different_label",
+      "rationale": "Both add column (a) 3946111 to remaining-available 3608527. X takes column (a) from the total row and Y from the approved-plans row; the not-approved row is nil, so those cells are the same total."
+    }
+  ]
+}

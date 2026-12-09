@@ -1,0 +1,22 @@
+{
+  "scope": "Allowlisted retained scientific views; not original HTTP bytes. No public publication performed.",
+  "source_file_sha256": {
+    "source_manifest": "d8aad63d98d735cd2d01f18cf70b4038c824c403b16f53825a7ad067b81a4e80",
+    "run_snapshot": "7ed94098ec0965c9beed1424e8448e5234ec38f51ccf4e2e2ff35bd97d65fb51",
+    "source_responses": "5addb900378069ad5314f504c714665fe4c2b3c296bc6e9ccdf21a3a7a132483",
+    "semantic_reviews": "2e96b57423410e7883d72dc5463ffea3329810fbb8297f19aa83b6349af45b55"
+  },
+  "source_analyzer_sha256": "1f4c23e2eae868db2276a2f9d47f727ace5f293791f6074ec1e00cd7e9c7ff81",
+  "source_trace_executor_sha256": "c7d58cf90f907d83ff8ad862a08631005368bb0fc3141be5ab6bb5f76c7410f6",
+  "exporter_sha256": "f0788e000ca5178cef39f381e0c374c6f6bc660911e241c5c71263467b5269f8",
+  "portable_adaptation": "Only analyzer ROOT/import setup is changed to import the adjacent tool_trace.py; analysis functions are unchanged.",
+  "exact_source_projection_and_standalone_result_equality": true,
+  "omitted_fields": [
+    "serving request and response IDs",
+    "wall-clock timestamps",
+    "raw error bodies",
+    "credentials",
+    "local filesystem paths",
+    "Git history"
+  ]
+}

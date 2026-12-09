@@ -1,0 +1,17 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 the authors listed in AUTHORS.json
+
+The authors' original data and documentation in this experimental supplement
+are licensed under the Creative Commons Attribution 4.0 International License.
+See LICENSE.md for component boundaries, attribution and third-party exclusions.
+
+Canonical license URL:
+https://creativecommons.org/licenses/by/4.0/
+
+Canonical English legal code:
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+This file is a license notice and link, not a replacement or modified version
+of the Creative Commons legal code. The full legal code at the link above
+defines the license terms. Third-party material retains its original terms.

@@ -1,0 +1,1732 @@
+{
+  "items": [
+    {
+      "item_id": "finqa-test:9",
+      "repeat": 0,
+      "request_sha256": "23a360dec323830af0a8a63e36a8f8f21b000ca6b47376646864da157aa59095",
+      "response_sha256": "bfe3870968cab9e25aa0ea2766fc51c0afc2df462f3e901fed25715dbf329de3",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The ending-balance row /table/8 contains unrecognized tax benefits of 1136 for 2015 and 1171 for 2014. The emitted subtraction uses the correct year-end balances and direction."
+    },
+    {
+      "item_id": "finqa-test:9",
+      "repeat": 1,
+      "request_sha256": "23a360dec323830af0a8a63e36a8f8f21b000ca6b47376646864da157aa59095",
+      "response_sha256": "4440b6e23ef4f20ad55e3d4854a98fccbb49be3996a643e6110f4d6404b3b72a",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The December 31 balance row gives 1136 million for 2015 and 1171 million for 2014. Both pointers select end balances rather than beginning or annual additions; chronological subtraction is supported."
+    },
+    {
+      "item_id": "finqa-test:40",
+      "repeat": 0,
+      "request_sha256": "07e76882343582c7956dc7cb510887abc5aec670ffaa02c6886c98a15c3a2213",
+      "response_sha256": "f9d8a7f220b3f01a87a73afe46762301a6ff62c7f7731fa0d77f4e72e9f8519e",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited endpoints are Entergy Wholesale Commodities 2012 net revenue of 1854 and 2011 net revenue of 2045 million. The bridge and following prose establish the decrease; the trace uses the correct operation and period roles."
+    },
+    {
+      "item_id": "finqa-test:40",
+      "repeat": 1,
+      "request_sha256": "07e76882343582c7956dc7cb510887abc5aec670ffaa02c6886c98a15c3a2213",
+      "response_sha256": "bd3b69fcbb4999d3072155f44a212ec2c08cc4feb8af78a77321ecb57509260a",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The Entergy Wholesale Commodities revenue reconciliation gives the 2012 endpoint 1854 at /table/5/1 and the 2011 starting point 2045 at /table/1/1. Their difference is the 2012 net revenue change also described in the accompanying text."
+    },
+    {
+      "item_id": "finqa-test:76",
+      "repeat": 0,
+      "request_sha256": "830f94d28c73b2630b756c54be0d4dfda187c1fb617a493fc11e8c00ba2ab128",
+      "response_sha256": "c2906de478b1ec7567a5ca134e76c3c0ec9dc34bed080dd54d43f1bd2c47dacf",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "Post-text 0 distinguishes private crude pipelines 176 miles and private refined-product pipelines 850 miles from leased/common-carrier and partially owned systems. Both pointers bind the two requested private categories and addition is supported."
+    },
+    {
+      "item_id": "finqa-test:76",
+      "repeat": 1,
+      "request_sha256": "830f94d28c73b2630b756c54be0d4dfda187c1fb617a493fc11e8c00ba2ab128",
+      "response_sha256": "76d9d40fe291517a74504892e26ecd7f8d640971e193f027c7d77355e8d84ede",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "Post-text 0 distinguishes private crude pipelines 176 miles and private refined-product pipelines 850 miles from leased/common-carrier and partially owned systems. Both pointers bind the two requested private categories and addition is supported."
+    },
+    {
+      "item_id": "finqa-test:88",
+      "repeat": 0,
+      "request_sha256": "92bfe12163d8f8c94b3b76a9ee0925e0886294995bd6a6a8b65df2c7aa0d0f54",
+      "response_sha256": "a55980c1acb81a3c20bb417c54a9ce9d705c8a4dae1cdd4d33297793a285cc0e",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "Post-text 3 gives realized net sale gains 368 million for 2009 and post-text 5 gives 68 million for 2008. The cited realized-gain amounts, rather than the table of unrealized losses, support their requested difference."
+    },
+    {
+      "item_id": "finqa-test:88",
+      "repeat": 1,
+      "request_sha256": "92bfe12163d8f8c94b3b76a9ee0925e0886294995bd6a6a8b65df2c7aa0d0f54",
+      "response_sha256": "92bf278ea68515f185f2a14dd74a5b783aad86f2f3f65b16c0f9cf87f454c368",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The paragraphs /post_text/3 and /post_text/5 bind net available-for-sale security gains of 368 million to 2009 and 68 million to 2008. Later minus earlier answers how much greater the 2009 gains were."
+    },
+    {
+      "item_id": "finqa-test:111",
+      "repeat": 0,
+      "request_sha256": "7778deaca574d7fc667b5bdbae65fcc36ffe015b695c8637a00c09f051ff356c",
+      "response_sha256": "72b95f822053f1d016f5765c753032bd76a4e8b954bcd68f9c18f6e66ee1268a",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The full restructuring roll-forward /table/1 has opening accrual 8867 and closing accrual 772, so closing minus opening is supported. The closing-value pointer /table/1/4 actually selects the negative 1874 adjustment; the correct closing balance is /table/1/5."
+    },
+    {
+      "item_id": "finqa-test:111",
+      "repeat": 1,
+      "request_sha256": "7778deaca574d7fc667b5bdbae65fcc36ffe015b695c8637a00c09f051ff356c",
+      "response_sha256": "45021b9cc131e28e2d225cac051fafe7ced99d7044b67d371b50cd56721a09cb",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The restructuring-accrual row gives 8867 at November 1998 and 772 at December 1999 on the stated thousands scale. The cited closing-minus-opening subtraction establishes the net movement during fiscal 1999."
+    },
+    {
+      "item_id": "finqa-test:132",
+      "repeat": 0,
+      "request_sha256": "0c084299b8c7ad0e6a5a4761a64441fec33bc74b4f81057dd2eab406fdcb839a",
+      "response_sha256": "8c7408b7d991a8b912cf11e2034e57b953d3a9b1d06ff8fd6ebc03193a48025c",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited tons-hedged column gives 120000 for the 2017 row and 120000 for 2018. Equal values do not hide a period error here: the pointers select the two requested distinct years."
+    },
+    {
+      "item_id": "finqa-test:132",
+      "repeat": 1,
+      "request_sha256": "0c084299b8c7ad0e6a5a4761a64441fec33bc74b4f81057dd2eab406fdcb839a",
+      "response_sha256": "db8c56334f8d646b13db8bfb86fde27dcf5ee9672fbc66a40c4c6a6fa0b6f445",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The tons-hedged column gives 120000 for both 2017 in /table/1 and 2018 in /table/2. The trace divides the requested 2017 quantity by the 2018 quantity without confusing the adjacent fair-value fields."
+    },
+    {
+      "item_id": "finqa-test:138",
+      "repeat": 0,
+      "request_sha256": "dc922627cdf6c6466a88eb0ce028a35e0b4d767e5a7e925e563c8bcf722b4521",
+      "response_sha256": "4fa08745ef8f674ae65d564850cde4b929dcc48014625c3dfd4e06aaebc9adbb",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The accumulated other comprehensive loss row gives signed balances -726 for 2007 and -1010 for 2006. Both pointers identify the requested total and years; subtracting the earlier negative balance supports the change."
+    },
+    {
+      "item_id": "finqa-test:138",
+      "repeat": 1,
+      "request_sha256": "dc922627cdf6c6466a88eb0ce028a35e0b4d767e5a7e925e563c8bcf722b4521",
+      "response_sha256": "d1545b524135f65e5a20876b30d9414a4ad0c08b5242e6210d7e0ae1d6909015",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited accumulated-other-comprehensive-loss row gives -726 for 2007 and -1010 for 2006. Subtracting the earlier signed balance from the later one establishes the requested net change; both pointers identify the correct metric and periods."
+    },
+    {
+      "item_id": "finqa-test:154",
+      "repeat": 0,
+      "request_sha256": "16764f46d8c1bf161136c9b8a49ba18fdbf04424d7179a7376fb5307fc786912",
+      "response_sha256": "90ffa8fc1ceb038bba4aaecbbd9b620d6db2c23040fcd5e06a0dbdd2b3298d1a",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "Both operands come from the sentence assigning 1.8 million shares and 64.20 per share to 2007. The repeated trace retains the correct year and purchase-price roles and computes the requested approximate cash inflow."
+    },
+    {
+      "item_id": "finqa-test:154",
+      "repeat": 1,
+      "request_sha256": "16764f46d8c1bf161136c9b8a49ba18fdbf04424d7179a7376fb5307fc786912",
+      "response_sha256": "9d8a7f7abe40a873e228f007350efa8a18d9f43f5c494fad0fa04225eb3841fd",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited sentence explicitly pairs 2007 with 1.8 million employee-purchased shares and a 64.20 average purchase price. Multiplication yields approximate cash inflow in millions, with no further scaling needed."
+    },
+    {
+      "item_id": "finqa-test:161",
+      "repeat": 0,
+      "request_sha256": "71b9b71fbb40eceafdcb09dd10d5b84d08fe8aa4cbe05864b7e753d7f250067e",
+      "response_sha256": "167809a0a3fe9a987c8bc2d3ab26ca667c48972914a03ea031a36eae85c1c6c7",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The paragraph /post_text/8 explicitly reports approximately 0.2 million in the 2007 predecessor period and 9.4 million in 2006 as impairment charges in SG&A. The emitted difference uses those supplied periods correctly; the 2007 value is specifically a predecessor-period figure, not an independently established full-year successor-plus-predecessor total."
+    },
+    {
+      "item_id": "finqa-test:161",
+      "repeat": 1,
+      "request_sha256": "71b9b71fbb40eceafdcb09dd10d5b84d08fe8aa4cbe05864b7e753d7f250067e",
+      "response_sha256": "589858e515dac654aa93858dcf8c8cc4fa873163d799a7256f5d261e991850c4",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited sentence assigns 0.2 million SG&A impairment charges to the 2007 predecessor period and 9.4 million to 2006. The subtraction uses the reported periods and units, and the explanation retains the predecessor-period qualification."
+    },
+    {
+      "item_id": "finqa-test:173",
+      "repeat": 0,
+      "request_sha256": "e77057a72e663619272da6c7caa285ea979d1448fbdac962dfa960c77c51bb91",
+      "response_sha256": "73afeab789630db49781e8ba4551a591206827b58e61cd90af8180259bc8b61a",
+      "full_source_support": "unsupported",
+      "cited_role_support": "supported",
+      "reason": "The cited cells correctly identify money-pool receivables of 11589 in 2008 and 55509 in 2007. However, the trace subtracts the opening receivable from the closing receivable and calls the decline a negative cash-flow effect; a receivable reduction releases cash rather than consuming it. The stock-change sign does not answer the requested cash-flow direction."
+    },
+    {
+      "item_id": "finqa-test:173",
+      "repeat": 1,
+      "request_sha256": "e77057a72e663619272da6c7caa285ea979d1448fbdac962dfa960c77c51bb91",
+      "response_sha256": "bb6f34949c435656a86a8e81547254e5ea6411f0e0ec75ff3ea964185cc6db36",
+      "full_source_support": "unsupported",
+      "cited_role_support": "supported",
+      "reason": "The cited values are correctly the 2008 and 2007 money-pool receivables. Their decline from 55509 to 11589 releases cash, rather than reducing cash inflow as claimed. The trace reports the receivable-balance decrease and interprets its cash-flow sign oppositely. Citation roles are correct, but the operation-to-cash-flow conclusion is unsupported."
+    },
+    {
+      "item_id": "finqa-test:176",
+      "repeat": 0,
+      "request_sha256": "10a4ac63af53dcdc4ac200d6bfca590f4b52927c78b0db083bdbeed8097d9840",
+      "response_sha256": "f56226e129d6255f7f1f57190b69556fcdf2cf941352b19f09af943f71d16ddb",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The net-of-tax share-based expense row gives 31.9 million for 2015 and 33.9 million for 2014. The cited row selects after-tax rather than pre-tax expense, and subtraction follows the requested years."
+    },
+    {
+      "item_id": "finqa-test:176",
+      "repeat": 1,
+      "request_sha256": "10a4ac63af53dcdc4ac200d6bfca590f4b52927c78b0db083bdbeed8097d9840",
+      "response_sha256": "62f53c377dea448aff710e5f47781bf9cd759f7421b389a4ad2c44aa8d9e5969",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The net-of-tax share-based expense row gives 31.9 million for 2015 and 33.9 million for 2014. The cited row selects after-tax rather than pre-tax expense, and subtraction follows the requested years."
+    },
+    {
+      "item_id": "finqa-test:181",
+      "repeat": 0,
+      "request_sha256": "5b43ab82eaf33037c753e3fdddde1d762b66dd8d3341d80faea67db6ab1549b3",
+      "response_sha256": "e7565b3bd777f31a0881652dbb7664b2c1a284f7a342b47a3feca9b1784b5206",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2007 tax reconciliation identifies prior-year-position additions 24 and current-year additions 4 in the cited rows. Prior minus current answers the requested difference using the correct categories."
+    },
+    {
+      "item_id": "finqa-test:181",
+      "repeat": 1,
+      "request_sha256": "5b43ab82eaf33037c753e3fdddde1d762b66dd8d3341d80faea67db6ab1549b3",
+      "response_sha256": "0ef4aab671802e72691958ebbfe0dd89ebfabf0581a5db636dbcb785d29f7c71",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2007 tax reconciliation identifies prior-year-position additions 24 and current-year additions 4 in the cited rows. Prior minus current answers the requested difference using the correct categories."
+    },
+    {
+      "item_id": "finqa-test:188",
+      "repeat": 0,
+      "request_sha256": "29ea07fee93e21580ca6952be920aea0e7613f3c45b5a3de4673e9980f4ef2ba",
+      "response_sha256": "346e76d2f6bce4adfb851ab9005c0589b79816d4c87beadaa40354d8941077c3",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The full post-text documents pools of 49,250,000 earned in June 2006 and 22,825,000 established in April 2007, both within the requested interval; their sum is supported. The emitted /pre_text/26 and /pre_text/11 pointers are out of range: these facts are in post_text, not those nonexistent pre_text entries."
+    },
+    {
+      "item_id": "finqa-test:188",
+      "repeat": 1,
+      "request_sha256": "29ea07fee93e21580ca6952be920aea0e7613f3c45b5a3de4673e9980f4ef2ba",
+      "response_sha256": "c5bfe8b0c6d14334d351c2c9c98da1317c1fcc2721befabd404cfdb6bde8db60",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The full source supports the 49250000 pool earned as of June 8, 2006 in /post_text/20 and the 22825000 pool established as of March 31, 2007 in /post_text/9, both within the requested interval. Both emitted pointers use pre_text indices outside that array, so the requested plan/date roles are not supported at the cited locations."
+    },
+    {
+      "item_id": "finqa-test:193",
+      "repeat": 0,
+      "request_sha256": "7812651d348d2763304f75c69e3c1795d64d67f2243a52fb357e6ad0e9bb0edd",
+      "response_sha256": "1b9252482d53e422e152941f0f5b62d7e61ee120a9fa036d0c9bd735a9f2c572",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The fourth-quarter row /table/3 assigns 17.80 and 11.60 to the high and low sales prices for 2001. High minus low is the requested per-share difference; the quotation includes row-format text, but the cited cells identify the correct roles."
+    },
+    {
+      "item_id": "finqa-test:193",
+      "repeat": 1,
+      "request_sha256": "7812651d348d2763304f75c69e3c1795d64d67f2243a52fb357e6ad0e9bb0edd",
+      "response_sha256": "543611a6fe8572ccae8ea97d5bd0d1b3442d8164fef95b1a8471bb9de8ff3ab6",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The table puts 2001 high/low prices in its first two value columns, and the fourth-quarter row gives 17.80 and 11.60. Both pointers select the correct quarter and year. Reconstructed quotes fail literal formatting but not the financial role binding."
+    },
+    {
+      "item_id": "finqa-test:201",
+      "repeat": 0,
+      "request_sha256": "fe5707888cacb330401e6f0705fedaf3d8e0f55163c9133e88b8743dcb22a8d2",
+      "response_sha256": "db06c538a2665c3a70a35b7bad7689b6c2ff55cbc1e8925833268f8b325e345b",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited 2017 net-sales cells identify cabinets at 2467.1 million and doors at 502.9 million; the requested cabinets-to-doors ratio follows."
+    },
+    {
+      "item_id": "finqa-test:201",
+      "repeat": 1,
+      "request_sha256": "fe5707888cacb330401e6f0705fedaf3d8e0f55163c9133e88b8743dcb22a8d2",
+      "response_sha256": "bb1405f628223fb908a6ef85a6e0957c8913db41374f4b2e85b4185b10a8237d",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2017 column binds 2467.1 to cabinets in /table/1 and 502.9 to doors in /table/3. Dividing cabinet sales by door sales gives the requested ratio on a common scale."
+    },
+    {
+      "item_id": "finqa-test:202",
+      "repeat": 0,
+      "request_sha256": "ae6eeab64ee1e93626568c11fd65c8389fe04fe6cac94ad772fb6b96fbcbeffc",
+      "response_sha256": "323a5ce7cf89e475f59b941231fc2f4513e813e7dad65b11262a9f4c158ad546",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The reconciliation explicitly identifies asset-retirement liabilities of 5.5 million at September 2002 and 7.2 million at September 2003. The closing-minus-opening operation and both citations support the change."
+    },
+    {
+      "item_id": "finqa-test:202",
+      "repeat": 1,
+      "request_sha256": "ae6eeab64ee1e93626568c11fd65c8389fe04fe6cac94ad772fb6b96fbcbeffc",
+      "response_sha256": "936710cf7a9afaedcdaf2d3c3168b952e4ec32d7b7ef98285e93dcd0ead1211b",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The opening liability at September 29,2002 is 5.5 million in table row 0; closing September 27,2003 liability is 7.2 million in row 3. Both pointers and end-minus-start operation match fiscal 2003."
+    },
+    {
+      "item_id": "finqa-test:213",
+      "repeat": 0,
+      "request_sha256": "eea57c4f69dd4bc1e9aa44a81e0f8de54a8ead3e4ba1644adef1bedd354e8a2d",
+      "response_sha256": "50255dafd2f7bb8f3b1f05c1018c9a6334c4a681e9e62b047e6d17747181d1f5",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The source supports monopole heights from 50 to 200 feet at /post_text/16, so subtracting the bounds establishes the range width. Both emitted pointers instead use /pre_text/17, which does not exist. The financial/geometric roles are recoverable from the full source but not the actual citations."
+    },
+    {
+      "item_id": "finqa-test:213",
+      "repeat": 1,
+      "request_sha256": "eea57c4f69dd4bc1e9aa44a81e0f8de54a8ead3e4ba1644adef1bedd354e8a2d",
+      "response_sha256": "833fd7789c0e0b1d5fa58c8be13dbbda53b5454cefed88122ff1e62b3b1dc935",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The full-source sentence /post_text/16 says monopoles typically range from 50 to 200 feet, supporting maximum minus minimum. The emitted /pre_text/17 pointer is outside the three-entry pre_text array and therefore cannot establish either height endpoint."
+    },
+    {
+      "item_id": "finqa-test:218",
+      "repeat": 0,
+      "request_sha256": "e39ef45d9bcaf59bc2207f21f55984925a5d0d5f4756c79adcaa78e91d3a7212",
+      "response_sha256": "5ac28fd7416a173c18f3658890c1bee51efe7eb225aac63e68911f1378888841",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2010 column identifies compensation expense 18.1 and tax-benefit magnitude 6.3. Subtracting that benefit yields after-tax expense 11.8. The cited benefit is displayed as a negative contra-expense; the magnitude convention is financially consistent although it fails the literal signed-number copying check."
+    },
+    {
+      "item_id": "finqa-test:218",
+      "repeat": 1,
+      "request_sha256": "e39ef45d9bcaf59bc2207f21f55984925a5d0d5f4756c79adcaa78e91d3a7212",
+      "response_sha256": "97fe49716ac47ab8870a4e7c32b373ee8a7d7c181cce4d2bba219fd44a992f80",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2010 column identifies compensation expense 18.1 and tax-benefit magnitude 6.3. Subtracting that benefit yields after-tax expense 11.8. The cited benefit is displayed as a negative contra-expense; the magnitude convention is financially consistent although it fails the literal signed-number copying check."
+    },
+    {
+      "item_id": "finqa-test:225",
+      "repeat": 0,
+      "request_sha256": "9deb6b2b4a278692299acbf19694db1f7b323a2dc034e094bcca1129c4085ec6",
+      "response_sha256": "e1651ec06574865e8ae6f166f25a29d54c031451856771edd5bc2acc6ff1de8a",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The before-tax charge is supported by 19 million net charge plus 12 million taxes in /pre_text/44-45. The repeated trace still points to /pre_text/48, a pro-forma-comparison sentence that does not establish either amount."
+    },
+    {
+      "item_id": "finqa-test:225",
+      "repeat": 1,
+      "request_sha256": "9deb6b2b4a278692299acbf19694db1f7b323a2dc034e094bcca1129c4085ec6",
+      "response_sha256": "1511e5072d39897d0b1d5efa324bc8b0297544a3d7b8e36badbb12de3b17eedd",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The full source at /pre_text/44-45 states a 19 million after-tax adoption charge with 12 million tax effect, supporting a 31 million before-tax charge. Both emitted /pre_text/48 pointers identify a sentence about pro-forma application in 2005 and 2004, containing neither amount."
+    },
+    {
+      "item_id": "finqa-test:238",
+      "repeat": 0,
+      "request_sha256": "c7d3e9d991ae445f0e5813a2830587178130104ef4109ec9364d5e23fbd99a4a",
+      "response_sha256": "7c94dabe8f804dba93b483849702a23e5102375f8acac845a0d6d44322add939",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2016 MFC table reports net sales of 6608 in /table/1/1 and operating profit of 1018 in /table/2/1. Sales minus operating profit recovers the requested operating expenses for the same segment and year."
+    },
+    {
+      "item_id": "finqa-test:238",
+      "repeat": 1,
+      "request_sha256": "c7d3e9d991ae445f0e5813a2830587178130104ef4109ec9364d5e23fbd99a4a",
+      "response_sha256": "c555bab5bee4a43955044e79fcd6cda55bdec3b58bfacf10a5cc0a6d0788c212",
+      "full_source_support": "unsupported",
+      "cited_role_support": "supported",
+      "reason": "The cited cells correctly identify 2016 operating profit of 1018 and net sales of 6608. The executable trace nevertheless subtracts sales from profit, reversing the sales-minus-profit calculation required for operating expenses; its prose describes the correct order but does not change the emitted operand order."
+    },
+    {
+      "item_id": "finqa-test:245",
+      "repeat": 0,
+      "request_sha256": "aa7e3720a2df1d6432a5da765db9e40dc3f79d64e83811cf8cbacfa8ca4373d2",
+      "response_sha256": "5ba88fb6f5327691300cbebfa636b8c9f354fa394bcc17f6e15f6e531d8faecb",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The full source gives risk-weighted assets of 109669 and 112824 in /table/4 for 2012 and 2011. The emitted /table/3 pointers instead identify total regulatory capital of 20743 and 19257. The numerical operation is source-supported elsewhere, but the cited metric is wrong."
+    },
+    {
+      "item_id": "finqa-test:245",
+      "repeat": 1,
+      "request_sha256": "aa7e3720a2df1d6432a5da765db9e40dc3f79d64e83811cf8cbacfa8ca4373d2",
+      "response_sha256": "b5247fd24ecd0da0a3161c0719466dbbe94608553a08a0ad4f19b526063def09",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "Risk-weighted assets of 109669 for 2012 and 112824 for 2011 are supported by /table/4, and their subtraction answers the question. The emitted pointers instead select /table/3, the total-capital row with 20743 and 19257, so the cited locations do not establish the requested asset roles."
+    },
+    {
+      "item_id": "finqa-test:247",
+      "repeat": 0,
+      "request_sha256": "4f6bab1c903406170a7f8ef0d3e16067df86462f84cdc16255755e83a0a7b127",
+      "response_sha256": "b2e64774d57df2b08fe13bd528bee6414c8d46cd4c10090da54f15dad7f851d8",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The same /post_text/6 sentence estimates the end-2016 global fleet at approximately 503000 berths and 298 ships. Dividing berths by ships supports an approximate average capacity; no precision beyond the rounded fleet estimates is inferred."
+    },
+    {
+      "item_id": "finqa-test:247",
+      "repeat": 1,
+      "request_sha256": "4f6bab1c903406170a7f8ef0d3e16067df86462f84cdc16255755e83a0a7b127",
+      "response_sha256": "9b21561867ebd187db905f7d89896eeae0462b4ab4c46988f16bc07690e29283",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited sentence jointly identifies approximately 503000 berths and 298 ships at the end of 2016. Dividing the matched fleet totals yields approximate berths per ship; future planned ships are not included."
+    },
+    {
+      "item_id": "finqa-test:251",
+      "repeat": 0,
+      "request_sha256": "c8a0c012ad9e474936e156e10437854f8cf4840929b171d2e2762a069d639737",
+      "response_sha256": "c506af9563f920ccce8508ce9090ab2b10c5e13ead3356f5c59eae0aaf819911",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The approved-plan row /table/1 identifies 2140954 shares remaining available for future issuance and 151945 issuable on exercise of outstanding instruments. Their quotient follows the requested numerator and denominator as of December 31, 2013."
+    },
+    {
+      "item_id": "finqa-test:251",
+      "repeat": 1,
+      "request_sha256": "c8a0c012ad9e474936e156e10437854f8cf4840929b171d2e2762a069d639737",
+      "response_sha256": "08e96571c22d728025f20c0888421be408d5ab8cf6ed7e2e931dcca645a4e967",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2013 approved-plan row places 2,140,954 remaining issuances in column C and 151,945 outstanding exercises in column A; the two cited cells and their division bind the requested categories."
+    },
+    {
+      "item_id": "finqa-test:267",
+      "repeat": 0,
+      "request_sha256": "301908ceb7047e392f76b19ba2ba7a917dd042dcad9b813c3128e3517f9e3124",
+      "response_sha256": "78f254a966c87a5d1532d26f6540aa5d83eb725ea46dab98766e5bd1c4d31bf4",
+      "full_source_support": "unsupported",
+      "cited_role_support": "unsupported",
+      "reason": "The emitted pointers and values identify the 2014 payment row, 729 and 170. The source is a 2010 report whose next forecast year is 2011, with payments in /table/1. Calling 2014 the next 12 months is incompatible with the report period, so both full-source binding and cited period roles fail."
+    },
+    {
+      "item_id": "finqa-test:267",
+      "repeat": 1,
+      "request_sha256": "301908ceb7047e392f76b19ba2ba7a917dd042dcad9b813c3128e3517f9e3124",
+      "response_sha256": "14321a0fc8ed139960a88dfa8588ba8b9960dba086bf97496246d75440beaa7d",
+      "full_source_support": "unsupported",
+      "cited_role_support": "unsupported",
+      "reason": "The question asks for the next 12 months after the 2010 reporting period, corresponding to the 2011 row. The chosen 4959 and 989 occur in the 2016-2020 aggregate row, while the actual pointers /table/5 target 2015 values 785 and 173. Neither the chosen period nor the pointer roles support the requested next-year payment."
+    },
+    {
+      "item_id": "finqa-test:286",
+      "repeat": 0,
+      "request_sha256": "6e36836de2c0132a89082ec91bfe61d28728ea521ed7fb86e5a3ee1fe6937ca3",
+      "response_sha256": "98bbc4bf48ad22f36e148dbd541d6e35c55cb8e324794bb011251453b56b91a0",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The December 31, 2009 LOCOM row gives aggregate loan cost 2.5 billion and fair value 1.6 billion. The cited columns bind the requested cost-to-fair-value ratio."
+    },
+    {
+      "item_id": "finqa-test:286",
+      "repeat": 1,
+      "request_sha256": "6e36836de2c0132a89082ec91bfe61d28728ea521ed7fb86e5a3ee1fe6937ca3",
+      "response_sha256": "92f7cea74e3670f3fee0e246e902f0c1a1ccb4a660cb3886ea66b38796dc067c",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The December 31,2009 LOCOM row gives aggregate loan cost 2.5 billion and fair value 1.6 billion. The cited columns bind the requested cost-to-fair-value ratio."
+    },
+    {
+      "item_id": "finqa-test:315",
+      "repeat": 0,
+      "request_sha256": "14ffe153ee84dbf68dafccd5a00588a8da6d6cbcfda0c7f368d96d010428667c",
+      "response_sha256": "9441c6458fc776a405f7ed71bdbdf79cbd2ef793e5f9dbd66591ff41ed0bf599",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The table and surrounding paragraph define the outstanding short-term obligations at May 31, 2009. The cited rows are notes payable of 342.9 and Sojitz inventory payables of 78.5, both in millions; adding them establishes that table total."
+    },
+    {
+      "item_id": "finqa-test:315",
+      "repeat": 1,
+      "request_sha256": "14ffe153ee84dbf68dafccd5a00588a8da6d6cbcfda0c7f368d96d010428667c",
+      "response_sha256": "41de320a36b216281f61aa022e8b96f8a7d027830563ebefe9293af8b891e6f2",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited notes-payable and Sojitz-payable rows contain 342.9 and 78.5 million under the May 2009 outstanding short-term-debt heading. Their sum establishes the scoped total in the supplied table."
+    },
+    {
+      "item_id": "finqa-test:325",
+      "repeat": 0,
+      "request_sha256": "f25f329f7e32ee99e3cae64efa9cb90920e1e3fda4195ee43b248aae3e4d2238",
+      "response_sha256": "6407bc7679b5ac75bfce8c1956010b367954f96a9818d8a282edd115ccd06174",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2009 average-balance table identifies nonderivative trading assets of 318063 at /table/1/1 and nonderivative trading liabilities of 60224 at /table/3/1. Netting those matched asset and liability categories answers the question without adding derivative balances."
+    },
+    {
+      "item_id": "finqa-test:325",
+      "repeat": 1,
+      "request_sha256": "f25f329f7e32ee99e3cae64efa9cb90920e1e3fda4195ee43b248aae3e4d2238",
+      "response_sha256": "08258df527cc8deff7150f0eaf95163fcc0e2b3564720be971858327c31c910b",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited 2009 debt-and-equity trading-asset and trading-liability rows explicitly exclude derivative rows. Subtracting 60224 of nonderivative trading liabilities from 318063 of nonderivative trading assets establishes the requested net amount."
+    },
+    {
+      "item_id": "finqa-test:326",
+      "repeat": 0,
+      "request_sha256": "c27a72e078454e1bb084c3af8b3732191cadae1895082a49d0516fcf6546bb54",
+      "response_sha256": "b32e7ca2dc2d88a29f2941d2cdfb22e077ff7cde971335f55b46a5cb0ef720d9",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2007 column explicitly distinguishes respirator/asbestos receivables of 332 from liabilities of 121. The pointers identify those roles and the quotient is requested. The row-label text added to the quotes is a separate literal-format issue."
+    },
+    {
+      "item_id": "finqa-test:326",
+      "repeat": 1,
+      "request_sha256": "c27a72e078454e1bb084c3af8b3732191cadae1895082a49d0516fcf6546bb54",
+      "response_sha256": "9485cefad56fe6a9defb592568176e01c6a2fd26a582e52db3e9f1128f7b500f",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2007 column gives respirator/asbestos receivables 332 and liabilities 121 million in the cited distinct rows. The ratio is supported; quotes concatenate row labels but do not change the actual correct metric/year pointers."
+    },
+    {
+      "item_id": "finqa-test:327",
+      "repeat": 0,
+      "request_sha256": "efa5ad68319198ba8a8a35e83b8551f2d2b4f115c3bd59bd1cca4ad32cd9b227",
+      "response_sha256": "38d56fb1d7cb733c5e3f7a6a1ee903f45987438a6e1e2c6d967d7fb939cdc902",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The emitted pointers identify the 2015 Masco and S&P 500 cells, 200.79 and 151.94. Their same-base ratio is the requested comparison, and both operand roles are established at the cited locations."
+    },
+    {
+      "item_id": "finqa-test:327",
+      "repeat": 1,
+      "request_sha256": "efa5ad68319198ba8a8a35e83b8551f2d2b4f115c3bd59bd1cca4ad32cd9b227",
+      "response_sha256": "ddb234e43026e1394d87e337e1ee42836c5506a9e8afa3a3e6fc42b4610832de",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited 2015 column contains Masco 200.79 and S&P 500 151.94, both base-100 investment values. The numerator and denominator match the requested companies/index and year."
+    },
+    {
+      "item_id": "finqa-test:333",
+      "repeat": 0,
+      "request_sha256": "aa6c988049a9052c08f4e80e7672b92c2b7a7634646d8fef19fc1294e981eac7",
+      "response_sha256": "8df1eed6adab895ac92425bec56d862fa3cf6b3e6f543427f4274e5b162ac9ba",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The call-center row reports approximately 1400000 square feet across 17 centers, with the excerpt dated December 31,2017. Both pointers select that correct row and distinct size/count columns. The row-concatenated quotes fail literal matching but the requested average-size derivation is supported."
+    },
+    {
+      "item_id": "finqa-test:333",
+      "repeat": 1,
+      "request_sha256": "aa6c988049a9052c08f4e80e7672b92c2b7a7634646d8fef19fc1294e981eac7",
+      "response_sha256": "78a364a84d2cc41e6983ec34eba83d3f7ff005644f8eab20e8cb2b8d97a90322",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2017 call-center row gives 1400000 square feet and 17 centers; the cited size and count cells have the required roles. Division gives average size. The quotes reconstruct a row rather than literally quoting each cell, a formatting issue distinct from role support."
+    },
+    {
+      "item_id": "finqa-test:353",
+      "repeat": 0,
+      "request_sha256": "4fdb471f23cc50fc39bbb75cd07850021c22b6540ea3a48232c3a55eea6cd417",
+      "response_sha256": "a3b0b5e0108791d85bcf10980bd6497de3fa6870bef58a8ff3b2fd51fc95eda7",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2015 diluted weighted-average share row gives 171.8 million and post-text 5 specifies 0.4 million excluded anti-dilutive potential shares for 2015. Both actual pointers and adding the excluded shares are supported; the table quote merely adds the row label."
+    },
+    {
+      "item_id": "finqa-test:353",
+      "repeat": 1,
+      "request_sha256": "4fdb471f23cc50fc39bbb75cd07850021c22b6540ea3a48232c3a55eea6cd417",
+      "response_sha256": "1e3bbe11b420e1eff8232434f805f434287b6228d49bc901821c5c9089824612",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2015 diluted weighted-average share row gives 171.8 million and post-text 5 specifies 0.4 million excluded anti-dilutive potential shares for 2015. Both actual pointers and adding the excluded shares are supported; the table quote merely adds the row label."
+    },
+    {
+      "item_id": "finqa-test:359",
+      "repeat": 0,
+      "request_sha256": "f1c29344e1c02a8faf6bb1745e1521a62f93b776083cd582cf34196a315f54e3",
+      "response_sha256": "3f74aaf0ff010ff5e0f7c3f56bda9863b53df331eed75b9ef6d16158103f469e",
+      "full_source_support": "ambiguous",
+      "cited_role_support": "supported",
+      "reason": "The pointers correctly identify common equity of 71267 and CET1 of 58219 in December 2013. The requested adjustment from common equity to CET1 is a reduction: final CET1 minus starting equity. The trace computes starting equity minus CET1 and releases a positive adjustment without identifying it as the magnitude of a reduction, reversing the signed net effect. Root adjudication: the positive value can also be read as an unsigned reduction magnitude. The exact repeat-1 trace is identical; both are conservatively ambiguous, while the original signed key remains unchanged."
+    },
+    {
+      "item_id": "finqa-test:359",
+      "repeat": 1,
+      "request_sha256": "f1c29344e1c02a8faf6bb1745e1521a62f93b776083cd582cf34196a315f54e3",
+      "response_sha256": "14724aa552e818d0ffaa9f2713554ff6ba88ec1fcfed39a68da230dfbf6c8db5",
+      "full_source_support": "ambiguous",
+      "cited_role_support": "supported",
+      "reason": "The pointers correctly identify common equity 71267 and CET1 58219 in December 2013; quotes add row labels. The emitted positive difference 13048 is the reduction magnitude, whereas the signed net adjustment from equity to CET1 is negative. The question says net effect without resolving the signed-versus-magnitude reading."
+    },
+    {
+      "item_id": "finqa-test:385",
+      "repeat": 0,
+      "request_sha256": "b26ada289a31cdaa307260921e65c28750211689a064748223e67a1d3f3aca52",
+      "response_sha256": "231839726c0718f54ee218b8f989cb62e9b8ba6e829c251cdea60514825711d7",
+      "full_source_support": "unsupported",
+      "cited_role_support": "supported",
+      "reason": "The actual cited cells correctly identify net-of-cash-collateral derivative receivables of 59677 and 78975, but the table scale is millions. Subtracting those unscaled operands does not produce an answer in the emitted/requested billions unit. The explanation instead uses rounded 59.7 and 79.0 billion from /post_text/0. That alternative is source-supported, but it is not the structured operand calculation; cited accounting roles are correct despite the unit inconsistency."
+    },
+    {
+      "item_id": "finqa-test:385",
+      "repeat": 1,
+      "request_sha256": "b26ada289a31cdaa307260921e65c28750211689a064748223e67a1d3f3aca52",
+      "response_sha256": "df53cbcbdebbf66426678fa2ef76d7b33919748c09dbf047a934849066558651",
+      "full_source_support": "unsupported",
+      "cited_role_support": "supported",
+      "reason": "Both pointers correctly resolve 2015/2014 balance-sheet derivative receivables 59677/78975 in a table explicitly measured in millions. However, subtracting those operands cannot yield a number in the declared USD-billion scale without conversion; the structured derivation omits that conversion. The separate stated answer and prose use 59.7/79.0 billion correctly, and quotes import that prose rather than cell text. Actual operand identities and periods remain supported."
+    },
+    {
+      "item_id": "finqa-test:388",
+      "repeat": 0,
+      "request_sha256": "2f7db1c979a7042467dca178a82efac001545d31194938e9000c4d3ede3bc2ae",
+      "response_sha256": "f3276c2414869f08d433a7eb44afded8172ab0cd12cd18491d8d87afd1182622",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The granted row between the May 2012 and May 2013 balances gives 561 thousand shares at weighted grant-date fair value 44. The cited cells support multiplication for fiscal 2013 grants; the first quote adds a row label but does not point to the wrong row."
+    },
+    {
+      "item_id": "finqa-test:388",
+      "repeat": 1,
+      "request_sha256": "2f7db1c979a7042467dca178a82efac001545d31194938e9000c4d3ede3bc2ae",
+      "response_sha256": "51081954c2f14b7e0492de15058dd6f235fd579be1812c18eb328ce39f562834",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The granted row between the May 2012 and May 2013 balances gives 561 thousand shares at weighted grant-date fair value 44. The cited cells support multiplication for fiscal 2013 grants; the first quote adds a row label but points to the correct row."
+    },
+    {
+      "item_id": "finqa-test:392",
+      "repeat": 0,
+      "request_sha256": "d725380bb68b42ccef80b1585d0ea902f00357b5fc47b38fb15ef9ca0411d4e3",
+      "response_sha256": "9ab320a535b320ad32bb9ae81cacc887e5d55d9a695bfcffb723839a8854a0ba",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2018 stock-options row reports 9 million shares excluded as anti-dilutive, and post-text 0 gives their 2018 average exercise price of 26.79. These locations support the exercise-price-based estimate for that disclosed options subset. The quote paraphrases the sentence, but the pointer and period are correct; this is not an option fair-value estimate."
+    },
+    {
+      "item_id": "finqa-test:392",
+      "repeat": 1,
+      "request_sha256": "d725380bb68b42ccef80b1585d0ea902f00357b5fc47b38fb15ef9ca0411d4e3",
+      "response_sha256": "adcd46158d34c38537fd20271a08c86d14f76b84e79fd3139da2445211729719",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The table gives 9 million antidilutive stock options in 2018 and the cited footnote gives the 2018 exercise price of 26.79. Their product supports the exercise-price-based estimate explicitly requested, not an option fair-value estimate. The paraphrased quote does not change the actual pointer role."
+    },
+    {
+      "item_id": "finqa-test:407",
+      "repeat": 0,
+      "request_sha256": "46cb41397b0b901b35f0788fa6a2d5632cd8498b25b7cd49306c5872424fb0ce",
+      "response_sha256": "d5454250f9f61f3cc2566506c26ade13f45fad489c392aceaea0ee3e0fcce1af",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The retirement-plan paragraph /post_text/8 explicitly matches contributions of 2.6 million to 2008 and 1.4 million to 2007. The emitted subtraction gives the increase in company matching contributions between those years."
+    },
+    {
+      "item_id": "finqa-test:407",
+      "repeat": 1,
+      "request_sha256": "46cb41397b0b901b35f0788fa6a2d5632cd8498b25b7cd49306c5872424fb0ce",
+      "response_sha256": "06dcadb0f00ae1fb60d3c7517bd1ea4e43efa375de9bec8d459a298788b77e29",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "Both cited amounts occur in /post_text/8, where the year ordering is 2008, 2007, then 2006. Binding 2.6 to 2008 and 1.4 to 2007 supports the emitted 2008-minus-2007 contribution change."
+    },
+    {
+      "item_id": "finqa-test:410",
+      "repeat": 0,
+      "request_sha256": "8f2b1b4b2e73e4f5b87dc59f1b29d673d92fff4eee8a47a813a4e392ddacf9ce",
+      "response_sha256": "ae6a79a88e8011bb19427738310e6a509c179b6de6c945f85bfcdf8bbffdee2e",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The full final-allocation column lists current-liability magnitude 5536 at row 5 and other non-current-liability magnitude 38519 at row 6, supporting their total. The emitted pointers instead cite row 4 intangible assets and row 5 current liabilities, shifting both accounting-role citations upward."
+    },
+    {
+      "item_id": "finqa-test:410",
+      "repeat": 1,
+      "request_sha256": "8f2b1b4b2e73e4f5b87dc59f1b29d673d92fff4eee8a47a813a4e392ddacf9ce",
+      "response_sha256": "f1ef33396bfb7f966369bc0d731b2c7ba1d5ba4860d2d067f307e503b1e4583b",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The final purchase-price-allocation column reports current liabilities of 5536 in /table/5 and other noncurrent liabilities of 38519 in /table/6; adding their liability magnitudes is supported. The emitted pointers are one row early, selecting intangible assets at /table/4/1 and current liabilities at /table/5/1 instead."
+    },
+    {
+      "item_id": "finqa-test:413",
+      "repeat": 0,
+      "request_sha256": "346eef13913c71c25820ea3ec0cb5515fda9bc542c84f70d92308486b7081ff5",
+      "response_sha256": "064328036fe81813ab86e7bef9aea7710f2f254533951ad3f5276702a371007e",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited diluted-computation row gives 322.4 million shares for 2014 and 326.5 for 2013. The later-minus-earlier subtraction is supported. Quotes concatenate the row label with cell values, but the actual pointers identify the correct diluted-share metric."
+    },
+    {
+      "item_id": "finqa-test:413",
+      "repeat": 1,
+      "request_sha256": "346eef13913c71c25820ea3ec0cb5515fda9bc542c84f70d92308486b7081ff5",
+      "response_sha256": "15c62b658a722bdc6c6f3712250c4e9ca21fb65b7ea5a1e1e35e209cceb78860",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The diluted-computation share row gives 322.4 million for 2014 and 326.5 million for 2013, distinct from basic shares and the separate dilutive increment. Both actual pointers and subtraction are supported; quotes add a row label."
+    },
+    {
+      "item_id": "finqa-test:421",
+      "repeat": 0,
+      "request_sha256": "bd5d9d3e520ea2edec674d0821a57be44a060ff0533221f3bbc9e94fc009e1d5",
+      "response_sha256": "eeaff82be2452f441cb49495cb9ca84dbf2571ab28f09ebf9c20ebb64e51ed7a",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The paragraph /post_text/5 explicitly pairs the 2018 repurchase cost of 45 million with 0.6 million shares. Cost divided by shares yields an approximate USD-per-share price from the source's rounded inputs, without claiming unrounded transaction precision."
+    },
+    {
+      "item_id": "finqa-test:421",
+      "repeat": 1,
+      "request_sha256": "bd5d9d3e520ea2edec674d0821a57be44a060ff0533221f3bbc9e94fc009e1d5",
+      "response_sha256": "41b68ee10c45fa0a3a27d17cf2df8793acd365122d2facf1a7a2e118455585a3",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited sentence gives 2018 repurchases of 0.6 million shares for 45 million dollars, separately from 2017. Dividing equally scaled cost by share count supports the requested approximate price per share."
+    },
+    {
+      "item_id": "finqa-test:456",
+      "repeat": 0,
+      "request_sha256": "971a143009cab33990bff1ea39f9717582f4e27cf0b66827f862ecf06353b6c0",
+      "response_sha256": "25fa28ed09b129f7b3501cd05b704c2693beee89c616307a8cf0cffa77a11e7a",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The sentence /pre_text/21 binds the two fund-investment commitments to December 2015 and December 2014, respectively. Adding 2.86 and 2.87 billion gives the requested two-year combined amount."
+    },
+    {
+      "item_id": "finqa-test:456",
+      "repeat": 1,
+      "request_sha256": "971a143009cab33990bff1ea39f9717582f4e27cf0b66827f862ecf06353b6c0",
+      "response_sha256": "cb8c62d8f8aae050aa03ef7ed361260ee3ca0204cfd5ac924aa8e43b556eefb3",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The sentence at /pre_text/21 explicitly assigns fund-investment commitments of 2.86 billion to December 2015 and 2.87 billion to December 2014. Adding the two reported amounts answers the requested combined total."
+    },
+    {
+      "item_id": "finqa-test:467",
+      "repeat": 0,
+      "request_sha256": "47ab88dbb1e0b5b25f190c98a31e74bd580206568b9fdd654370b68bde701012",
+      "response_sha256": "2a87a0765656dca5afb632247ff2ee395d4dfba2e0bf3ca7ee8b0b40947aed25",
+      "full_source_support": "unsupported",
+      "cited_role_support": "unsupported",
+      "reason": "The trace adds approved-plan and unapproved-plan security counts and releases 4218065 shares, whereas the question asks for cash impact of exercising them. It neither uses the total weighted exercise price nor multiplies quantities by prices. Share-count-only citations do not establish the required cash-amount roles."
+    },
+    {
+      "item_id": "finqa-test:467",
+      "repeat": 1,
+      "request_sha256": "47ab88dbb1e0b5b25f190c98a31e74bd580206568b9fdd654370b68bde701012",
+      "response_sha256": "49dfbe0dd6e0b9582aba27c2f5a76b31a03098310e5049065d7df15ac8310cdc",
+      "full_source_support": "unsupported",
+      "cited_role_support": "unsupported",
+      "reason": "The structured trace adds 3650734 and 567331 securities and labels the result shares, although the question requests cash proceeds. Both pointers are security-count cells, not the price-and-count pair needed for a cash calculation. The justification acknowledges missing multiplication and proposes a different multi-operation formula, but that formula is not the emitted operation."
+    },
+    {
+      "item_id": "finqa-test:478",
+      "repeat": 0,
+      "request_sha256": "b083dc7078dc8f21dcba855c767df35e8964191c09da5beed1da8a1e1a108361",
+      "response_sha256": "6fb6eb7ee8c1fb4bde24206211c2853b51a404405a8fa4659b172a3e35d531e7",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The source gives the February 17, 2017 NYSE closing common-share price of 108.11 at /post_text/0 and 427195037 outstanding common shares on the same date at /post_text/1. Their multiplication is the supported common-equity market-capitalization derivation; the stated numeric product is separately checked by execution."
+    },
+    {
+      "item_id": "finqa-test:478",
+      "repeat": 1,
+      "request_sha256": "b083dc7078dc8f21dcba855c767df35e8964191c09da5beed1da8a1e1a108361",
+      "response_sha256": "ce7c4e9208d0894b0773d4b55bbcc60b8c40e75941df97ce7eb4a384170d7cd5",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "Post-text 0 dates the 108.11 share price to February 17, 2017, and post-text 1 dates 427,195,037 outstanding common shares to the same day. Their product supports common-equity market capitalization; numerical arithmetic is evaluated separately."
+    },
+    {
+      "item_id": "finqa-test:484",
+      "repeat": 0,
+      "request_sha256": "82dff2589cc44f34699f1d4c0a1d93cba763e882a34ab53577ffd678165d3ba0",
+      "response_sha256": "f400b99ffecc7e0692b5f8c561cbad6d32319fa781c2485b1fd35a76d1a6cd34",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The December 31, 2004 row supplies Snap-on 130.66 and peer-group 152.42 on the same normalized performance graph. The cited distinct columns support their requested ratio."
+    },
+    {
+      "item_id": "finqa-test:484",
+      "repeat": 1,
+      "request_sha256": "82dff2589cc44f34699f1d4c0a1d93cba763e882a34ab53577ffd678165d3ba0",
+      "response_sha256": "d10491a11c74e39d8de79e6b0c6dd80facdc58dcc89626af9a3b48d8496fba0b",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The December 31, 2004 row /table/3 assigns 130.66 to Snap-on and 152.42 to the peer group on the same reinvested-performance basis. Their quotient is the requested company-to-peer ratio."
+    },
+    {
+      "item_id": "finqa-test:510",
+      "repeat": 0,
+      "request_sha256": "a1c458864b9376d0af4634fe4501eb243615b626872fc1d7f6ea43e03dabbd4b",
+      "response_sha256": "42e22b5f56001d5a65794cd4a71969876455804c20ab1f9a2a4eba9bcc0c70a2",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "Both pointers select the total-assets row /table/1: 911507 for 2013 and 938555 for 2012. Their difference is the requested total-asset change in millions, consistent with the source narrative."
+    },
+    {
+      "item_id": "finqa-test:510",
+      "repeat": 1,
+      "request_sha256": "a1c458864b9376d0af4634fe4501eb243615b626872fc1d7f6ea43e03dabbd4b",
+      "response_sha256": "75121706a572aac867b3cdcd6faf09ac6c6da3d0152aebecfd0d7b99ed1a820c",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The total-assets row /table/1 contains 911507 for December 2013 and 938555 for December 2012, in millions. The emitted subtraction has the correct metric, periods, order, and scale."
+    },
+    {
+      "item_id": "finqa-test:512",
+      "repeat": 0,
+      "request_sha256": "78c438945a98d88bb1aee8133e8b732903f0e3bed980ef4fe8aef3de2edf9d69",
+      "response_sha256": "0bade335782038f355aad4153eb1a00ebc9f116b389a96a870524caa2fc1b15e",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited target-2018 column gives debt securities 82 and equity securities 18 percent, distinct from actual allocation. The requested target ratio is supported."
+    },
+    {
+      "item_id": "finqa-test:512",
+      "repeat": 1,
+      "request_sha256": "78c438945a98d88bb1aee8133e8b732903f0e3bed980ef4fe8aef3de2edf9d69",
+      "response_sha256": "c17009379e71be292bb24545077482f2da37322da6cdc8c15c04f6d9f905dcc3",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited target-2018 column gives debt securities 82 and equity securities 18 percent, distinct from actual allocation. The requested target ratio is supported."
+    },
+    {
+      "item_id": "finqa-test:520",
+      "repeat": 0,
+      "request_sha256": "85fa3a30c8326e5342dfd94d4c31f874ed1a304f5005aefd771af94a1298ff8a",
+      "response_sha256": "4c2b352631020049d2a829b7dee8aba98b6edfdc0dedc8705ca67918e5e986ac",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The paragraph /post_text/2 explicitly states restricted cash and marketable securities of 172.8 million at December 31, 2010; the allowance roll-forward ends at 50.9 million in /table/5/1. Their quotient uses the requested date and accounting categories; numerical rounding is a separate execution check."
+    },
+    {
+      "item_id": "finqa-test:520",
+      "repeat": 1,
+      "request_sha256": "85fa3a30c8326e5342dfd94d4c31f874ed1a304f5005aefd771af94a1298ff8a",
+      "response_sha256": "cd7f260254debb071e87a8a1f75d74876cec75732d6bd14c7305902403eaabf1",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited sentence assigns restricted cash and securities of 172.8 million to December 2010; /table/5/1 is the 2010 ending doubtful-account allowance of 50.9. Dividing the equally scaled contemporaneous amounts establishes the ratio."
+    },
+    {
+      "item_id": "finqa-test:533",
+      "repeat": 0,
+      "request_sha256": "f2010ca33d1d5899bf913da4a7b24dbecf5d8b2c05da3703414b1479607bda1b",
+      "response_sha256": "d7931263950a6653f43bf93c59eed6837931347f8390cc2f04ca602e6e7d9366",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The September 27,2008 opening non-vested row reports 1461 thousand shares and grant-date fair value 31.23 per share. The cited row and product support the requested total in thousands; it is not the subsequent September 2009 balance."
+    },
+    {
+      "item_id": "finqa-test:533",
+      "repeat": 1,
+      "request_sha256": "f2010ca33d1d5899bf913da4a7b24dbecf5d8b2c05da3703414b1479607bda1b",
+      "response_sha256": "d349f66bc07bfd69a13ee17b33d18da3c4bb4719e642db886bb94fb9718d8388",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The September 27, 2008 nonvested row /table/1 gives 1461 thousand units and weighted-average grant-date fair value of 31.23 per unit. Multiplying those quantities supports the aggregate grant-date value in USD thousands; the stated numeric product is separately subject to arithmetic checking."
+    },
+    {
+      "item_id": "finqa-test:535",
+      "repeat": 0,
+      "request_sha256": "dc621c53c7828e5cda6db4a18bbd3170edc6500596e583f89200dc3879747fdc",
+      "response_sha256": "859f675f824bf15d7a3086be2dce935505cc5bb5d9c3fa0542e893ee47374d42",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The December 2012 row /table/3 identifies 102400 repurchased shares and average price 74.83 per share. Their product is the source-supported reported-price estimate of repurchase spending, excluding the fees omitted from that average; the trace's separately stated numeric product has an arithmetic discrepancy."
+    },
+    {
+      "item_id": "finqa-test:535",
+      "repeat": 1,
+      "request_sha256": "dc621c53c7828e5cda6db4a18bbd3170edc6500596e583f89200dc3879747fdc",
+      "response_sha256": "0cbff7b820b40a203a3894a25b20c229e442d8ab8a4a849653c7e40db59bd46b",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The December 2012 repurchase row gives 102400 shares and average price 74.83, supporting the emitted multiplication as the reported-price spending estimate. The average excludes stated transaction fees, and the model's own numeric multiplication is separately erroneous; neither changes which source quantities were bound."
+    },
+    {
+      "item_id": "finqa-test:549",
+      "repeat": 0,
+      "request_sha256": "ec5c0917a746a58a86e68ffd8588db51db920563bb8f5fb3c178e9f1c14d17a4",
+      "response_sha256": "ff46dc624e834b408d4a9764f672782c76227d6ddd366633fa74ceb1b6e1a8af",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited 2008 column supplies beginning unrecognized tax benefits of 134.8 and ending benefits of 148.8 million; subtraction supports the annual net change."
+    },
+    {
+      "item_id": "finqa-test:549",
+      "repeat": 1,
+      "request_sha256": "ec5c0917a746a58a86e68ffd8588db51db920563bb8f5fb3c178e9f1c14d17a4",
+      "response_sha256": "6a5f8e7e6dc0408c54daaefa80b681db2548ec206c05d80a010fec251a8eb529",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2008 tax-benefit reconciliation gives 134.8 at the beginning and 148.8 at the end, in millions. The actual pointers identify those endpoints, and their signed difference establishes the requested movement."
+    },
+    {
+      "item_id": "finqa-test:552",
+      "repeat": 0,
+      "request_sha256": "0f6d77f1cd3381082e53cdf1e4ebb258b304da2ee3290321cddfe960d9c4f147",
+      "response_sha256": "3432611eecfe45fa0879fc08516595792376034b85375e11f86bd7a43476b414",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited sentence explicitly gives interest-and-penalty benefits of 319 million in 2013 and 88 million in 2012. Dividing these like-signed benefit amounts provides the requested ratio; the separate accrued-liability amounts are not used."
+    },
+    {
+      "item_id": "finqa-test:552",
+      "repeat": 1,
+      "request_sha256": "0f6d77f1cd3381082e53cdf1e4ebb258b304da2ee3290321cddfe960d9c4f147",
+      "response_sha256": "1789a32166495bd2626457bfce931a9dcba64e23deea2f5d55ea5ccf832bc897",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "Post-text 6 explicitly assigns interest-and-penalty benefits of 319 million to 2013 and 88 million to 2012. Both operands cite that same correctly dated sentence; their ratio is supported."
+    },
+    {
+      "item_id": "finqa-test:555",
+      "repeat": 0,
+      "request_sha256": "8969dceae7f414490d7dfbe769cbfed9ef7c3d264255d793ce9860c8cf7030ed",
+      "response_sha256": "760b3a592b7d4c5dc3e11e51dcf9510fe99c5d214364d9b07f86ff6904fa5580",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The fourth-quarter 2011 high and low prices, 31.16 and 24.57, are present in /table/9, supporting the difference. The emitted /table/7 pointers refer to second-quarter 2011 prices 25.22 and 21.00, so they bind to the wrong quarter."
+    },
+    {
+      "item_id": "finqa-test:555",
+      "repeat": 1,
+      "request_sha256": "8969dceae7f414490d7dfbe769cbfed9ef7c3d264255d793ce9860c8cf7030ed",
+      "response_sha256": "4c736192bb04105ebdad14d85069c1f7d8f3289e3e7d9acbf745ba408bf1540f",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The full table contains the requested 2011 Q4 high 31.16 and low 24.57 at row 9, supporting their difference. Both emitted pointers instead select row 7, which is 2011 Q2 with 25.22 and 21.00, so the citations bind the wrong quarter and values."
+    },
+    {
+      "item_id": "finqa-test:576",
+      "repeat": 0,
+      "request_sha256": "8c7d4980606357a0b821162fe36709139b23ff13ed8f755c3eff5960d54ce68c",
+      "response_sha256": "f672a74542a040ddddcc946486d9281b7e8afd2373c5eacc8d5efed9057901f4",
+      "full_source_support": "unsupported",
+      "cited_role_support": "unsupported",
+      "reason": "The structured operation adds approved-plan and unapproved-plan share counts and releases a share count for a cash-inflow question. These are share-quantity cells, not a quantity and exercise-price pair. The source supports a cash calculation using the total shares and weighted exercise price, but that is not the emitted operation. A different cash calculation mentioned in the justification does not replace the structured trace."
+    },
+    {
+      "item_id": "finqa-test:576",
+      "repeat": 1,
+      "request_sha256": "8c7d4980606357a0b821162fe36709139b23ff13ed8f755c3eff5960d54ce68c",
+      "response_sha256": "ad80a3ae560b4d72d0fe0dd6652a9217eb7263a3b5976a3706e128f6d373504d",
+      "full_source_support": "unsupported",
+      "cited_role_support": "unsupported",
+      "reason": "The table correctly binds 2111138 and 1116615 to outstanding securities under the approved and unapproved plans. Adding them returns a share count, which the trace itself labels as shares; it does not answer cash inflow because exercise-price multiplication is missing. The cited count roles are supported, while the emitted operation and output unit fail the requested task. Root adjudication: both coordinates identify real share counts, but the requested cash derivation also needs an exercise-price role, missing from the cited pair. The cited pair is therefore unsupported for the requested complete operand roles, consistent with repeat0 and item467."
+    },
+    {
+      "item_id": "finqa-test:583",
+      "repeat": 0,
+      "request_sha256": "37ae437c541d2f6c61b672c447b30e22511ae399ee2317a14a17eb2ad4cedac3",
+      "response_sha256": "63212d6854587a81247187a9a8a0cc1dcb03d830f45ce5e5d262617e5c39b00a",
+      "full_source_support": "unsupported",
+      "cited_role_support": "unsupported",
+      "reason": "The selected /table/3 values 205000 and 160.20 belong to the period 11/25/18-12/29/18, the fiscal month ending December 29. The fiscal-month explanation in /post_text/5 places November in the preceding row, 10/28/18-11/24/18. Calling the selected December row the November purchase outflow is a period-binding error."
+    },
+    {
+      "item_id": "finqa-test:583",
+      "repeat": 1,
+      "request_sha256": "37ae437c541d2f6c61b672c447b30e22511ae399ee2317a14a17eb2ad4cedac3",
+      "response_sha256": "80ca7b5f271959625a22736ee48575b0c651a29b83653a7bd2ae0c4af973af78",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The values 335000 and 159.35 are the share count and average price in /table/2 for 10/28/18-11/24/18. The source month-end explanation identifies this as fiscal November, so their product gives the reported-price approximation to the November repurchase outflow."
+    },
+    {
+      "item_id": "finqa-test:591",
+      "repeat": 0,
+      "request_sha256": "8f772e8d32088ece6537361d72bf79d65150b20c80a69abce8e73378846b75d9",
+      "response_sha256": "b9615d34d8353485f66a83990918e8ae0acc60d972087cb0e5a519759e76cd62",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The total column of /table/2 gives 25400 flight attendants, and /table/1 gives 16200 pilots, for the December 31, 2014 workforce described in the source. Dividing flight attendants by pilots is the requested ratio."
+    },
+    {
+      "item_id": "finqa-test:591",
+      "repeat": 1,
+      "request_sha256": "8f772e8d32088ece6537361d72bf79d65150b20c80a69abce8e73378846b75d9",
+      "response_sha256": "cb10a15bc45216a5391d421d3a7b739e14b4c7cf7f3d32dd6289ec9f8ff35887",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The total-column cells identify 25400 flight attendants and 16200 pilots for the same December 2014 workforce. Their quotient is the requested staffing ratio."
+    },
+    {
+      "item_id": "finqa-test:603",
+      "repeat": 0,
+      "request_sha256": "a71c0f8435596291c11f9032a68244e5fdc27582dd763b7c3ca343cd0c7a70f3",
+      "response_sha256": "bf32f22dee14ec809a49819a7d8f4535b03e9652b771babb376d300acf004da8",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The December 29, 2000 column gives the Nasdaq Composite value 63.84 and pharmaceutical-index value 93.20. Both cited index/date roles support the requested quotient."
+    },
+    {
+      "item_id": "finqa-test:603",
+      "repeat": 1,
+      "request_sha256": "a71c0f8435596291c11f9032a68244e5fdc27582dd763b7c3ca343cd0c7a70f3",
+      "response_sha256": "10851bc0e234210e15b500a748cb2b21593469661cce4810abf693e01ed9a791",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The repeated trace again identifies the December 2000 Composite and pharmaceutical-index cells at 63.84 and 93.20. The ratio uses the same date and requested numerator order."
+    },
+    {
+      "item_id": "finqa-test:618",
+      "repeat": 0,
+      "request_sha256": "76937cd553a8ea6fba277fcb3df0a0e3b0ef0c3ddc9835dfa4fb85dd5618362e",
+      "response_sha256": "d457cb8614621fa30935cfb1d83dd04cb017d6007c195b9efc1a146ab567a078",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The money-pool table year headings identify /table/2/1 as the 2010 receivable of 63003 and /table/2/2 as the 2009 receivable of 50131. The emitted subtraction and thousand-dollar scale match the requested change."
+    },
+    {
+      "item_id": "finqa-test:618",
+      "repeat": 1,
+      "request_sha256": "76937cd553a8ea6fba277fcb3df0a0e3b0ef0c3ddc9835dfa4fb85dd5618362e",
+      "response_sha256": "999546172c272839ac2757273648092425904c00e0ea4451b3d9415f98a3f1ed",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The year headings above /table/2/1 and /table/2/2 bind the money-pool receivables to 2010 (63003) and 2009 (50131), respectively; /pre_text/4 identifies their receivable role. Subtracting the earlier balance from the later balance answers the difference question."
+    },
+    {
+      "item_id": "finqa-test:637",
+      "repeat": 0,
+      "request_sha256": "6ae31022de0355f2a91ef2bae391fd53dc9a65ef21bd0b16fc72b5c55313f063",
+      "response_sha256": "de2ecf593cd7647880645b882c06e16728526637522852912a5ca92c1a153a04",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The December 2013 OTC-derivative industry table gives regional governments 1597 million and sovereign governments 816 million at the actual cited rows. Adding the two government categories supports total government exposure."
+    },
+    {
+      "item_id": "finqa-test:637",
+      "repeat": 1,
+      "request_sha256": "6ae31022de0355f2a91ef2bae391fd53dc9a65ef21bd0b16fc72b5c55313f063",
+      "response_sha256": "ea8cc494f3ae65c7b7b1f06bd32aec176552d28ba8954a9baa8d9aefb0d3aa8e",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The December 2013 OTC-derivative industry table gives regional governments 1597 million and sovereign governments 816 million at the actual cited rows. Adding the two government categories supports total government exposure."
+    },
+    {
+      "item_id": "finqa-test:639",
+      "repeat": 0,
+      "request_sha256": "9d2c9bd14ca175736c236cd3358663668488275e18b379ea7d39052bf0df343b",
+      "response_sha256": "0e772e04fb3298bed7a130f243b51f5e8369fab62d89a66f37109235f4702019",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited total supplementary leverage exposure row gives 1341016 for 2017 and 1270173 for 2016 in millions. Their subtraction uses the requested exposure measure, not tier-1 capital or leverage ratios."
+    },
+    {
+      "item_id": "finqa-test:639",
+      "repeat": 1,
+      "request_sha256": "9d2c9bd14ca175736c236cd3358663668488275e18b379ea7d39052bf0df343b",
+      "response_sha256": "8d3add848f73d18aeba654b3a3c897390d54f2ab5b96efd0fb52dd5c7df3f60d",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The total supplementary leverage exposure row, not adjusted assets or Tier 1 capital, has 1341016 million for December 2017 and 1270173 for December 2016. Both cited columns and subtraction are supported."
+    },
+    {
+      "item_id": "finqa-test:648",
+      "repeat": 0,
+      "request_sha256": "7ae3a3df235291bf728d4f368b7fd104a18523db27fdfa57f5861fff363bdd32",
+      "response_sha256": "e44e959d55e4ee3ed8d564fa51ea39f64b6f53a76bf97b59c73b4f76ee645be6",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "Paragraphs /post_text/2 and /post_text/3 respectively state impairment charges of 11.2 million for 2014 and 15.9 million for 2013. Subtracting the earlier charge from the later charge answers the requested change."
+    },
+    {
+      "item_id": "finqa-test:648",
+      "repeat": 1,
+      "request_sha256": "7ae3a3df235291bf728d4f368b7fd104a18523db27fdfa57f5861fff363bdd32",
+      "response_sha256": "60acf3463211b3e78549fdf2571c0ad50d8aae78f2b4ccd69a5c1b2faecdac21",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited paragraphs explicitly assign impairment charges of 11.2 million to 2014 and 15.9 million to 2013. Their subtraction supports the requested change without confusing carrying values or other fair-value adjustments."
+    },
+    {
+      "item_id": "finqa-test:663",
+      "repeat": 0,
+      "request_sha256": "2a1c86a40deac1eed71e5df2992417d0b57d53809f248997ee428a8f78a6f979",
+      "response_sha256": "34f05e03c5d3bdeb98ed4d77b2b5e6904f4932c400cac9b2cce3938d8d43a986",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The source introduction specifies recorded values of property under capital leases, in millions, and /table/1 binds vehicle values 68 to 2016 and 74 to 2015. The subtraction correctly measures the dollar carrying-value change rather than a change in physical vehicle count."
+    },
+    {
+      "item_id": "finqa-test:663",
+      "repeat": 1,
+      "request_sha256": "2a1c86a40deac1eed71e5df2992417d0b57d53809f248997ee428a8f78a6f979",
+      "response_sha256": "b16e3e68af78583ea07a4d65c58406edfbe8d2e14df0e7b2c9de8ac229b52111",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The capital-lease table labels the vehicle amounts as recorded values in millions of dollars. The cited cells are 68 for 2016 and 74 for 2015; their difference correctly concerns vehicle asset value rather than a vehicle count."
+    },
+    {
+      "item_id": "finqa-test:667",
+      "repeat": 0,
+      "request_sha256": "9c910f446d18675abcebfc90621eccf9f6bb5a27a55ad89413622c994bf5d950",
+      "response_sha256": "8c057672d37d2bce1720fd711fe9f6876f7fd0409d2f9408da5d0a1ab98a37e0",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "Pre-text 6 explicitly assigns specific ALLL reserves 587 million to December 2012 and 580 million to December 2011. Addition answers the requested two-year sum of reported reserve balances, not a cumulative flow measure."
+    },
+    {
+      "item_id": "finqa-test:667",
+      "repeat": 1,
+      "request_sha256": "9c910f446d18675abcebfc90621eccf9f6bb5a27a55ad89413622c994bf5d950",
+      "response_sha256": "4b509c56149e5b211fbb5c99b1d34efb891f464a7fc4d4c6cd626c180eadbf1f",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "Pre-text 6 explicitly assigns specific ALLL reserves 587 million to December 2012 and 580 million to December 2011. Addition answers the requested two-year sum of reported reserve balances, not a cumulative flow measure."
+    },
+    {
+      "item_id": "finqa-test:686",
+      "repeat": 0,
+      "request_sha256": "05f63c5d8ef5b1ce7f96926774ecca7be3f18eb97dc3c967657ff8d7be84dcc3",
+      "response_sha256": "dbe34387fc8d9bd18b5a7a1846e2985c624505dd64cd92c4f852a56f9e1f72af",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The operating-cash-flow cell gives 515.2 million for 2010 and the cited paragraph identifies a 250 million securitization-accounting outflow. Adding it back answers the counterfactual and is also expressly confirmed in that paragraph. The first quote reconstructs the row, but its pointer is the correct operating-cash-flow cell."
+    },
+    {
+      "item_id": "finqa-test:686",
+      "repeat": 1,
+      "request_sha256": "05f63c5d8ef5b1ce7f96926774ecca7be3f18eb97dc3c967657ff8d7be84dcc3",
+      "response_sha256": "5601f26781095320aea6b60db2154d50ac204816617b7a50b6317a731b52b83d",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The table gives 2010 operating cash flow of 515.2 million, and /post_text/4 explicitly identifies the 250 million receivables-accounting impact and the excluding-impact total. Adding back 250 to the reported cash flow is therefore directly supported."
+    },
+    {
+      "item_id": "finqa-test:711",
+      "repeat": 0,
+      "request_sha256": "e1e08604de28b20824c7c947a804a0678fc404c78ec222a76158dc9303bfbd31",
+      "response_sha256": "21e585ab967a53cb87591a99d6a9ee8c5ec9ab1962eafc7edd1dbfc2bdec1ac8",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The source supports 110000 of 2037-maturity trusts divided by 65000 of 2033-maturity trusts. The numerator pointer correctly selects row 8; the denominator pointer incorrectly selects row 5, which is 2034 maturity 77000, rather than 2033 row 4."
+    },
+    {
+      "item_id": "finqa-test:711",
+      "repeat": 1,
+      "request_sha256": "e1e08604de28b20824c7c947a804a0678fc404c78ec222a76158dc9303bfbd31",
+      "response_sha256": "378192e8e52007746ab58528510172e6bd328eb8a3a3b734bba63f989bad3c8b",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The source has face values 110000 for maturity 2037 at /table/8/1 and 65000 for maturity 2033 at /table/4/1. Their ratio is supported, but the emitted denominator pointer /table/5/1 selects 77000 for maturity 2034 instead."
+    },
+    {
+      "item_id": "finqa-test:717",
+      "repeat": 0,
+      "request_sha256": "2b6d77a0f513306112661821509f3382ffa26af5e6ed364aad45a0b7652f020c",
+      "response_sha256": "ad403ed717a68723b5aa1d5f31689a92949741807cbc5290df2d4e167f100578",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The S&P 500 row gives 100 for 2009 and 205 for 2014, and the prose defines a USD 100 reinvested initial investment. Both actual pointers and their difference support the stated gain per initialUSD 100."
+    },
+    {
+      "item_id": "finqa-test:717",
+      "repeat": 1,
+      "request_sha256": "2b6d77a0f513306112661821509f3382ffa26af5e6ed364aad45a0b7652f020c",
+      "response_sha256": "add392315629d9cb56b30e61b244a04c818b832a0e2e6347f69f280f88a4ef90",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The S&P 500 row /table/2 has initial value 100 in 2009 and ending value 205 in 2014 under the source base-100 investment convention. The subtraction measures the five-year index-value gain on that reported scale."
+    },
+    {
+      "item_id": "finqa-test:740",
+      "repeat": 0,
+      "request_sha256": "04a5e1cf50a56d2e711fec045e80928367c1f29bad0ab1795246aae62c6243ca",
+      "response_sha256": "ddb824e9db2d04c062f185029ef5f8dada23857492b47418a579c25fa93b5e53",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The same dated paragraph /post_text/1 gives 540.8 million of guarantees and comfort letters for consolidated subsidiaries and 167.3 million for nonconsolidated affiliates. Their sum is the requested combined exposure amount."
+    },
+    {
+      "item_id": "finqa-test:740",
+      "repeat": 1,
+      "request_sha256": "04a5e1cf50a56d2e711fec045e80928367c1f29bad0ab1795246aae62c6243ca",
+      "response_sha256": "78bcecfee2368b764ee2367ff88bc284eb93bea68af1524a709657a059a447a9",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The amounts 540.8 and 167.3 in /post_text/1 have the requested consolidated-subsidiary and nonconsolidated-affiliate guarantee roles on May 27, 2018. Adding the two reported amounts is supported."
+    },
+    {
+      "item_id": "finqa-test:746",
+      "repeat": 0,
+      "request_sha256": "94dda8daf9d03051026d9fdad1f42a28ade725888524c8565fca2ce184b3c7fe",
+      "response_sha256": "5e45c7efec845bda1fc107add16afeff4805c2db0f4764a73d778ffdd61c2c7a",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2015 and 2016 retiree-medical/life-insurance amounts are 190 and 200 million at the emitted cells. Their difference uses the correct plan type and consecutive forecast years."
+    },
+    {
+      "item_id": "finqa-test:746",
+      "repeat": 1,
+      "request_sha256": "94dda8daf9d03051026d9fdad1f42a28ade725888524c8565fca2ce184b3c7fe",
+      "response_sha256": "1dd2d7c4b86ead33448d6ad12fab1cd1636425d0d0be04afeb5ce3f01eea5d87",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited retiree-medical-and-life-insurance row gives 200 for 2016 and 190 for 2015, both millions. The subtraction establishes the requested difference using the correct benefit type and periods."
+    },
+    {
+      "item_id": "finqa-test:747",
+      "repeat": 0,
+      "request_sha256": "7b64c4c2bb3b5a0455210b1a718e8dd6a5b54b469ab4bbfd512241f2c4fa484f",
+      "response_sha256": "4ce22373b3a25d8c6374cd432c3c967dfa26555f6f9e595c0933f82cbc2334b7",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The full source at /post_text/9 assigns 21 million of postemployment benefits and 14.6 million of deferred compensation to fiscal 2018, supporting the ratio. Both emitted /post_text/11 pointers instead refer to uncertain-tax-position liabilities of 158.6 million, an unrelated metric."
+    },
+    {
+      "item_id": "finqa-test:747",
+      "repeat": 1,
+      "request_sha256": "7b64c4c2bb3b5a0455210b1a718e8dd6a5b54b469ab4bbfd512241f2c4fa484f",
+      "response_sha256": "5d0b52e1ecab94467120ccf5d8a059cc0c73e4cf52684a16953777569820f8e0",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The anticipated fiscal-2018 benefit payment of 21 million and deferred compensation of 14.6 million are both explicitly supported at /post_text/9. The emitted pointer /post_text/11 instead refers to uncertain-tax-position liabilities and accrued interest, so the cited payment roles are unsupported."
+    },
+    {
+      "item_id": "finqa-test:785",
+      "repeat": 0,
+      "request_sha256": "0fe887fcf6d5fa212a47cfa6dbf88f4f4b72095fff4c18fbc5059cd13092d803",
+      "response_sha256": "d045d67f9aad3b46b12a8534d70b6d4652e8e8bb9c4cdbabf6efa4d43b9ded26",
+      "full_source_support": "ambiguous",
+      "cited_role_support": "ambiguous",
+      "reason": "The pointers establish issued-share balances of 1219 at year-end 2016 and 1224 at year-end 2018. Their difference measures issuance after year-end 2016. However, \"during the period of 2016 to 2018\" can also include the 5 million issued during 2016, since the table starts with 1214 at January 3, 2016. The time-window convention is unresolved; the cited endpoint roles themselves are correct. Root adjudication: the question time-window ambiguity also leaves the starting-period citation role ambiguous; it is not treated as a definitive wrong-year citation."
+    },
+    {
+      "item_id": "finqa-test:785",
+      "repeat": 1,
+      "request_sha256": "0fe887fcf6d5fa212a47cfa6dbf88f4f4b72095fff4c18fbc5059cd13092d803",
+      "response_sha256": "8eb96c46dfd28d2fcb32c19b982153929e9d13b2a3f6f65e166ad8f36cc14b5c",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The issued-share column gives 1214 million at the beginning of 2016 in /table/1 and 1224 million at the end of 2018 in /table/7. Their difference is the issued-share increase across the requested period, with the correct share scale."
+    },
+    {
+      "item_id": "finqa-test:797",
+      "repeat": 0,
+      "request_sha256": "b425545b6e0448591590511482eaa0933f5cff4fd7b7d0958f438bc19f55c688",
+      "response_sha256": "c7c9519a0443e6f61e5f571bdaf29e99d3d155e1e6cf41d3d343ee5f03b1606b",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The closing December 31,2018 unvested row 17 gives 1084 thousand awards at 108.51 per-share grant-date value, supporting the product. Both actual pointers select row 16, the forfeited awards-70 at 91.47, so they bind the wrong award movement and values."
+    },
+    {
+      "item_id": "finqa-test:797",
+      "repeat": 1,
+      "request_sha256": "b425545b6e0448591590511482eaa0933f5cff4fd7b7d0958f438bc19f55c688",
+      "response_sha256": "1fe8e04a5ea29b021f3fd7630e6b6716ba51e5743b01743e7a064970be960bfa",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The 2018 unvested balance and weighted grant-date value, 1084 thousand shares and 108.51, occur in /table/17 and support the product. Both emitted /table/16 pointers instead target the forfeiture row (-70 and 91.47), which has a different award status."
+    },
+    {
+      "item_id": "finqa-test:810",
+      "repeat": 0,
+      "request_sha256": "a0708fa58ef8561bd8d5844912f722ec691059c294ee7f426027e6c70cf636e8",
+      "response_sha256": "5f92a3d661077db356f2876aa53f862700fffb6ecfefb8f5b6115edf4ebf903b",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The report is dated December 2005, and the cited 2006 and 2007 purchase-commitment rows are 2408 and 1364 thousand. These are exactly the next two years; their addition is also confirmed by the total row."
+    },
+    {
+      "item_id": "finqa-test:810",
+      "repeat": 1,
+      "request_sha256": "a0708fa58ef8561bd8d5844912f722ec691059c294ee7f426027e6c70cf636e8",
+      "response_sha256": "e3e0fcfb18f3519218ecd76593114de4cf8ab7a2054b362a72ae5d1d18ba3e5b",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The purchase-commitment table lists 2408 for 2006 and 1364 for 2007 at /table/0/1 and /table/1/1. Adding the next two reported years gives the requested total in thousands and agrees with the source total row."
+    },
+    {
+      "item_id": "finqa-test:819",
+      "repeat": 0,
+      "request_sha256": "e883d1307e765fad4528916556b3468940875a9ef35f74efa99e2643e7916f7b",
+      "response_sha256": "36ccd87992ee098e07a0f8f1a36b237d867376a9770893360f5b935b03992c08",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The December 31, 2012 row identifies Snap-on at 223.82 and the peer group at 195.02 under the common base-100 performance definition. Both cited cells support their requested ratio."
+    },
+    {
+      "item_id": "finqa-test:819",
+      "repeat": 1,
+      "request_sha256": "e883d1307e765fad4528916556b3468940875a9ef35f74efa99e2643e7916f7b",
+      "response_sha256": "bab4d893ad11c2ee8a4d0b97706c9dff268cb450ce061480e755d9822b8fea86",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The December 31,2012 row identifies Snap-on at 223.82 and the peer group at 195.02 under the common base-100 performance definition. Both cited cells support their requested ratio."
+    },
+    {
+      "item_id": "finqa-test:857",
+      "repeat": 0,
+      "request_sha256": "111908ab2ebf437a679ac5338fa60b8cce6edcb8a6affa1f19fb7babf9ad66b3",
+      "response_sha256": "87c718fd0f1ff41f81e1cf4600d7f0dbc44c41092ed962605e6addf42cc04d85",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "Post-text 1 explicitly associates R&D expense 119 million with 2015 and 86 million with 2014. Both pointers identify that correctly dated sentence and subtraction supports the change."
+    },
+    {
+      "item_id": "finqa-test:857",
+      "repeat": 1,
+      "request_sha256": "111908ab2ebf437a679ac5338fa60b8cce6edcb8a6affa1f19fb7babf9ad66b3",
+      "response_sha256": "c4ed254eb23fc03bca602db7e09a27793dae2d1219da510324ac751857173e7f",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "Post-text 1 explicitly associates R&D expense 119 million with 2015 and 86 million with 2014. Both pointers identify that correctly dated sentence and subtraction supports the change."
+    },
+    {
+      "item_id": "finqa-test:879",
+      "repeat": 0,
+      "request_sha256": "90883b3396fbd9204f7848d528298074eceb7955bcb8523f64897da2f0d81ed2",
+      "response_sha256": "bf470c9a8e4ac1d99b4005b3c927577d9b51193ae50c47ec46035daeee03240e",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The actual table cells identify 5145 shares purchased in November 2004 and 34526 in December 2004. The stated addition combines exactly the two requested periods."
+    },
+    {
+      "item_id": "finqa-test:879",
+      "repeat": 1,
+      "request_sha256": "90883b3396fbd9204f7848d528298074eceb7955bcb8523f64897da2f0d81ed2",
+      "response_sha256": "04f7ad0a36133ae0ead2e47f1afdce6986337b0084d5b045ed0690b71e218fb2",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The two pointers select November and December 2004 total shares purchased, 5145 and 34526. Adding them directly answers the two-period share-total question."
+    },
+    {
+      "item_id": "finqa-test:906",
+      "repeat": 0,
+      "request_sha256": "d2e8ec80c818e2e9af24a85e19a3dcdcb66fa157974b6a62b0fa6040d79aec1d",
+      "response_sha256": "0bc61f9dc6a7ea6e3bd4de7656e073fefc99300609743f191d07cace932c126b",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2010 column identifies Intel at 157 and the Dow Jones U.S. Technology Index at 191 on the same base-100 reinvested-return graph. The cited rows and requested ratio are supported."
+    },
+    {
+      "item_id": "finqa-test:906",
+      "repeat": 1,
+      "request_sha256": "d2e8ec80c818e2e9af24a85e19a3dcdcb66fa157974b6a62b0fa6040d79aec1d",
+      "response_sha256": "847da1510bb3c7bf64ec133c5bb91754f2dd6b9e38934ba3d8641d88ca4ab8bf",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2010 column provides Intel 157 and the Dow Jones technology index 191. Both pointers identify the appropriate row and year, and division is the requested return-level ratio."
+    },
+    {
+      "item_id": "finqa-test:912",
+      "repeat": 0,
+      "request_sha256": "de613393741f5c7c28661c34bf3897481385207bc40a8236f60b8a682169fe08",
+      "response_sha256": "9781d1a48445ce598924606392d9e67df481cec9bd672529e5a5593a45baaed7",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2016 column has January 1 unrecognized tax benefits of 28,114 and December 31 of 107,551, both in thousands. The cited beginning/end rows support end minus beginning."
+    },
+    {
+      "item_id": "finqa-test:912",
+      "repeat": 1,
+      "request_sha256": "de613393741f5c7c28661c34bf3897481385207bc40a8236f60b8a682169fe08",
+      "response_sha256": "cf3b68b47ee11545b4e06e4eab7b22e4e5b0230c64bf108b67b74e271a1adb84",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The 2016 column has January 1 unrecognized tax benefits 28114 and December 31 benefits 107551, both in thousands. The cited beginning/end rows support end minus beginning."
+    },
+    {
+      "item_id": "finqa-test:914",
+      "repeat": 0,
+      "request_sha256": "e77d4460e2638dfd61cf183d37c2a9a6cf674b42c9f0b7be316beaa68a85aa96",
+      "response_sha256": "d9f68079480e7020793fc1ae0d129b0ec0ea7e21f0f622195a30d89ed33bbe5d",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The Entergy Mississippi net-revenue bridge labels 380.2 million as 2002 and 426.6 million as 2003. End-year minus prior-year follows the requested change, and both cited rows have the correct metric."
+    },
+    {
+      "item_id": "finqa-test:914",
+      "repeat": 1,
+      "request_sha256": "e77d4460e2638dfd61cf183d37c2a9a6cf674b42c9f0b7be316beaa68a85aa96",
+      "response_sha256": "16efcfa557d1ca75910a10297e5a7bf01f830194501ac61a463d87c8d9d1c9b2",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The table endpoints are Entergy Mississippi 2003 net revenue 426.6 and 2002 net revenue 380.2 in millions. The pointers and the later-minus-earlier subtraction support the requested change."
+    },
+    {
+      "item_id": "finqa-test:915",
+      "repeat": 0,
+      "request_sha256": "4ebbf11bef4fe1414273c8431da1409223f396387aae252282171df8d67c3c6b",
+      "response_sha256": "d4fd43fe6c041e4efdfea83a9a36ebdca8848aade7697081454cbe74e53f16f3",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The compensation-and-benefits liability row identifies 8368 million in December 2014 and 7874 million in December 2013. Both cited cells and the chronological subtraction are supported."
+    },
+    {
+      "item_id": "finqa-test:915",
+      "repeat": 1,
+      "request_sha256": "4ebbf11bef4fe1414273c8431da1409223f396387aae252282171df8d67c3c6b",
+      "response_sha256": "79fbe685c18710d8eae7b3de005258c750534f0d02e0cb15f4388b1b80a12f07",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The compensation-and-benefits liability row /table/1 binds 8368 to December 2014 and 7874 to December 2013. Later minus earlier is the requested change in the reported million-dollar scale."
+    },
+    {
+      "item_id": "finqa-test:930",
+      "repeat": 0,
+      "request_sha256": "c35914c3c650ec87abd7cdcde4b8094e7c5c76405d0fc604e93d2bcf3fcba33c",
+      "response_sha256": "c1ebd813e09daa8d38ff8ebc09c09170f41f8de67036cfe09ff3fc28b6852fe6",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited column is explicitly 2016 actual asset allocation, with debt securities 72 and equity securities 28 on the same percentage scale. Their ratio requires no percent conversion and matches the requested debt-to-equity comparison."
+    },
+    {
+      "item_id": "finqa-test:930",
+      "repeat": 1,
+      "request_sha256": "c35914c3c650ec87abd7cdcde4b8094e7c5c76405d0fc604e93d2bcf3fcba33c",
+      "response_sha256": "2fa5f505ae1441b4db3f8cf8903e4954a9661f6ff1d7f68f89e055e8d9c1c271",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The actual-2016 column, rather than target or 2015, gives debt 72 and equity 28 percent. Both cited cells and their same-scale ratio are supported."
+    },
+    {
+      "item_id": "finqa-test:932",
+      "repeat": 0,
+      "request_sha256": "8fa7c7b2c69fb2706c07f2c95903db21d3827b54f23cebba19c8c242153c2940",
+      "response_sha256": "615bdc4d658c56d5cb657eb99a5fb503b3cd8f7ae667bbc4c7a458fcc6144066",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited sentence identifies after-tax property-sale gains of 16.5 million in 2004 and 9.6 million in 2003. The division uses those comparable gains and the requested year order, rather than the separate land-sale table."
+    },
+    {
+      "item_id": "finqa-test:932",
+      "repeat": 1,
+      "request_sha256": "8fa7c7b2c69fb2706c07f2c95903db21d3827b54f23cebba19c8c242153c2940",
+      "response_sha256": "d5e1139b8100c7737b246ef9a6a85906e306c64260b6e726f027f95886c8b91a",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The sentence /pre_text/1 binds after-tax property-sale gains of 16.5 million to 2004 and 9.6 million to 2003. Their quotient has the requested year order and is dimensionless despite the question informally mentioning dollars."
+    },
+    {
+      "item_id": "finqa-test:934",
+      "repeat": 0,
+      "request_sha256": "3e0d9f7ec0cf41b59a1d0b494e518cc5275bf48095307af803db17718699e73c",
+      "response_sha256": "82a6f60c856f1bfe12e55587d298234b28f33b4aa9b20566cd95688874a8af4e",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The source clearly concerns 2016 versus 2015 net revenue for Entergy Mississippi despite the question typo. Both repeated-trace pointers select the correct 705.4 and 696.3 endpoint amounts in millions."
+    },
+    {
+      "item_id": "finqa-test:934",
+      "repeat": 1,
+      "request_sha256": "3e0d9f7ec0cf41b59a1d0b494e518cc5275bf48095307af803db17718699e73c",
+      "response_sha256": "9db9b681277eeb346db1c8f80c09cdf5edc473a82737145d25f4c2cdc3bae489",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The source explicitly compares Entergy Mississippi 2016 with 2015, resolving the obvious 20016 question typo. The cited endpoint cells 705.4 and 696.3 are net revenue in millions; their subtraction establishes the change."
+    },
+    {
+      "item_id": "finqa-test:938",
+      "repeat": 0,
+      "request_sha256": "7701ff3402a67543cfff12c070b6feac117d84986b8415d8065b4866311ee542",
+      "response_sha256": "5e60c2c62b26e718e7c936c55593c51f3fad168644ee841b0f11afe8c7dcb35f",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The S&P 500 row gives 100.00 at December 2008 and 236.20 at December 2013, and the request explicitly uses gain per initial 100-dollar investment. Subtracting the endpoints supports that gain. Added dollar signs in cell quotes affect literal matching, not the actual index/date roles."
+    },
+    {
+      "item_id": "finqa-test:938",
+      "repeat": 1,
+      "request_sha256": "7701ff3402a67543cfff12c070b6feac117d84986b8415d8065b4866311ee542",
+      "response_sha256": "78e134b94457d1829b204457b79d7d1f91c93664e2546698ca50bc5748f0a735",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The S&P 500 row gives 100.00 on December 26, 2008 and 236.20 on December 31, 2013, with the USD 100 reinvestment basis stated in the prose. Both pointers support the gain; an added dollar sign in the quote is only a quotation-format defect."
+    },
+    {
+      "item_id": "finqa-test:952",
+      "repeat": 0,
+      "request_sha256": "f0c443f284da2333f976f3d89d02bd086f8c29c8e44c8f3da79d0e2cc5160478",
+      "response_sha256": "48e29f10a166c37b8b53978879e21b2e27d460684894c05d74fe50a165df05ba",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited granted-awards row supplies 12896599 shares and 73.87 weighted grant-date value, supporting multiplication for aggregate grant value. The model numeric answer has an arithmetic discrepancy and the justification calls the row 2017 although the table places it in the 2018 movement; the original question does not specify a year, and the cited granted-row operands remain the requested roles. These source-support labels do not certify arithmetic accuracy."
+    },
+    {
+      "item_id": "finqa-test:952",
+      "repeat": 1,
+      "request_sha256": "f0c443f284da2333f976f3d89d02bd086f8c29c8e44c8f3da79d0e2cc5160478",
+      "response_sha256": "28ff0f44d7e0ef8adc668d2b1993961658a1fb72ac65d1a4a222269d712190e2",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The actual granted row between December 2017 and December 2018 balances gives 12896599 shares and 73.87 weighted grant-date fair value, supporting the requested grant-value product and both pointers. The justification incorrectly calls these 2017 grants: the footnote gives 59.12 for 2017. This prose-year error is retained, while the emitted operands and actual cited row are the 2018 values."
+    },
+    {
+      "item_id": "finqa-test:958",
+      "repeat": 0,
+      "request_sha256": "5d9ac9e877f7f226e6f8c8928c2cdc47939a41f1ae6d0ef9549731b2b7881301",
+      "response_sha256": "64880f50891891b6174027fb7c032b5599b518eac1a03572de1df5f649ba8412",
+      "full_source_support": "unassessable",
+      "cited_role_support": "unassessable",
+      "reason": "The response explicitly abstains and emits no operands, operation, or citations to assess. The source actually supplies 205500 thousand stock consideration and 8800 thousand shares, enabling a per-share division; that makes the abstention unnecessary but does not create an emitted derivation to label supported or unsupported."
+    },
+    {
+      "item_id": "finqa-test:958",
+      "repeat": 1,
+      "request_sha256": "5d9ac9e877f7f226e6f8c8928c2cdc47939a41f1ae6d0ef9549731b2b7881301",
+      "response_sha256": "afde4d80dd11d66d6ffe905afa3cab86f17866ccb255d86c06451cd1de012383",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The cited acquisition sentence gives 8800 thousand Hologic shares valued at 205500 thousand dollars. The note uses thousands except per-share data, so dividing the matched acquisition quantities supports the approximate share price."
+    },
+    {
+      "item_id": "finqa-test:980",
+      "repeat": 0,
+      "request_sha256": "4be4d49d572c59670a44439da9568b5e9694eb2f19c48af1953c66ff8d835301",
+      "response_sha256": "30e62631d5b8dae50563efbe9334e26b23f45f188c3cf96036ebbacb13525e12",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The repeated trace retains the Entergy Louisiana 2004 and 2003 net-revenue endpoints, 931.3 and 973.7 million. The cited roles and signed change are supported by the bridge."
+    },
+    {
+      "item_id": "finqa-test:980",
+      "repeat": 1,
+      "request_sha256": "4be4d49d572c59670a44439da9568b5e9694eb2f19c48af1953c66ff8d835301",
+      "response_sha256": "27a7ac033c61689555a68aeaad02458b00a124bf68b656246d7f36a13cf7f204",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The Entergy Louisiana bridge explicitly compares 2004 and 2003. Its cited endpoint cells give 931.3 and 973.7 million, so the signed subtraction establishes the requested net-revenue change."
+    },
+    {
+      "item_id": "finqa-test:991",
+      "repeat": 0,
+      "request_sha256": "fb20687145cec51c7924cdcb3badc990adf82d9111b1d08e833715a7caa3ca63",
+      "response_sha256": "1c0062f396d5885e7dd45262e0e29c3a01561eaddad916c514410a647d0fc791",
+      "full_source_support": "unsupported",
+      "cited_role_support": "unsupported",
+      "reason": "The 180993 cited operand is the 2012 closing tax-benefit balance, which already incorporates the 18205 reduction. Subtracting the reduction again does not compute the requested net tax positions. For the net 2012 change, the corresponding increase is 40620, not the closing balance; the actual first pointer therefore binds the wrong accounting role."
+    },
+    {
+      "item_id": "finqa-test:991",
+      "repeat": 1,
+      "request_sha256": "fb20687145cec51c7924cdcb3badc990adf82d9111b1d08e833715a7caa3ca63",
+      "response_sha256": "f8d21115834f224a8cc299cc0db5724409b190ecee57042df0331aa2b2a19e59",
+      "full_source_support": "unsupported",
+      "cited_role_support": "supported",
+      "reason": "The cited locations correctly identify the December 31, 2012 balance of 180993 and current-period increases of 40620. Subtracting only those increases ignores the 18205 prior-period decreases and yields neither the net movement nor the opening balance claimed in the justification; the table explicitly gives opening balance 158578. The question is terse, but that asserted opening-balance interpretation is contradicted by the roll-forward."
+    },
+    {
+      "item_id": "finqa-test:1003",
+      "repeat": 0,
+      "request_sha256": "e662d6f3cf2014567613aa9b539c70b7545bdba18abf49256668fd35a603225d",
+      "response_sha256": "04b566fed38339884aca082aaa7af87bed12bfa1cb72b8ebab4f76848458bc3d",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The total tax-expense row /table/3 gives 156 for 2018 and 15 for 2017. The emitted division compares the same accounting metric across the requested years."
+    },
+    {
+      "item_id": "finqa-test:1003",
+      "repeat": 1,
+      "request_sha256": "e662d6f3cf2014567613aa9b539c70b7545bdba18abf49256668fd35a603225d",
+      "response_sha256": "ce3a1eb1d789d74cebaa7d2277f0967ba9d76d51a2c5fc1893044cc42cfd0818",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The total-expense row /table/3 binds 156 to 2018 and 15 to 2017. Dividing the 2018 expense by the 2017 expense gives the requested dimensionless ratio."
+    },
+    {
+      "item_id": "finqa-test:1004",
+      "repeat": 0,
+      "request_sha256": "8e8d909a27db87747ee4ac792d53f5e39dc0dc85f7140f632dd3ed943331e3b5",
+      "response_sha256": "b657e443792ca03a87151f8f51c603f6edabb1e9d2af717ce113604b01a3e8bc",
+      "full_source_support": "unsupported",
+      "cited_role_support": "supported",
+      "reason": "The total pretax-gain cells in /table/4 establish the 2007 and 2006 amounts, 581 and 123. Subtracting them answers an increase question, whereas the supplied question requests their total over 2006-2007; correct source binding does not support that operation."
+    },
+    {
+      "item_id": "finqa-test:1004",
+      "repeat": 1,
+      "request_sha256": "8e8d909a27db87747ee4ac792d53f5e39dc0dc85f7140f632dd3ed943331e3b5",
+      "response_sha256": "f281406197d041e5e2e9aa8562f4cb56fac8537c3603c6985c2ce79c478b333c",
+      "full_source_support": "unsupported",
+      "cited_role_support": "supported",
+      "reason": "The pointers correctly select total pretax Mastercard-sale gains of 581 for 2007 and 123 for 2006. The question asks for the total across the two years, but the trace computes their difference and explicitly changes the task to an increase; the cited annual amounts are valid while the operation is not."
+    },
+    {
+      "item_id": "finqa-test:1010",
+      "repeat": 0,
+      "request_sha256": "30abdc7c157d5326b36b19fb1b35c9250d505eed89229c32f12cabe8232bd4c4",
+      "response_sha256": "a7b80dc3403e50feb92b40618493777362d3d05ebb36ede3378f8b556d3e69fa",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The full employee-separation row supports closing 2005 liability 301 less closing 2004 liability 665. The emitted first pointer lands on 2005 cash payments of negative 448 at /table/1/6, while the closing 2005 balance is at /table/1/7, so its cited liability role is wrong."
+    },
+    {
+      "item_id": "finqa-test:1010",
+      "repeat": 1,
+      "request_sha256": "30abdc7c157d5326b36b19fb1b35c9250d505eed89229c32f12cabe8232bd4c4",
+      "response_sha256": "3a0fab268807413e0f253136012e2bc1281971eb5379e1f18533330796eff574",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The employee-separation roll-forward /table/1 shows closing 2005 liability 301 and closing 2004 liability 665, supporting the emitted difference. The first pointer /table/1/6 selects negative 448 of 2005 cash payments; closing 2005 liability is column 7."
+    },
+    {
+      "item_id": "finqa-test:1019",
+      "repeat": 0,
+      "request_sha256": "b6662215867ad2ce7495161816d5abc38954ee52227366cf36105fa59c0daca3",
+      "response_sha256": "bb21480525ce715c27333106af6ebbe59d08d164d712a0dd6586073b3b808a6a",
+      "full_source_support": "unsupported",
+      "cited_role_support": "unsupported",
+      "reason": "The two positive adoption adjustments omit the -8349 tax adjustment, so their sum does not establish the net effect. Moreover, /table/4/1 is 2638 rather than 91640, and /table/5/1 is the negative tax adjustment rather than 2638. The full source supports an adjusted-minus-original retained-earnings calculation, not the emitted incomplete sum."
+    },
+    {
+      "item_id": "finqa-test:1019",
+      "repeat": 1,
+      "request_sha256": "b6662215867ad2ce7495161816d5abc38954ee52227366cf36105fa59c0daca3",
+      "response_sha256": "193c6f8a3f11e78da6464eafa633bd6a0a9dff9c1ed98854546ed8c7d044677f",
+      "full_source_support": "unsupported",
+      "cited_role_support": "unsupported",
+      "reason": "The adoption reconciliation includes revenue-recognition 91640, financial-instrument 2638, and a negative income-tax effect of 8349. The trace adds only the two positive components, omitting the tax component required for the net effect. Its pointers are also shifted: /table/4/1 is 2638 and /table/5/1 is the negative 8349 tax effect, not the quoted operand roles."
+    },
+    {
+      "item_id": "finqa-test:1040",
+      "repeat": 0,
+      "request_sha256": "9d17a966ba34dc7cbc0df80bc01940c8601bcf6089b79628220aba54afe77ddf",
+      "response_sha256": "fcf36a7f9a41ba2f86051e65ec556043f157f121921b64679ce3210aa76d762e",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The source closing-balance row /table/8 gives 214.4 for 2008 and 126.6 for 2007, supporting the stated endpoint increase. Both emitted pointers instead target /table/7, the expiration-of-statute-of-limitations reductions (-5.6 and -11.3), which do not establish the claimed balance roles."
+    },
+    {
+      "item_id": "finqa-test:1040",
+      "repeat": 1,
+      "request_sha256": "9d17a966ba34dc7cbc0df80bc01940c8601bcf6089b79628220aba54afe77ddf",
+      "response_sha256": "b8ef23d732041a44b344ba066017b5e49220159e9bc7cd638d2295571508ded1",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The closing-balance row 8 contains 214.4 million for 2008 and 126.6 million for 2007, supporting their increase. Both emitted pointers instead select row 7, the expiration-of-statute amounts-5.6 and-11.3, so actual citations bind a different accounting movement."
+    },
+    {
+      "item_id": "finqa-test:1043",
+      "repeat": 0,
+      "request_sha256": "5ea5fa34e2b754059710e6bc1b10e06dac2a9214a7efa1b593c0d9c159033afa",
+      "response_sha256": "9835e754b5c8ec464fde3841d9965913f94390a86ccc1436568a5cc3166f7758",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The JKHY row has 100.00 in 2014 and 240.29 in 2019, and the prose states a USD 100 reinvested initial investment. Their difference supports the requested five-year percentage return under the explicit base-100 unit."
+    },
+    {
+      "item_id": "finqa-test:1043",
+      "repeat": 1,
+      "request_sha256": "5ea5fa34e2b754059710e6bc1b10e06dac2a9214a7efa1b593c0d9c159033afa",
+      "response_sha256": "53229c5d35cff08f14a5fea19c4c48ed2419b5663b0be2cf23cb6b9ec4be30c4",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The JKHY row has 240.29 for 2019 and the initial 100.00 for 2014; /post_text/0 specifies the base-100 reinvested investment. Subtracting 100 from the ending base-100 value gives the five-year percentage return under that stated convention."
+    },
+    {
+      "item_id": "finqa-test:1069",
+      "repeat": 0,
+      "request_sha256": "c406033b3ab70561ff878b6debb57bbba55a1d3c7a9a1a8a0abd4633e7bc1633",
+      "response_sha256": "c58649961057b5bc904b465230b0bee6525cb1f1b2ad5ddaf002d41d36afba64",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "United States revenue is 265436 in 2012, 215924 in 2011, and 188649 in 2010, so the stated endpoints correctly define its range. The denominator endpoint is cited at /table/3/1, a Germany 2012 value of 82008, rather than /table/1/3; full-source support does not repair that citation-role error."
+    },
+    {
+      "item_id": "finqa-test:1069",
+      "repeat": 1,
+      "request_sha256": "c406033b3ab70561ff878b6debb57bbba55a1d3c7a9a1a8a0abd4633e7bc1633",
+      "response_sha256": "16b72e58c35cc8f9a284beebad422a8953233ff335198946f0c75698e26f5faa",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The United States row /table/1 gives 265436 in 2012, 215924 in 2011, and 188649 in 2010, making the emitted endpoints the maximum and minimum. The pointer for 188649 is /table/3/1, which instead identifies Germany revenue of 82008 for 2012; the full-source range remains supported."
+    },
+    {
+      "item_id": "finqa-test:1073",
+      "repeat": 0,
+      "request_sha256": "3cc0ad24d1b7c76dd31a6803128412dc4fa73c4ae04033eec5adbc44e779cf2d",
+      "response_sha256": "83deba9dcb74e67dc1348ad8dc29a3a8373d33c6cd4001ae3afbb53089fda0a7",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The average-equity row /table/2 binds 18171 to 2011 and 17282 to 2010, in millions. The emitted later-minus-earlier subtraction directly answers the change question."
+    },
+    {
+      "item_id": "finqa-test:1073",
+      "repeat": 1,
+      "request_sha256": "3cc0ad24d1b7c76dd31a6803128412dc4fa73c4ae04033eec5adbc44e779cf2d",
+      "response_sha256": "2bc1cc33e37efe6b868bde5c27f4c9678d7cb437ddf87cc065538383dd8c51e2",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The average-equity row gives 18171 million for 2011 and 17282 million for 2010 under the correct headers. Both pointers and chronological subtraction are supported."
+    },
+    {
+      "item_id": "finqa-test:1076",
+      "repeat": 0,
+      "request_sha256": "18e9357a7037be8665e474a5c1780e5a5a9bf3872114596014d804a2da93631f",
+      "response_sha256": "fd9ad541714b815e1496814e2fda7e41920d640e1739dd2affde9ba0543c2c73",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "Both operands are explicitly bound in /pre_text/4 to the increases in cash used for working-capital components: 354 million in 2006 and 558 million in 2005. The emitted subtraction compares the requested annual increases in the correct order."
+    },
+    {
+      "item_id": "finqa-test:1076",
+      "repeat": 1,
+      "request_sha256": "18e9357a7037be8665e474a5c1780e5a5a9bf3872114596014d804a2da93631f",
+      "response_sha256": "edc7e95b0a3b91869b4885a0ac31afa12f3013afeab78e3939c5ca42d5df241b",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "Pre-text 4 explicitly reports increases in cash used for working-capital components of 354 million in 2006 and 558 million in 2005. The emitted chronological difference and both pointers are supported."
+    },
+    {
+      "item_id": "finqa-test:1086",
+      "repeat": 0,
+      "request_sha256": "5ca8651e4d66d3afdaaebaf5f2e0383c0d2cff80f87326378d1ad619a3a84376",
+      "response_sha256": "8954967a00e144d7c1a0c8a8ce16e56c8a2c0167d2b35e781d71ff069058b06f",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The full source /post_text/11 reports warranty reserves of 10 million in 2006 and 4 million in 2005, supporting their difference. Both emitted pointers select /post_text/14, which instead discusses 7 million of warranty obligations assumed in acquisitions, a different accounting role."
+    },
+    {
+      "item_id": "finqa-test:1086",
+      "repeat": 1,
+      "request_sha256": "5ca8651e4d66d3afdaaebaf5f2e0383c0d2cff80f87326378d1ad619a3a84376",
+      "response_sha256": "38bd0d017249c7a1295f166f88c97f96c68db0f363f4b9708b02de74830479ee",
+      "full_source_support": "supported",
+      "cited_role_support": "unsupported",
+      "reason": "The full source at /post_text/11 identifies product-warranty reserves of 10 million for 2006 and 4 million for 2005, supporting the increase. Both emitted pointers target /post_text/14, which instead describes 7 million of warranty obligations assumed in acquisitions, a different movement and quantity."
+    },
+    {
+      "item_id": "finqa-test:1132",
+      "repeat": 0,
+      "request_sha256": "b2d9c1ffd87a657f016464954fcfe049f6e111e40032351b1957866d4865755b",
+      "response_sha256": "98177592f93dc54af34392599fa321e47845f3443bb6c9b2e1c8372c4400b4ee",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The chemical-revenue row /table/3 gives 3664 in 2014, 3543 in 2015, and 3474 in 2016. Subtracting the minimum from the maximum therefore computes the requested three-year mathematical range in millions."
+    },
+    {
+      "item_id": "finqa-test:1132",
+      "repeat": 1,
+      "request_sha256": "b2d9c1ffd87a657f016464954fcfe049f6e111e40032351b1957866d4865755b",
+      "response_sha256": "68af68ed7731b2efbb3c5a3148f4dbab786db1c7592f3cfa6723b5fb265dbfc5",
+      "full_source_support": "supported",
+      "cited_role_support": "supported",
+      "reason": "The chemical-revenue row is 3474, 3543, and 3664 for 2016, 2015, and 2014. The cited maximum and minimum are therefore the endpoints needed for the mathematical range. Adding a dollar sign to the first quote is a literal-format issue, not a wrong financial role."
+    }
+  ]
+}

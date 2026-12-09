@@ -1,0 +1,640 @@
+{
+  "audit_type": "Post-return source-only input-boundary and header-quality assessment",
+  "created_at_utc": "2026-10-01T00:12:16.305266+00:00",
+  "scope": "Assistant inspection of existing source records and returned rationales. No model response files or probabilities were read. No labels, source records, model inputs, or historical analyses were changed. This is not a new human review or same-input independent adjudication.",
+  "source_files": {
+    "reviewer_cases": {
+      "path": "research/g1-source-swap-v2/reviewer/cases.json",
+      "sha256": "2c03ed162b932266f991e7702626cd11e52183823ebe45b3c716f0bc848890b8"
+    },
+    "returned_answers": {
+      "path": "research/g1-source-swap-v2/returned-review/answers.json",
+      "sha256": "833184f56fd30e21b8f2a75dfcf36d6c2b8987ab883c6bf15afa49d5f738e066"
+    },
+    "blinding_mapping": {
+      "path": "research/g1-source-swap-v2/reviewer-blinding-key.json",
+      "sha256": "1880bd7d4a15681d0b95a609d0a7f8fe0f5a4e182d9d80d176f67f2816fde8c5"
+    },
+    "frozen_input_manifest": {
+      "path": "data/manifests/g1-source-swap-v2.json",
+      "sha256": "5016ab2db75659f6d71cb121e15394f9b1337d283554bff85af2522f383df396"
+    },
+    "prior_semantic_check": {
+      "path": "docs/Agenthon_returned-review-semantic-check_2026-09-30.md",
+      "sha256": "19609a27ffde08fb0a22f71b975176bd2aa436c2d0084e9e5f362367d526dcf0"
+    }
+  },
+  "source_equality_check": {
+    "review_cases_checked": 36,
+    "model_input_records_checked": 288,
+    "fields": [
+      "question",
+      "table",
+      "pre_text",
+      "post_text"
+    ],
+    "result": "Exact equality for all checked fields in all 288 evaluation input records, covering both arms, both renderings, and both repeats.",
+    "case_checks": [
+      {
+        "case_id": "case-01",
+        "item_id": "finqa-train:1575",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-02",
+        "item_id": "finqa-train:1687",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-03",
+        "item_id": "finqa-train:444",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-04",
+        "item_id": "finqa-train:4440",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-05",
+        "item_id": "finqa-train:3921",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-06",
+        "item_id": "finqa-train:2569",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-07",
+        "item_id": "finqa-train:3173",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-08",
+        "item_id": "finqa-train:4079",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-09",
+        "item_id": "finqa-train:3521",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-10",
+        "item_id": "finqa-train:1960",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-11",
+        "item_id": "finqa-train:5964",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-12",
+        "item_id": "finqa-train:4033",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-13",
+        "item_id": "finqa-train:2973",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-14",
+        "item_id": "finqa-train:3544",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-15",
+        "item_id": "finqa-train:4105",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-16",
+        "item_id": "finqa-train:528",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-17",
+        "item_id": "finqa-train:4296",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-18",
+        "item_id": "finqa-train:2829",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-19",
+        "item_id": "finqa-train:3090",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-20",
+        "item_id": "finqa-train:1431",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-21",
+        "item_id": "finqa-train:2064",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-22",
+        "item_id": "finqa-train:486",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-23",
+        "item_id": "finqa-train:4363",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-24",
+        "item_id": "finqa-train:5576",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-25",
+        "item_id": "finqa-train:1185",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-26",
+        "item_id": "finqa-train:3818",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-27",
+        "item_id": "finqa-train:3606",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-28",
+        "item_id": "finqa-train:6217",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-29",
+        "item_id": "finqa-train:2350",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-30",
+        "item_id": "finqa-train:1868",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-31",
+        "item_id": "finqa-train:3087",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-32",
+        "item_id": "finqa-train:110",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-33",
+        "item_id": "finqa-train:2670",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-34",
+        "item_id": "finqa-train:2484",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-35",
+        "item_id": "finqa-train:317",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      },
+      {
+        "case_id": "case-36",
+        "item_id": "finqa-train:3003",
+        "input_records_checked": 8,
+        "equal_fields": [
+          "question",
+          "table",
+          "pre_text",
+          "post_text"
+        ],
+        "exact_match": true
+      }
+    ]
+  },
+  "explicit_cross_case_reliance_item_ids": [
+    "finqa-train:1185"
+  ],
+  "external_unprovided_evidence_explicitly_identified_in_rationales": [],
+  "cases_with_boundary_or_header_qualifications": [
+    {
+      "case_id": "case-25",
+      "item_id": "finqa-train:1185",
+      "classification": "explicit_cross_case_reliance_and_unresolved_local_year_blocks",
+      "include_in_narrow_input_boundary_sensitivity": true,
+      "include_in_broad_header_quality_sensitivity": true,
+      "evidence": [
+        {
+          "file_key": "returned_answers",
+          "pointer": "/cases/24/rationale",
+          "excerpt": "Following the same current-year-left layout as the related JPMorgan table"
+        },
+        {
+          "file_key": "reviewer_cases",
+          "pointer": "/24/table/0",
+          "observation": "Two exposure/percentage blocks have no year labels."
+        },
+        {
+          "file_key": "reviewer_cases",
+          "pointer": "/24/pre_text",
+          "observation": "Mentions the 2018 report, but does not explicitly assign 2018/2017 to the two table blocks."
+        }
+      ],
+      "reason": "The returned rationale explicitly borrows another supplied case. Local source text does not independently fix the year-to-block mapping. This is not evidence of unblinding; the packet did not forbid cross-case reading."
+    },
+    {
+      "case_id": "case-34",
+      "item_id": "finqa-train:2484",
+      "classification": "same_case_reconstruction_of_contradictory_year_headers",
+      "include_in_narrow_input_boundary_sensitivity": false,
+      "include_in_broad_header_quality_sensitivity": true,
+      "evidence": [
+        {
+          "file_key": "reviewer_cases",
+          "pointer": "/33/table/0",
+          "observation": "Both year blocks carry 2015 headers, including both low-price columns."
+        },
+        {
+          "file_key": "reviewer_cases",
+          "pointer": "/33/pre_text/3",
+          "excerpt": "for 2015 and 2014 are shown below"
+        },
+        {
+          "file_key": "returned_answers",
+          "pointer": "/cases/33/rationale",
+          "excerpt": "Header tokens are duplicated as '2015' on both year blocks."
+        }
+      ],
+      "reason": "The reviewer resolves contradictory transcribed headers using the same-case prose, which the model also received. This is local inference, not cross-case or external evidence."
+    },
+    {
+      "case_id": "case-09",
+      "item_id": "finqa-train:3521",
+      "classification": "data_first_table_used_as_header",
+      "include_in_narrow_input_boundary_sensitivity": false,
+      "include_in_broad_header_quality_sensitivity": true,
+      "evidence": [
+        {
+          "file_key": "reviewer_cases",
+          "pointer": "/8/table/0",
+          "value": [
+            "customer relationships",
+            "25",
+            "years"
+          ]
+        },
+        {
+          "file_key": "reviewer_cases",
+          "pointer": "/8/citation_sets/X/0/column_header",
+          "value": "25"
+        }
+      ],
+      "reason": "The first row is a customer-relationships observation rather than a header, causing 25 to be attached as the explicit column header. This does not establish unavailable human information. The earlier 3521-only sensitivity remains a historical analysis and is not replaced."
+    },
+    {
+      "case_id": "case-18",
+      "item_id": "finqa-train:2829",
+      "classification": "data_first_table_used_as_header_newly_identified_post_hoc",
+      "include_in_narrow_input_boundary_sensitivity": false,
+      "include_in_broad_header_quality_sensitivity": true,
+      "evidence": [
+        {
+          "file_key": "reviewer_cases",
+          "pointer": "/17/table/0",
+          "value": [
+            "jurisdiction united states",
+            "jurisdiction 2007",
+            "jurisdiction -",
+            "2014"
+          ]
+        },
+        {
+          "file_key": "reviewer_cases",
+          "pointer": "/17/citation_sets/X/1/column_header",
+          "value": "jurisdiction 2007"
+        },
+        {
+          "file_key": "reviewer_cases",
+          "pointer": "/17/pre_text/3",
+          "observation": "Local prose describes tax years open to examination by jurisdiction."
+        }
+      ],
+      "reason": "The first row is the United States tax-period observation; its data values are reused as column headers. This is analogous to 3521 and is newly identified in this post-return, source-only audit. Row roles remain locally interpretable; it is not a cross-case label dependency."
+    }
+  ],
+  "retained_despite_missing_structured_year_headers": [
+    {
+      "case_id": "case-17",
+      "item_id": "finqa-train:4296",
+      "classification": "year_order_explicit_in_same_case_prose",
+      "evidence": [
+        {
+          "file_key": "reviewer_cases",
+          "pointer": "/16/pre_text/9",
+          "excerpt": "rating equivalent 2016 2015 ( a ) december 31"
+        }
+      ],
+      "reason": "Although the structured table header lacks years, local pre_text explicitly orders the year blocks. That identical pre_text appears in each model input, so the case is retained in both specified sensitivities."
+    }
+  ],
+  "suggested_sensitivities": [
+    {
+      "name": "exclude_explicit_cross_case_reliance",
+      "item_ids": [
+        "finqa-train:1185"
+      ],
+      "basis": "Sole returned rationale explicitly uses another supplied case to recover missing year-block assignment."
+    },
+    {
+      "name": "exclude_broad_header_quality_issues",
+      "item_ids": [
+        "finqa-train:1185",
+        "finqa-train:2484",
+        "finqa-train:3521",
+        "finqa-train:2829"
+      ],
+      "basis": "Uniform union of unresolved/contradictory local year-block assignments and data-first tables whose first-row observations are attached as explicit column headers. These four cases are not all cross-case dependencies."
+    }
+  ],
+  "historical_sensitivity_preserved": {
+    "item_ids": [
+      "finqa-train:3521"
+    ],
+    "note": "The earlier 3521-only exclusion is retained as recorded. The new four-case union is a separately named post-hoc sensitivity; 2829 was newly identified here."
+  },
+  "local_semantic_inferences_not_cross_case": [
+    "finqa-train:444",
+    "finqa-train:4440",
+    "finqa-train:1960",
+    "finqa-train:4033",
+    "finqa-train:528",
+    "finqa-train:3921",
+    "finqa-train:2569",
+    "finqa-train:2064",
+    "finqa-train:3003"
+  ],
+  "interpretation_limits": [
+    "Absence of an explicit cross-case reference does not authenticate unobserved reviewer behavior.",
+    "Matching local source fields does not mean the entire human review protocol matched the model protocol; the reviewer saw both citation sets and the whole packet.",
+    "Source-only exclusion membership was selected without reading probabilities or computing favorable-result changes.",
+    "The complete 36-case table remains primary. Sensitivities neither relabel cases nor establish a new gold standard.",
+    "The semantic equivalence dispute for 444, saved pre-inference semantic flags, and all eight author-reviewer disagreements are separate concerns, not evidence of unavailable model information."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "authors": [
+    {
+      "order": 1,
+      "given_name": "Chuhong",
+      "family_name": "Xu",
+      "name": "Chuhong Xu",
+      "affiliation": "Sofia University",
+      "orcid": "0009-0007-3447-2558"
+    },
+    {
+      "order": 2,
+      "given_name": "Bo",
+      "family_name": "Su",
+      "name": "Bo Su",
+      "affiliation": "Indiana University",
+      "orcid": "0009-0009-8023-8134"
+    },
+    {
+      "order": 3,
+      "given_name": "Ziyao",
+      "family_name": "Chen",
+      "name": "Ziyao Chen",
+      "affiliation": "University of California, San Diego",
+      "orcid": "0009-0003-8577-1487"
+    },
+    {
+      "order": 4,
+      "given_name": "Ruiyang",
+      "family_name": "Xu",
+      "name": "Ruiyang Xu",
+      "affiliation": "Northeastern University",
+      "orcid": "0000-0002-4973-8458"
+    },
+    {
+      "order": 5,
+      "given_name": "Shimeng",
+      "family_name": "Dai",
+      "name": "Shimeng Dai",
+      "affiliation": "Michigan State University",
+      "orcid": "0009-0009-9260-0401"
+    },
+    {
+      "order": 6,
+      "given_name": "Xinyu",
+      "family_name": "Qiu",
+      "name": "Xinyu Qiu",
+      "affiliation": "Northeastern University",
+      "orcid": "0009-0005-3263-8505"
+    }
+  ]
+}

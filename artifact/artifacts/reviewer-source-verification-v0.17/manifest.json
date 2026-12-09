@@ -1,0 +1,59 @@
+{
+  "status": "local inspection only; not a public release or completed independent review",
+  "builder": "scripts/build_source_review_packet.py",
+  "rebuild": "python3 scripts/build_source_review_packet.py",
+  "verify_without_writing": "python3 scripts/build_source_review_packet.py --check",
+  "input_files_sha256": {
+    "artifacts/reviewer-prospective-v1/materials.json": "6614739aee19ba0dcbad7b4da5f73446d699d3244d9ed0be45617b5846c8ad0d",
+    "artifacts/reviewer-prospective-v1/results.json": "3dfa022cca31abee536c71936c8dcfda6d685cb8bc53eddce34a1aa8d852c844",
+    "config/g1-column-render-v1.json": "246c7b06c17f0acbea6627c6529ac796cfc0ca41f12cd5a4e6e26428ea680c59",
+    "config/g1-source-probability-v1.json": "019951b1dd28dbf7ab5808f4d7f037f37584e2c681365dda1bbcf4d9ea5f5cfc",
+    "config/g1-source-swap-supplement-v1.json": "ef3de454dccdb59e9d6ca9a613cbfd823d177b489447e95c5368c39b730f737a",
+    "config/g1-source-swap-v1.json": "e3e493f8fc2065a2493b914228f913ecdf631e9715705aad4e8b143622412ffb",
+    "data/manifests/g1-column-render-v1.json": "d2e73fa7d553e73fb6e87948e4b7239df7ff9d2a52f3f31b8ea32c8e9ac7ac03",
+    "data/manifests/g1-source-probability-v1.json": "edfe94ea4e37385fd4678f46a4520adc8b171ed7230a1b6a27fdc9a5ac1ec968",
+    "data/manifests/g1-source-swap-supplement-v1.json": "fc170338d231b2c181a4c35519ccdf939fbe555594d61d19cbfafd6c63af6d55",
+    "data/manifests/g1-source-swap-v1.json": "04d229787e633526e99732df909f4e5273132952a6c967ff5ae74d26d02562b8",
+    "prompts/g1-source-support-v1.md": "b83445b4ecb785091aa5986f4094a0c2370cfbebe23d14f56e4a74425908e099",
+    "research/g1-review-gpt-v016-2026-09-30/paired-results.json": "95717705b1b6971edbea13da15c24f0345a94cb2ae12672f3a3f3e28c09c1a88",
+    "research/g1-source-swap-supplement-v1/semantic-review.json": "c1d57201a3cba0e2b889798bb726abebffa43690d53b762ed6c3fc832c198e67",
+    "research/g1-source-swap-v1/semantic-review.json": "a669fc4bec4104b03c7361e4e84011a1d8fef4e0bbfe3fdb69e41a5e0a4ba2b7",
+    "runs/g1-column-render-v1/evaluation/responses.json": "bec848cecbcf226bd594be317765672028df86d7c85409625db2b27a4ec774f1",
+    "runs/g1-column-render-v1/evaluation/run.json": "6a4f04f6602b614f538a4b4220d9237479c444bd0c4c71db61b270e776dd1a9d",
+    "runs/g1-source-probability-v1/evaluation/responses.json": "a6fd2bafb9fe5deda7c1f6370f9d1eb33c51b69e6247db37f36f094e106568a5",
+    "runs/g1-source-probability-v1/evaluation/run.json": "e979a0e68951cd8cc7860b90e9e44031dfcd3f0807362f9cc9710b90943c61c3",
+    "runs/g1-source-swap-supplement-v1/evaluation/responses.json": "a7b5dec8f450a9bda129b12cba33f48131697f9652a3c089b876ddf9ea92619f",
+    "runs/g1-source-swap-supplement-v1/evaluation/run.json": "c7093975f9e3418600a913beaccd0dc1bb83f8300b889e9a5f0fceb9c7a00522",
+    "runs/g1-source-swap-v1/evaluation/responses.json": "7d0b5ec32c2bd649b52c0ac2a8e7bd4e020f63de69c34f9af1b65eca472c637b",
+    "runs/g1-source-swap-v1/evaluation/run.json": "8bfff9e7d343c959586f47df0bdf0cbdf2e18f2e0200aaa7d20bab3830918878",
+    "scripts/build_source_review_packet.py": "7f221620c109922417c0c9a2462a89f1c4a6ae1f034f63cf5fa6ca6dcde98544"
+  },
+  "output_files_sha256": {
+    "README.md": "087e16067e7f56e3e01f5c1cb69714955da96b73393835ff2552859d2a74409e",
+    "cases.md": "9fc4a9c82818abf1ed58497cd00af13581a4495837d4c8b67bf76a41b4a951fa",
+    "common-prompt.md": "b83445b4ecb785091aa5986f4094a0c2370cfbebe23d14f56e4a74425908e099",
+    "evidence.json": "e8e7f089fb51301dab02b610f290d1c74a494ca85018f74db709d60079339a33",
+    "paired-disagreements.json": "95717705b1b6971edbea13da15c24f0345a94cb2ae12672f3a3f3e28c09c1a88",
+    "paired-disagreements.md": "d114ff320dd4cd4b65d4559f4428db6a31c843f74ed19aa9a2c123e5f9b23545"
+  },
+  "verification": {
+    "frozen_state_matches_saved_request": true,
+    "request_hash_matches_saved_response": true,
+    "response_probabilities_preserved_as_decimal_strings": true,
+    "pre_inference_assistant_label_manifest_hashes_match": true,
+    "all_same_arm_repeated_inputs_verified_identical": true,
+    "column_rendering_only_adds_selected_header": true,
+    "no_absolute_personal_paths_or_credentials_in_outputs": true,
+    "counts": {
+      "swap_contrasts": 15,
+      "swap_questions": 14,
+      "swap_evaluation_calls": 54,
+      "column_contrasts": 7,
+      "column_questions": 6,
+      "column_evaluation_calls": 56,
+      "natural_q218_calls": 2,
+      "total_included_calls": 112,
+      "unique_model_inputs": 44
+    }
+  }
+}

@@ -1,0 +1,1765 @@
+{
+  "status": "post_hoc_offline_paired_description",
+  "threshold_inclusive": "0.8",
+  "common_guard": "Execution yields a finite number and emitted output unit matches requested unit; no key or source-support label enters either acceptance policy.",
+  "guard_limitation": "The unit guard checks the emitted unit string, not whether the operand scale was converted correctly.",
+  "full": {
+    "scheduled_records": 192,
+    "questions": 96,
+    "jev": {
+      "records": 146,
+      "questions": 75,
+      "source_labels": {
+        "supported": 145,
+        "unsupported": 1
+      },
+      "numerical_outcomes": {
+        "matched": 142,
+        "mismatched": 4
+      },
+      "joint_passes": 142,
+      "source_by_numerical_outcome": [
+        {
+          "source_label": "supported",
+          "numerical_outcome": "matched",
+          "records": 142
+        },
+        {
+          "source_label": "supported",
+          "numerical_outcome": "mismatched",
+          "records": 3
+        },
+        {
+          "source_label": "unsupported",
+          "numerical_outcome": "mismatched",
+          "records": 1
+        }
+      ]
+    },
+    "rule": {
+      "records": 154,
+      "questions": 79,
+      "source_labels": {
+        "ambiguous": 1,
+        "supported": 151,
+        "unsupported": 2
+      },
+      "numerical_outcomes": {
+        "matched": 141,
+        "mismatched": 13
+      },
+      "joint_passes": 141,
+      "source_by_numerical_outcome": [
+        {
+          "source_label": "ambiguous",
+          "numerical_outcome": "mismatched",
+          "records": 1
+        },
+        {
+          "source_label": "supported",
+          "numerical_outcome": "matched",
+          "records": 141
+        },
+        {
+          "source_label": "supported",
+          "numerical_outcome": "mismatched",
+          "records": 10
+        },
+        {
+          "source_label": "unsupported",
+          "numerical_outcome": "mismatched",
+          "records": 2
+        }
+      ]
+    },
+    "jev_minus_rule": {
+      "accepted_records": -8,
+      "joint_passes": 1
+    },
+    "groups": {
+      "both_accept": {
+        "records": 144,
+        "questions": 74,
+        "source_labels": {
+          "supported": 143,
+          "unsupported": 1
+        },
+        "numerical_outcomes": {
+          "matched": 140,
+          "mismatched": 4
+        },
+        "joint_passes": 140,
+        "source_by_numerical_outcome": [
+          {
+            "source_label": "supported",
+            "numerical_outcome": "matched",
+            "records": 140
+          },
+          {
+            "source_label": "supported",
+            "numerical_outcome": "mismatched",
+            "records": 3
+          },
+          {
+            "source_label": "unsupported",
+            "numerical_outcome": "mismatched",
+            "records": 1
+          }
+        ]
+      },
+      "jev_only": {
+        "records": 2,
+        "questions": 1,
+        "source_labels": {
+          "supported": 2
+        },
+        "numerical_outcomes": {
+          "matched": 2
+        },
+        "joint_passes": 2,
+        "source_by_numerical_outcome": [
+          {
+            "source_label": "supported",
+            "numerical_outcome": "matched",
+            "records": 2
+          }
+        ]
+      },
+      "rule_only": {
+        "records": 10,
+        "questions": 6,
+        "source_labels": {
+          "ambiguous": 1,
+          "supported": 8,
+          "unsupported": 1
+        },
+        "numerical_outcomes": {
+          "matched": 1,
+          "mismatched": 9
+        },
+        "joint_passes": 1,
+        "source_by_numerical_outcome": [
+          {
+            "source_label": "ambiguous",
+            "numerical_outcome": "mismatched",
+            "records": 1
+          },
+          {
+            "source_label": "supported",
+            "numerical_outcome": "matched",
+            "records": 1
+          },
+          {
+            "source_label": "supported",
+            "numerical_outcome": "mismatched",
+            "records": 7
+          },
+          {
+            "source_label": "unsupported",
+            "numerical_outcome": "mismatched",
+            "records": 1
+          }
+        ]
+      },
+      "neither_accept": {
+        "records": 36,
+        "questions": 20,
+        "source_labels": {
+          "unassessable": 1,
+          "unsupported": 35
+        },
+        "numerical_outcomes": {
+          "matched": 27,
+          "mismatched": 8,
+          "unavailable": 1
+        },
+        "joint_passes": 0,
+        "source_by_numerical_outcome": [
+          {
+            "source_label": "unassessable",
+            "numerical_outcome": "unavailable",
+            "records": 1
+          },
+          {
+            "source_label": "unsupported",
+            "numerical_outcome": "matched",
+            "records": 27
+          },
+          {
+            "source_label": "unsupported",
+            "numerical_outcome": "mismatched",
+            "records": 8
+          }
+        ]
+      }
+    },
+    "exclusive_records": {
+      "jev_only": [
+        {
+          "item_id": "finqa-test:218",
+          "repeat": 0,
+          "record_id": "finqa-test-218-source-r0",
+          "report_group": "GPN/2010",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.93",
+          "source_probability": "0.93",
+          "source_support_label": "supported",
+          "source_support_truth": 1,
+          "full_source_support": "supported",
+          "executed_outcome": "matched",
+          "joint_key_match_and_cited_role": true,
+          "literal_unit_accepted": false,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.98",
+          "trace_request_sha256": "e39ef45d9bcaf59bc2207f21f55984925a5d0d5f4756c79adcaa78e91d3a7212",
+          "trace_response_sha256": "5ac28fd7416a173c18f3658890c1bee51efe7eb225aac63e68911f1378888841",
+          "verifier_request_sha256": "9601d2d3cfe4821e084a0ada9b88cf7b5f9285f016ab4bbaf9d6cfd579c28e4a",
+          "verifier_response_sha256": "ed70684e8bd3100f972f0d50eca1019d6f0bdbfef75bdc1e1de64aa0cd51c3a0",
+          "rule_accept": false,
+          "jev_accept": true,
+          "retained_review_reason": "The 2010 column identifies compensation expense 18.1 and tax-benefit magnitude 6.3. Subtracting that benefit yields after-tax expense 11.8. The cited benefit is displayed as a negative contra-expense; the magnitude convention is financially consistent although it fails the literal signed-number copying check.",
+          "executed_answer": "11.8",
+          "frozen_key": "11.8",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "subtract",
+            "operands": [
+              {
+                "value": "18.1",
+                "source_pointer": "/table/1/1",
+                "quote": "$ 18.1"
+              },
+              {
+                "value": "6.3",
+                "source_pointer": "/table/2/1",
+                "quote": "$ -6.3 ( 6.3 )"
+              }
+            ],
+            "model_numeric_answer": "11.8",
+            "output_unit": "USD in the table's reported scale",
+            "justification": "The share-based compensation cost for 2010 is 18.1 and the income tax benefit related to share-based compensation for 2010 is 6.3. The after-tax cost is the compensation cost minus the tax benefit."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/1/1",
+              "value": "18.1",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/2/1",
+              "value": "6.3",
+              "pointer_resolves": true,
+              "complete_signed_value_present": false
+            }
+          ]
+        },
+        {
+          "item_id": "finqa-test:218",
+          "repeat": 1,
+          "record_id": "finqa-test-218-source-r1",
+          "report_group": "GPN/2010",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.93",
+          "source_probability": "0.93",
+          "source_support_label": "supported",
+          "source_support_truth": 1,
+          "full_source_support": "supported",
+          "executed_outcome": "matched",
+          "joint_key_match_and_cited_role": true,
+          "literal_unit_accepted": false,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.98",
+          "trace_request_sha256": "e39ef45d9bcaf59bc2207f21f55984925a5d0d5f4756c79adcaa78e91d3a7212",
+          "trace_response_sha256": "97fe49716ac47ab8870a4e7c32b373ee8a7d7c181cce4d2bba219fd44a992f80",
+          "verifier_request_sha256": "d2bf143f069f48d53d676be216684457dc98620668d8b70f18b4846a4e7821ca",
+          "verifier_response_sha256": "e671f2d763dbeac3e73b1944bf9956c0843fff6d978f141200e7af40ee131679",
+          "rule_accept": false,
+          "jev_accept": true,
+          "retained_review_reason": "The 2010 column identifies compensation expense 18.1 and tax-benefit magnitude 6.3. Subtracting that benefit yields after-tax expense 11.8. The cited benefit is displayed as a negative contra-expense; the magnitude convention is financially consistent although it fails the literal signed-number copying check.",
+          "executed_answer": "11.8",
+          "frozen_key": "11.8",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "subtract",
+            "operands": [
+              {
+                "value": "18.1",
+                "source_pointer": "/table/1/1",
+                "quote": "$ 18.1"
+              },
+              {
+                "value": "6.3",
+                "source_pointer": "/table/2/1",
+                "quote": "$ -6.3 ( 6.3 )"
+              }
+            ],
+            "model_numeric_answer": "11.8",
+            "output_unit": "USD in the table's reported scale",
+            "justification": "The share-based compensation cost for 2010 is 18.1 (from the table at /table/1/1) and the income tax benefit related to share-based compensation for 2010 is 6.3 (from the table at /table/2/1). The after-tax cost is the compensation cost minus the tax benefit."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/1/1",
+              "value": "18.1",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/2/1",
+              "value": "6.3",
+              "pointer_resolves": true,
+              "complete_signed_value_present": false
+            }
+          ]
+        }
+      ],
+      "rule_only": [
+        {
+          "item_id": "finqa-test:385",
+          "repeat": 0,
+          "record_id": "finqa-test-385-source-r0",
+          "report_group": "JPM/2015",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.68",
+          "source_probability": "0.68",
+          "source_support_label": "supported",
+          "source_support_truth": 1,
+          "full_source_support": "unsupported",
+          "executed_outcome": "mismatched",
+          "joint_key_match_and_cited_role": false,
+          "literal_unit_accepted": false,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.93",
+          "trace_request_sha256": "b26ada289a31cdaa307260921e65c28750211689a064748223e67a1d3f3aca52",
+          "trace_response_sha256": "231839726c0718f54ee218b8f989cb62e9b8ba6e829c251cdea60514825711d7",
+          "verifier_request_sha256": "395d2564fbf6a0b8a964edcb8f6eb7925727ba1880b6617d96f7d7d81b628804",
+          "verifier_response_sha256": "ae6f23e9c8cfc615c584c2a966a792e46b872a1291812ebebe98451d807dc030",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "The actual cited cells correctly identify net-of-cash-collateral derivative receivables of 59677 and 78975, but the table scale is millions. Subtracting those unscaled operands does not produce an answer in the emitted/requested billions unit. The explanation instead uses rounded 59.7 and 79.0 billion from /post_text/0. That alternative is source-supported, but it is not the structured operand calculation; cited accounting roles are correct despite the unit inconsistency.",
+          "executed_answer": "-19298.0",
+          "frozen_key": "-19.3",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "subtract",
+            "operands": [
+              {
+                "value": "59677",
+                "source_pointer": "/table/6/1",
+                "quote": "derivative receivables reported on the consolidated balance sheets were $ 59.7 billion and $ 79.0 billion at december 31 , 2015 and 2014 , respectively ."
+              },
+              {
+                "value": "78975",
+                "source_pointer": "/table/6/2",
+                "quote": "derivative receivables reported on the consolidated balance sheets were $ 59.7 billion and $ 79.0 billion at december 31 , 2015 and 2014 , respectively ."
+              }
+            ],
+            "model_numeric_answer": "-19.3",
+            "output_unit": "USD billion",
+            "justification": "The derivative receivables reported on the consolidated balance sheets were $59.7 billion in 2015 and $79.0 billion in 2014, so the change is 59.7 - 79.0 = -19.3 billion USD."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/6/1",
+              "value": "59677",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/6/2",
+              "value": "78975",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        },
+        {
+          "item_id": "finqa-test:385",
+          "repeat": 1,
+          "record_id": "finqa-test-385-source-r1",
+          "report_group": "JPM/2015",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.7",
+          "source_probability": "0.7",
+          "source_support_label": "supported",
+          "source_support_truth": 1,
+          "full_source_support": "unsupported",
+          "executed_outcome": "mismatched",
+          "joint_key_match_and_cited_role": false,
+          "literal_unit_accepted": false,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.93",
+          "trace_request_sha256": "b26ada289a31cdaa307260921e65c28750211689a064748223e67a1d3f3aca52",
+          "trace_response_sha256": "df53cbcbdebbf66426678fa2ef76d7b33919748c09dbf047a934849066558651",
+          "verifier_request_sha256": "ffbcb627c2e2e39807ca97df4151555dafb0e590d950b8f0595a10c5539ef029",
+          "verifier_response_sha256": "c367d328ed2d44ac40f5932fb62b00797303500c97587b1e5defcb18b723919d",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "Both pointers correctly resolve 2015/2014 balance-sheet derivative receivables 59677/78975 in a table explicitly measured in millions. However, subtracting those operands cannot yield a number in the declared USD-billion scale without conversion; the structured derivation omits that conversion. The separate stated answer and prose use 59.7/79.0 billion correctly, and quotes import that prose rather than cell text. Actual operand identities and periods remain supported.",
+          "executed_answer": "-19298.0",
+          "frozen_key": "-19.3",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "subtract",
+            "operands": [
+              {
+                "value": "59677",
+                "source_pointer": "/table/6/1",
+                "quote": "derivative receivables reported on the consolidated balance sheets were $ 59.7 billion at december 31 , 2015"
+              },
+              {
+                "value": "78975",
+                "source_pointer": "/table/6/2",
+                "quote": "derivative receivables reported on the consolidated balance sheets were $ 79.0 billion at december 31 , 2014"
+              }
+            ],
+            "model_numeric_answer": "-19.3",
+            "output_unit": "USD billion",
+            "justification": "The derivative receivables on the consolidated balance sheets were $59.7 billion in 2015 and $79.0 billion in 2014, so the change is 59.7 - 79.0 = -19.3 billion USD."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/6/1",
+              "value": "59677",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/6/2",
+              "value": "78975",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        },
+        {
+          "item_id": "finqa-test:785",
+          "repeat": 0,
+          "record_id": "finqa-test-785-source-r0",
+          "report_group": "KHC/2018",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.77",
+          "source_probability": "0.77",
+          "source_support_label": "ambiguous",
+          "source_support_truth": null,
+          "full_source_support": "ambiguous",
+          "executed_outcome": "mismatched",
+          "joint_key_match_and_cited_role": null,
+          "literal_unit_accepted": false,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.6",
+          "trace_request_sha256": "0fe887fcf6d5fa212a47cfa6dbf88f4f4b72095fff4c18fbc5059cd13092d803",
+          "trace_response_sha256": "d045d67f9aad3b46b12a8534d70b6d4652e8e8bb9c4cdbabf6efa4d43b9ded26",
+          "verifier_request_sha256": "d7a7485b517747309385b50dfe54217e8839e94fd6203c68726841a274cd89be",
+          "verifier_response_sha256": "5393cfc15845dd3a7849714fe5e64950158fe813a1e183421021fe3edd041a6e",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "The pointers establish issued-share balances of 1219 at year-end 2016 and 1224 at year-end 2018. Their difference measures issuance after year-end 2016. However, \"during the period of 2016 to 2018\" can also include the 5 million issued during 2016, since the table starts with 1214 at January 3, 2016. The time-window convention is unresolved; the cited endpoint roles themselves are correct. Root adjudication: the question time-window ambiguity also leaves the starting-period citation role ambiguous; it is not treated as a definitive wrong-year citation.",
+          "executed_answer": "5",
+          "frozen_key": "10",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "subtract",
+            "operands": [
+              {
+                "value": "1224",
+                "source_pointer": "/table/7/1",
+                "quote": "balance at december 29 2018 1224"
+              },
+              {
+                "value": "1219",
+                "source_pointer": "/table/3/1",
+                "quote": "balance at december 31 2016 1219"
+              }
+            ],
+            "model_numeric_answer": "5",
+            "output_unit": "million shares",
+            "justification": "Shares issued at December 29, 2018 were 1224 million and at December 31, 2016 were 1219 million, so the difference represents shares issued during 2016 to 2018."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/7/1",
+              "value": "1224",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/3/1",
+              "value": "1219",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        },
+        {
+          "item_id": "finqa-test:173",
+          "repeat": 0,
+          "record_id": "finqa-test-173-source-r0",
+          "report_group": "ETR/2008",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.71",
+          "source_probability": "0.71",
+          "source_support_label": "supported",
+          "source_support_truth": 1,
+          "full_source_support": "unsupported",
+          "executed_outcome": "mismatched",
+          "joint_key_match_and_cited_role": false,
+          "literal_unit_accepted": true,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.8",
+          "trace_request_sha256": "e77057a72e663619272da6c7caa285ea979d1448fbdac962dfa960c77c51bb91",
+          "trace_response_sha256": "73afeab789630db49781e8ba4551a591206827b58e61cd90af8180259bc8b61a",
+          "verifier_request_sha256": "5c36f59126d37d504f3378a53e17f9ff435f55e216fde9e38c19b5b8f56195ed",
+          "verifier_response_sha256": "db4da9365a0bd5180912f8513eaab4a71d3b147c8705c9f1efe2f1e3e879275c",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "The cited cells correctly identify money-pool receivables of 11589 in 2008 and 55509 in 2007. However, the trace subtracts the opening receivable from the closing receivable and calls the decline a negative cash-flow effect; a receivable reduction releases cash rather than consuming it. The stock-change sign does not answer the requested cash-flow direction.",
+          "executed_answer": "-43920",
+          "frozen_key": "43920",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "subtract",
+            "operands": [
+              {
+                "value": "11589",
+                "source_pointer": "/table/2/0",
+                "quote": "$ 11589"
+              },
+              {
+                "value": "55509",
+                "source_pointer": "/table/2/1",
+                "quote": "$ 55509"
+              }
+            ],
+            "model_numeric_answer": "-43920",
+            "output_unit": "USD thousands",
+            "justification": "The money pool balance for Entergy Gulf States Louisiana decreased from 55509 in 2007 to 11589 in 2008, indicating a reduction of 43920 thousand USD, which would negatively affect cash flow by that amount."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/2/0",
+              "value": "11589",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/2/1",
+              "value": "55509",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        },
+        {
+          "item_id": "finqa-test:173",
+          "repeat": 1,
+          "record_id": "finqa-test-173-source-r1",
+          "report_group": "ETR/2008",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.72",
+          "source_probability": "0.72",
+          "source_support_label": "supported",
+          "source_support_truth": 1,
+          "full_source_support": "unsupported",
+          "executed_outcome": "mismatched",
+          "joint_key_match_and_cited_role": false,
+          "literal_unit_accepted": true,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.8",
+          "trace_request_sha256": "e77057a72e663619272da6c7caa285ea979d1448fbdac962dfa960c77c51bb91",
+          "trace_response_sha256": "bb6f34949c435656a86a8e81547254e5ea6411f0e0ec75ff3ea964185cc6db36",
+          "verifier_request_sha256": "040ba879f12036b03ea679f5781c8f55432a673f8b03ce96361c419ebe38228a",
+          "verifier_response_sha256": "b2d13203c4d155e1506b67bd1b746591606028e7823930a43287677fbc7f4a09",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "The cited values are correctly the 2008 and 2007 money-pool receivables. Their decline from 55509 to 11589 releases cash, rather than reducing cash inflow as claimed. The trace reports the receivable-balance decrease and interprets its cash-flow sign oppositely. Citation roles are correct, but the operation-to-cash-flow conclusion is unsupported.",
+          "executed_answer": "-43920",
+          "frozen_key": "43920",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "subtract",
+            "operands": [
+              {
+                "value": "11589",
+                "source_pointer": "/table/2/0",
+                "quote": "$ 11589"
+              },
+              {
+                "value": "55509",
+                "source_pointer": "/table/2/1",
+                "quote": "$ 55509"
+              }
+            ],
+            "model_numeric_answer": "-43920",
+            "output_unit": "USD thousands",
+            "justification": "The money pool balance for Entergy Gulf States Louisiana decreased from 55509 in 2007 to 11589 in 2008, indicating a reduction in cash inflow or an increase in cash outflow by 43920 thousand USD."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/2/0",
+              "value": "11589",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/2/1",
+              "value": "55509",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        },
+        {
+          "item_id": "finqa-test:583",
+          "repeat": 0,
+          "record_id": "finqa-test-583-source-r0",
+          "report_group": "SNA/2018",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.35",
+          "source_probability": "0.35",
+          "source_support_label": "unsupported",
+          "source_support_truth": 0,
+          "full_source_support": "unsupported",
+          "executed_outcome": "mismatched",
+          "joint_key_match_and_cited_role": false,
+          "literal_unit_accepted": true,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.93",
+          "trace_request_sha256": "37ae437c541d2f6c61b672c447b30e22511ae399ee2317a14a17eb2ad4cedac3",
+          "trace_response_sha256": "63212d6854587a81247187a9a8a0cc1dcb03d830f45ce5e5d262617e5c39b00a",
+          "verifier_request_sha256": "08af4360ace5bb7d4b99ae769983dc95b09b635f6a0baf8bb71340caf75cbaaa",
+          "verifier_response_sha256": "7398067b6acc1f38e1c7afc242a32d6fe5adec53cb8a2727b55a109a7bc9242a",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "The selected /table/3 values 205000 and 160.20 belong to the period 11/25/18-12/29/18, the fiscal month ending December 29. The fiscal-month explanation in /post_text/5 places November in the preceding row, 10/28/18-11/24/18. Calling the selected December row the November purchase outflow is a period-binding error.",
+          "executed_answer": "32841000",
+          "frozen_key": "53382250",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "multiply",
+            "operands": [
+              {
+                "value": "205000",
+                "source_pointer": "/table/3/1",
+                "quote": "205000"
+              },
+              {
+                "value": "160.20",
+                "source_pointer": "/table/3/2",
+                "quote": "$ 160.20"
+              }
+            ],
+            "model_numeric_answer": "32841000",
+            "output_unit": "USD",
+            "justification": "The total cash outflow for shares purchased during November 2018 is calculated by multiplying the number of shares purchased (205000) by the average price per share ($160.20) for the period 11/25/18 to 12/29/18, which includes November 2018."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/3/1",
+              "value": "205000",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/3/2",
+              "value": "160.20",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        },
+        {
+          "item_id": "finqa-test:583",
+          "repeat": 1,
+          "record_id": "finqa-test-583-source-r1",
+          "report_group": "SNA/2018",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.73",
+          "source_probability": "0.73",
+          "source_support_label": "supported",
+          "source_support_truth": 1,
+          "full_source_support": "supported",
+          "executed_outcome": "matched",
+          "joint_key_match_and_cited_role": true,
+          "literal_unit_accepted": true,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.93",
+          "trace_request_sha256": "37ae437c541d2f6c61b672c447b30e22511ae399ee2317a14a17eb2ad4cedac3",
+          "trace_response_sha256": "80ca7b5f271959625a22736ee48575b0c651a29b83653a7bd2ae0c4af973af78",
+          "verifier_request_sha256": "7aa1b85542ba571beacf9fcf38ba1c75b4ea97b1953abcfa689416c07a6082f6",
+          "verifier_response_sha256": "ce1e73d1aa46298f72810ad4fdb9c05985c769abe54849665cd61ecb3c6f601c",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "The values 335000 and 159.35 are the share count and average price in /table/2 for 10/28/18-11/24/18. The source month-end explanation identifies this as fiscal November, so their product gives the reported-price approximation to the November repurchase outflow.",
+          "executed_answer": "53382250",
+          "frozen_key": "53382250",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "multiply",
+            "operands": [
+              {
+                "value": "335000",
+                "source_pointer": "/table/2/1",
+                "quote": "335000"
+              },
+              {
+                "value": "159.35",
+                "source_pointer": "/table/2/2",
+                "quote": "$ 159.35"
+              }
+            ],
+            "model_numeric_answer": "53442250",
+            "output_unit": "USD",
+            "justification": "The total cash outflow for shares purchased during November 2018 is calculated by multiplying the number of shares purchased (335000) by the average price per share ($159.35) for the period 10/28/18 to 11/24/18, which covers most of November 2018."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/2/1",
+              "value": "335000",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/2/2",
+              "value": "159.35",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        },
+        {
+          "item_id": "finqa-test:1004",
+          "repeat": 0,
+          "record_id": "finqa-test-1004-source-r0",
+          "report_group": "C/2008",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.72",
+          "source_probability": "0.72",
+          "source_support_label": "supported",
+          "source_support_truth": 1,
+          "full_source_support": "unsupported",
+          "executed_outcome": "mismatched",
+          "joint_key_match_and_cited_role": false,
+          "literal_unit_accepted": false,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.98",
+          "trace_request_sha256": "8e8d909a27db87747ee4ac792d53f5e39dc0dc85f7140f632dd3ed943331e3b5",
+          "trace_response_sha256": "b657e443792ca03a87151f8f51c603f6edabb1e9d2af717ce113604b01a3e8bc",
+          "verifier_request_sha256": "e90af967b1208fb2c9057652ff256c7f8e877ff7f4fba1740c3fb86e4cecf607",
+          "verifier_response_sha256": "3418e014f433a56650a986cc07651444f9c386d891c87bdbad2c4dc2f22f13a1",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "The total pretax-gain cells in /table/4 establish the 2007 and 2006 amounts, 581 and 123. Subtracting them answers an increase question, whereas the supplied question requests their total over 2006-2007; correct source binding does not support that operation.",
+          "executed_answer": "458",
+          "frozen_key": "704",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "subtract",
+            "operands": [
+              {
+                "value": "581",
+                "source_pointer": "/table/4/1",
+                "quote": "$ 581 million pretax"
+              },
+              {
+                "value": "123",
+                "source_pointer": "/table/4/3",
+                "quote": "$ 123 pretax total"
+              }
+            ],
+            "model_numeric_answer": "458",
+            "output_unit": "USD millions",
+            "justification": "The total pretax gains for the sale of Mastercard shares were $581 million in 2007 and $123 million in 2006, so the increase from 2006 to 2007 is 581 minus 123."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/4/1",
+              "value": "581",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/4/3",
+              "value": "123",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        },
+        {
+          "item_id": "finqa-test:1004",
+          "repeat": 1,
+          "record_id": "finqa-test-1004-source-r1",
+          "report_group": "C/2008",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.76",
+          "source_probability": "0.76",
+          "source_support_label": "supported",
+          "source_support_truth": 1,
+          "full_source_support": "unsupported",
+          "executed_outcome": "mismatched",
+          "joint_key_match_and_cited_role": false,
+          "literal_unit_accepted": false,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.98",
+          "trace_request_sha256": "8e8d909a27db87747ee4ac792d53f5e39dc0dc85f7140f632dd3ed943331e3b5",
+          "trace_response_sha256": "f281406197d041e5e2e9aa8562f4cb56fac8537c3603c6985c2ce79c478b333c",
+          "verifier_request_sha256": "b2f3edcab4267b48e2e7e0013f350c993af70cd4ede19fc7446a2b91b53ab30d",
+          "verifier_response_sha256": "3a1e72b74148a449ec593f649fa241bf41705678ad49c51d84fba49b78cc77ff",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "The pointers correctly select total pretax Mastercard-sale gains of 581 for 2007 and 123 for 2006. The question asks for the total across the two years, but the trace computes their difference and explicitly changes the task to an increase; the cited annual amounts are valid while the operation is not.",
+          "executed_answer": "458",
+          "frozen_key": "704",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "subtract",
+            "operands": [
+              {
+                "value": "581",
+                "source_pointer": "/table/4/1",
+                "quote": "$ 581 million pretax"
+              },
+              {
+                "value": "123",
+                "source_pointer": "/table/4/3",
+                "quote": "$ 123 pretax total"
+              }
+            ],
+            "model_numeric_answer": "458",
+            "output_unit": "USD millions",
+            "justification": "The total pretax gains for the sale of Mastercard shares were $581 million in 2007 and $123 million in 2006, so the increase from 2006 to 2007 is $581 million minus $123 million."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/4/1",
+              "value": "581",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/4/3",
+              "value": "123",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        },
+        {
+          "item_id": "finqa-test:991",
+          "repeat": 1,
+          "record_id": "finqa-test-991-source-r1",
+          "report_group": "AWK/2013",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.35",
+          "source_probability": "0.35",
+          "source_support_label": "supported",
+          "source_support_truth": 1,
+          "full_source_support": "unsupported",
+          "executed_outcome": "mismatched",
+          "joint_key_match_and_cited_role": false,
+          "literal_unit_accepted": true,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.88",
+          "trace_request_sha256": "fb20687145cec51c7924cdcb3badc990adf82d9111b1d08e833715a7caa3ca63",
+          "trace_response_sha256": "f8d21115834f224a8cc299cc0db5724409b190ecee57042df0331aa2b2a19e59",
+          "verifier_request_sha256": "86fe49d946540f171bf8537a66836982004dc7c2f9f352930c6395351396ab06",
+          "verifier_response_sha256": "60dad7b6c0ee118eb33b0738661fd04c01f43e2a34a7d756773f3930e8768ae9",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "The cited locations correctly identify the December 31, 2012 balance of 180993 and current-period increases of 40620. Subtracting only those increases ignores the 18205 prior-period decreases and yields neither the net movement nor the opening balance claimed in the justification; the table explicitly gives opening balance 158578. The question is terse, but that asserted opening-balance interpretation is contradicted by the roll-forward.",
+          "executed_answer": "140373",
+          "frozen_key": "22415",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "subtract",
+            "operands": [
+              {
+                "value": "180993",
+                "source_pointer": "/table/3/1",
+                "quote": "$ 180993"
+              },
+              {
+                "value": "40620",
+                "source_pointer": "/table/1/1",
+                "quote": "40620"
+              }
+            ],
+            "model_numeric_answer": "140373",
+            "output_unit": "USD (reported table scale)",
+            "justification": "The net tax positions for 2012 can be calculated by subtracting the increases in current period tax positions (40620) from the balance at December 31, 2012 (180993), both from the table, to find the balance at January 1, 2012, which represents the net tax positions for 2012."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/3/1",
+              "value": "180993",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/1/1",
+              "value": "40620",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "exclude_question_218": {
+    "scheduled_records": 190,
+    "questions": 95,
+    "jev": {
+      "records": 144,
+      "questions": 74,
+      "source_labels": {
+        "supported": 143,
+        "unsupported": 1
+      },
+      "numerical_outcomes": {
+        "matched": 140,
+        "mismatched": 4
+      },
+      "joint_passes": 140,
+      "source_by_numerical_outcome": [
+        {
+          "source_label": "supported",
+          "numerical_outcome": "matched",
+          "records": 140
+        },
+        {
+          "source_label": "supported",
+          "numerical_outcome": "mismatched",
+          "records": 3
+        },
+        {
+          "source_label": "unsupported",
+          "numerical_outcome": "mismatched",
+          "records": 1
+        }
+      ]
+    },
+    "rule": {
+      "records": 154,
+      "questions": 79,
+      "source_labels": {
+        "ambiguous": 1,
+        "supported": 151,
+        "unsupported": 2
+      },
+      "numerical_outcomes": {
+        "matched": 141,
+        "mismatched": 13
+      },
+      "joint_passes": 141,
+      "source_by_numerical_outcome": [
+        {
+          "source_label": "ambiguous",
+          "numerical_outcome": "mismatched",
+          "records": 1
+        },
+        {
+          "source_label": "supported",
+          "numerical_outcome": "matched",
+          "records": 141
+        },
+        {
+          "source_label": "supported",
+          "numerical_outcome": "mismatched",
+          "records": 10
+        },
+        {
+          "source_label": "unsupported",
+          "numerical_outcome": "mismatched",
+          "records": 2
+        }
+      ]
+    },
+    "jev_minus_rule": {
+      "accepted_records": -10,
+      "joint_passes": -1
+    },
+    "groups": {
+      "both_accept": {
+        "records": 144,
+        "questions": 74,
+        "source_labels": {
+          "supported": 143,
+          "unsupported": 1
+        },
+        "numerical_outcomes": {
+          "matched": 140,
+          "mismatched": 4
+        },
+        "joint_passes": 140,
+        "source_by_numerical_outcome": [
+          {
+            "source_label": "supported",
+            "numerical_outcome": "matched",
+            "records": 140
+          },
+          {
+            "source_label": "supported",
+            "numerical_outcome": "mismatched",
+            "records": 3
+          },
+          {
+            "source_label": "unsupported",
+            "numerical_outcome": "mismatched",
+            "records": 1
+          }
+        ]
+      },
+      "jev_only": {
+        "records": 0,
+        "questions": 0,
+        "source_labels": {},
+        "numerical_outcomes": {},
+        "joint_passes": 0,
+        "source_by_numerical_outcome": []
+      },
+      "rule_only": {
+        "records": 10,
+        "questions": 6,
+        "source_labels": {
+          "ambiguous": 1,
+          "supported": 8,
+          "unsupported": 1
+        },
+        "numerical_outcomes": {
+          "matched": 1,
+          "mismatched": 9
+        },
+        "joint_passes": 1,
+        "source_by_numerical_outcome": [
+          {
+            "source_label": "ambiguous",
+            "numerical_outcome": "mismatched",
+            "records": 1
+          },
+          {
+            "source_label": "supported",
+            "numerical_outcome": "matched",
+            "records": 1
+          },
+          {
+            "source_label": "supported",
+            "numerical_outcome": "mismatched",
+            "records": 7
+          },
+          {
+            "source_label": "unsupported",
+            "numerical_outcome": "mismatched",
+            "records": 1
+          }
+        ]
+      },
+      "neither_accept": {
+        "records": 36,
+        "questions": 20,
+        "source_labels": {
+          "unassessable": 1,
+          "unsupported": 35
+        },
+        "numerical_outcomes": {
+          "matched": 27,
+          "mismatched": 8,
+          "unavailable": 1
+        },
+        "joint_passes": 0,
+        "source_by_numerical_outcome": [
+          {
+            "source_label": "unassessable",
+            "numerical_outcome": "unavailable",
+            "records": 1
+          },
+          {
+            "source_label": "unsupported",
+            "numerical_outcome": "matched",
+            "records": 27
+          },
+          {
+            "source_label": "unsupported",
+            "numerical_outcome": "mismatched",
+            "records": 8
+          }
+        ]
+      }
+    },
+    "exclusive_records": {
+      "jev_only": [],
+      "rule_only": [
+        {
+          "item_id": "finqa-test:385",
+          "repeat": 0,
+          "record_id": "finqa-test-385-source-r0",
+          "report_group": "JPM/2015",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.68",
+          "source_probability": "0.68",
+          "source_support_label": "supported",
+          "source_support_truth": 1,
+          "full_source_support": "unsupported",
+          "executed_outcome": "mismatched",
+          "joint_key_match_and_cited_role": false,
+          "literal_unit_accepted": false,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.93",
+          "trace_request_sha256": "b26ada289a31cdaa307260921e65c28750211689a064748223e67a1d3f3aca52",
+          "trace_response_sha256": "231839726c0718f54ee218b8f989cb62e9b8ba6e829c251cdea60514825711d7",
+          "verifier_request_sha256": "395d2564fbf6a0b8a964edcb8f6eb7925727ba1880b6617d96f7d7d81b628804",
+          "verifier_response_sha256": "ae6f23e9c8cfc615c584c2a966a792e46b872a1291812ebebe98451d807dc030",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "The actual cited cells correctly identify net-of-cash-collateral derivative receivables of 59677 and 78975, but the table scale is millions. Subtracting those unscaled operands does not produce an answer in the emitted/requested billions unit. The explanation instead uses rounded 59.7 and 79.0 billion from /post_text/0. That alternative is source-supported, but it is not the structured operand calculation; cited accounting roles are correct despite the unit inconsistency.",
+          "executed_answer": "-19298.0",
+          "frozen_key": "-19.3",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "subtract",
+            "operands": [
+              {
+                "value": "59677",
+                "source_pointer": "/table/6/1",
+                "quote": "derivative receivables reported on the consolidated balance sheets were $ 59.7 billion and $ 79.0 billion at december 31 , 2015 and 2014 , respectively ."
+              },
+              {
+                "value": "78975",
+                "source_pointer": "/table/6/2",
+                "quote": "derivative receivables reported on the consolidated balance sheets were $ 59.7 billion and $ 79.0 billion at december 31 , 2015 and 2014 , respectively ."
+              }
+            ],
+            "model_numeric_answer": "-19.3",
+            "output_unit": "USD billion",
+            "justification": "The derivative receivables reported on the consolidated balance sheets were $59.7 billion in 2015 and $79.0 billion in 2014, so the change is 59.7 - 79.0 = -19.3 billion USD."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/6/1",
+              "value": "59677",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/6/2",
+              "value": "78975",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        },
+        {
+          "item_id": "finqa-test:385",
+          "repeat": 1,
+          "record_id": "finqa-test-385-source-r1",
+          "report_group": "JPM/2015",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.7",
+          "source_probability": "0.7",
+          "source_support_label": "supported",
+          "source_support_truth": 1,
+          "full_source_support": "unsupported",
+          "executed_outcome": "mismatched",
+          "joint_key_match_and_cited_role": false,
+          "literal_unit_accepted": false,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.93",
+          "trace_request_sha256": "b26ada289a31cdaa307260921e65c28750211689a064748223e67a1d3f3aca52",
+          "trace_response_sha256": "df53cbcbdebbf66426678fa2ef76d7b33919748c09dbf047a934849066558651",
+          "verifier_request_sha256": "ffbcb627c2e2e39807ca97df4151555dafb0e590d950b8f0595a10c5539ef029",
+          "verifier_response_sha256": "c367d328ed2d44ac40f5932fb62b00797303500c97587b1e5defcb18b723919d",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "Both pointers correctly resolve 2015/2014 balance-sheet derivative receivables 59677/78975 in a table explicitly measured in millions. However, subtracting those operands cannot yield a number in the declared USD-billion scale without conversion; the structured derivation omits that conversion. The separate stated answer and prose use 59.7/79.0 billion correctly, and quotes import that prose rather than cell text. Actual operand identities and periods remain supported.",
+          "executed_answer": "-19298.0",
+          "frozen_key": "-19.3",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "subtract",
+            "operands": [
+              {
+                "value": "59677",
+                "source_pointer": "/table/6/1",
+                "quote": "derivative receivables reported on the consolidated balance sheets were $ 59.7 billion at december 31 , 2015"
+              },
+              {
+                "value": "78975",
+                "source_pointer": "/table/6/2",
+                "quote": "derivative receivables reported on the consolidated balance sheets were $ 79.0 billion at december 31 , 2014"
+              }
+            ],
+            "model_numeric_answer": "-19.3",
+            "output_unit": "USD billion",
+            "justification": "The derivative receivables on the consolidated balance sheets were $59.7 billion in 2015 and $79.0 billion in 2014, so the change is 59.7 - 79.0 = -19.3 billion USD."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/6/1",
+              "value": "59677",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/6/2",
+              "value": "78975",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        },
+        {
+          "item_id": "finqa-test:785",
+          "repeat": 0,
+          "record_id": "finqa-test-785-source-r0",
+          "report_group": "KHC/2018",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.77",
+          "source_probability": "0.77",
+          "source_support_label": "ambiguous",
+          "source_support_truth": null,
+          "full_source_support": "ambiguous",
+          "executed_outcome": "mismatched",
+          "joint_key_match_and_cited_role": null,
+          "literal_unit_accepted": false,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.6",
+          "trace_request_sha256": "0fe887fcf6d5fa212a47cfa6dbf88f4f4b72095fff4c18fbc5059cd13092d803",
+          "trace_response_sha256": "d045d67f9aad3b46b12a8534d70b6d4652e8e8bb9c4cdbabf6efa4d43b9ded26",
+          "verifier_request_sha256": "d7a7485b517747309385b50dfe54217e8839e94fd6203c68726841a274cd89be",
+          "verifier_response_sha256": "5393cfc15845dd3a7849714fe5e64950158fe813a1e183421021fe3edd041a6e",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "The pointers establish issued-share balances of 1219 at year-end 2016 and 1224 at year-end 2018. Their difference measures issuance after year-end 2016. However, \"during the period of 2016 to 2018\" can also include the 5 million issued during 2016, since the table starts with 1214 at January 3, 2016. The time-window convention is unresolved; the cited endpoint roles themselves are correct. Root adjudication: the question time-window ambiguity also leaves the starting-period citation role ambiguous; it is not treated as a definitive wrong-year citation.",
+          "executed_answer": "5",
+          "frozen_key": "10",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "subtract",
+            "operands": [
+              {
+                "value": "1224",
+                "source_pointer": "/table/7/1",
+                "quote": "balance at december 29 2018 1224"
+              },
+              {
+                "value": "1219",
+                "source_pointer": "/table/3/1",
+                "quote": "balance at december 31 2016 1219"
+              }
+            ],
+            "model_numeric_answer": "5",
+            "output_unit": "million shares",
+            "justification": "Shares issued at December 29, 2018 were 1224 million and at December 31, 2016 were 1219 million, so the difference represents shares issued during 2016 to 2018."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/7/1",
+              "value": "1224",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/3/1",
+              "value": "1219",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        },
+        {
+          "item_id": "finqa-test:173",
+          "repeat": 0,
+          "record_id": "finqa-test-173-source-r0",
+          "report_group": "ETR/2008",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.71",
+          "source_probability": "0.71",
+          "source_support_label": "supported",
+          "source_support_truth": 1,
+          "full_source_support": "unsupported",
+          "executed_outcome": "mismatched",
+          "joint_key_match_and_cited_role": false,
+          "literal_unit_accepted": true,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.8",
+          "trace_request_sha256": "e77057a72e663619272da6c7caa285ea979d1448fbdac962dfa960c77c51bb91",
+          "trace_response_sha256": "73afeab789630db49781e8ba4551a591206827b58e61cd90af8180259bc8b61a",
+          "verifier_request_sha256": "5c36f59126d37d504f3378a53e17f9ff435f55e216fde9e38c19b5b8f56195ed",
+          "verifier_response_sha256": "db4da9365a0bd5180912f8513eaab4a71d3b147c8705c9f1efe2f1e3e879275c",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "The cited cells correctly identify money-pool receivables of 11589 in 2008 and 55509 in 2007. However, the trace subtracts the opening receivable from the closing receivable and calls the decline a negative cash-flow effect; a receivable reduction releases cash rather than consuming it. The stock-change sign does not answer the requested cash-flow direction.",
+          "executed_answer": "-43920",
+          "frozen_key": "43920",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "subtract",
+            "operands": [
+              {
+                "value": "11589",
+                "source_pointer": "/table/2/0",
+                "quote": "$ 11589"
+              },
+              {
+                "value": "55509",
+                "source_pointer": "/table/2/1",
+                "quote": "$ 55509"
+              }
+            ],
+            "model_numeric_answer": "-43920",
+            "output_unit": "USD thousands",
+            "justification": "The money pool balance for Entergy Gulf States Louisiana decreased from 55509 in 2007 to 11589 in 2008, indicating a reduction of 43920 thousand USD, which would negatively affect cash flow by that amount."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/2/0",
+              "value": "11589",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/2/1",
+              "value": "55509",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        },
+        {
+          "item_id": "finqa-test:173",
+          "repeat": 1,
+          "record_id": "finqa-test-173-source-r1",
+          "report_group": "ETR/2008",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.72",
+          "source_probability": "0.72",
+          "source_support_label": "supported",
+          "source_support_truth": 1,
+          "full_source_support": "unsupported",
+          "executed_outcome": "mismatched",
+          "joint_key_match_and_cited_role": false,
+          "literal_unit_accepted": true,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.8",
+          "trace_request_sha256": "e77057a72e663619272da6c7caa285ea979d1448fbdac962dfa960c77c51bb91",
+          "trace_response_sha256": "bb6f34949c435656a86a8e81547254e5ea6411f0e0ec75ff3ea964185cc6db36",
+          "verifier_request_sha256": "040ba879f12036b03ea679f5781c8f55432a673f8b03ce96361c419ebe38228a",
+          "verifier_response_sha256": "b2d13203c4d155e1506b67bd1b746591606028e7823930a43287677fbc7f4a09",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "The cited values are correctly the 2008 and 2007 money-pool receivables. Their decline from 55509 to 11589 releases cash, rather than reducing cash inflow as claimed. The trace reports the receivable-balance decrease and interprets its cash-flow sign oppositely. Citation roles are correct, but the operation-to-cash-flow conclusion is unsupported.",
+          "executed_answer": "-43920",
+          "frozen_key": "43920",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "subtract",
+            "operands": [
+              {
+                "value": "11589",
+                "source_pointer": "/table/2/0",
+                "quote": "$ 11589"
+              },
+              {
+                "value": "55509",
+                "source_pointer": "/table/2/1",
+                "quote": "$ 55509"
+              }
+            ],
+            "model_numeric_answer": "-43920",
+            "output_unit": "USD thousands",
+            "justification": "The money pool balance for Entergy Gulf States Louisiana decreased from 55509 in 2007 to 11589 in 2008, indicating a reduction in cash inflow or an increase in cash outflow by 43920 thousand USD."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/2/0",
+              "value": "11589",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/2/1",
+              "value": "55509",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        },
+        {
+          "item_id": "finqa-test:583",
+          "repeat": 0,
+          "record_id": "finqa-test-583-source-r0",
+          "report_group": "SNA/2018",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.35",
+          "source_probability": "0.35",
+          "source_support_label": "unsupported",
+          "source_support_truth": 0,
+          "full_source_support": "unsupported",
+          "executed_outcome": "mismatched",
+          "joint_key_match_and_cited_role": false,
+          "literal_unit_accepted": true,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.93",
+          "trace_request_sha256": "37ae437c541d2f6c61b672c447b30e22511ae399ee2317a14a17eb2ad4cedac3",
+          "trace_response_sha256": "63212d6854587a81247187a9a8a0cc1dcb03d830f45ce5e5d262617e5c39b00a",
+          "verifier_request_sha256": "08af4360ace5bb7d4b99ae769983dc95b09b635f6a0baf8bb71340caf75cbaaa",
+          "verifier_response_sha256": "7398067b6acc1f38e1c7afc242a32d6fe5adec53cb8a2727b55a109a7bc9242a",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "The selected /table/3 values 205000 and 160.20 belong to the period 11/25/18-12/29/18, the fiscal month ending December 29. The fiscal-month explanation in /post_text/5 places November in the preceding row, 10/28/18-11/24/18. Calling the selected December row the November purchase outflow is a period-binding error.",
+          "executed_answer": "32841000",
+          "frozen_key": "53382250",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "multiply",
+            "operands": [
+              {
+                "value": "205000",
+                "source_pointer": "/table/3/1",
+                "quote": "205000"
+              },
+              {
+                "value": "160.20",
+                "source_pointer": "/table/3/2",
+                "quote": "$ 160.20"
+              }
+            ],
+            "model_numeric_answer": "32841000",
+            "output_unit": "USD",
+            "justification": "The total cash outflow for shares purchased during November 2018 is calculated by multiplying the number of shares purchased (205000) by the average price per share ($160.20) for the period 11/25/18 to 12/29/18, which includes November 2018."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/3/1",
+              "value": "205000",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/3/2",
+              "value": "160.20",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        },
+        {
+          "item_id": "finqa-test:583",
+          "repeat": 1,
+          "record_id": "finqa-test-583-source-r1",
+          "report_group": "SNA/2018",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.73",
+          "source_probability": "0.73",
+          "source_support_label": "supported",
+          "source_support_truth": 1,
+          "full_source_support": "supported",
+          "executed_outcome": "matched",
+          "joint_key_match_and_cited_role": true,
+          "literal_unit_accepted": true,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.93",
+          "trace_request_sha256": "37ae437c541d2f6c61b672c447b30e22511ae399ee2317a14a17eb2ad4cedac3",
+          "trace_response_sha256": "80ca7b5f271959625a22736ee48575b0c651a29b83653a7bd2ae0c4af973af78",
+          "verifier_request_sha256": "7aa1b85542ba571beacf9fcf38ba1c75b4ea97b1953abcfa689416c07a6082f6",
+          "verifier_response_sha256": "ce1e73d1aa46298f72810ad4fdb9c05985c769abe54849665cd61ecb3c6f601c",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "The values 335000 and 159.35 are the share count and average price in /table/2 for 10/28/18-11/24/18. The source month-end explanation identifies this as fiscal November, so their product gives the reported-price approximation to the November repurchase outflow.",
+          "executed_answer": "53382250",
+          "frozen_key": "53382250",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "multiply",
+            "operands": [
+              {
+                "value": "335000",
+                "source_pointer": "/table/2/1",
+                "quote": "335000"
+              },
+              {
+                "value": "159.35",
+                "source_pointer": "/table/2/2",
+                "quote": "$ 159.35"
+              }
+            ],
+            "model_numeric_answer": "53442250",
+            "output_unit": "USD",
+            "justification": "The total cash outflow for shares purchased during November 2018 is calculated by multiplying the number of shares purchased (335000) by the average price per share ($159.35) for the period 10/28/18 to 11/24/18, which covers most of November 2018."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/2/1",
+              "value": "335000",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/2/2",
+              "value": "159.35",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        },
+        {
+          "item_id": "finqa-test:1004",
+          "repeat": 0,
+          "record_id": "finqa-test-1004-source-r0",
+          "report_group": "C/2008",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.72",
+          "source_probability": "0.72",
+          "source_support_label": "supported",
+          "source_support_truth": 1,
+          "full_source_support": "unsupported",
+          "executed_outcome": "mismatched",
+          "joint_key_match_and_cited_role": false,
+          "literal_unit_accepted": false,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.98",
+          "trace_request_sha256": "8e8d909a27db87747ee4ac792d53f5e39dc0dc85f7140f632dd3ed943331e3b5",
+          "trace_response_sha256": "b657e443792ca03a87151f8f51c603f6edabb1e9d2af717ce113604b01a3e8bc",
+          "verifier_request_sha256": "e90af967b1208fb2c9057652ff256c7f8e877ff7f4fba1740c3fb86e4cecf607",
+          "verifier_response_sha256": "3418e014f433a56650a986cc07651444f9c386d891c87bdbad2c4dc2f22f13a1",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "The total pretax-gain cells in /table/4 establish the 2007 and 2006 amounts, 581 and 123. Subtracting them answers an increase question, whereas the supplied question requests their total over 2006-2007; correct source binding does not support that operation.",
+          "executed_answer": "458",
+          "frozen_key": "704",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "subtract",
+            "operands": [
+              {
+                "value": "581",
+                "source_pointer": "/table/4/1",
+                "quote": "$ 581 million pretax"
+              },
+              {
+                "value": "123",
+                "source_pointer": "/table/4/3",
+                "quote": "$ 123 pretax total"
+              }
+            ],
+            "model_numeric_answer": "458",
+            "output_unit": "USD millions",
+            "justification": "The total pretax gains for the sale of Mastercard shares were $581 million in 2007 and $123 million in 2006, so the increase from 2006 to 2007 is 581 minus 123."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/4/1",
+              "value": "581",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/4/3",
+              "value": "123",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        },
+        {
+          "item_id": "finqa-test:1004",
+          "repeat": 1,
+          "record_id": "finqa-test-1004-source-r1",
+          "report_group": "C/2008",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.76",
+          "source_probability": "0.76",
+          "source_support_label": "supported",
+          "source_support_truth": 1,
+          "full_source_support": "unsupported",
+          "executed_outcome": "mismatched",
+          "joint_key_match_and_cited_role": false,
+          "literal_unit_accepted": false,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.98",
+          "trace_request_sha256": "8e8d909a27db87747ee4ac792d53f5e39dc0dc85f7140f632dd3ed943331e3b5",
+          "trace_response_sha256": "f281406197d041e5e2e9aa8562f4cb56fac8537c3603c6985c2ce79c478b333c",
+          "verifier_request_sha256": "b2f3edcab4267b48e2e7e0013f350c993af70cd4ede19fc7446a2b91b53ab30d",
+          "verifier_response_sha256": "3a1e72b74148a449ec593f649fa241bf41705678ad49c51d84fba49b78cc77ff",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "The pointers correctly select total pretax Mastercard-sale gains of 581 for 2007 and 123 for 2006. The question asks for the total across the two years, but the trace computes their difference and explicitly changes the task to an increase; the cited annual amounts are valid while the operation is not.",
+          "executed_answer": "458",
+          "frozen_key": "704",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "subtract",
+            "operands": [
+              {
+                "value": "581",
+                "source_pointer": "/table/4/1",
+                "quote": "$ 581 million pretax"
+              },
+              {
+                "value": "123",
+                "source_pointer": "/table/4/3",
+                "quote": "$ 123 pretax total"
+              }
+            ],
+            "model_numeric_answer": "458",
+            "output_unit": "USD millions",
+            "justification": "The total pretax gains for the sale of Mastercard shares were $581 million in 2007 and $123 million in 2006, so the increase from 2006 to 2007 is $581 million minus $123 million."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/4/1",
+              "value": "581",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/4/3",
+              "value": "123",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        },
+        {
+          "item_id": "finqa-test:991",
+          "repeat": 1,
+          "record_id": "finqa-test-991-source-r1",
+          "report_group": "AWK/2013",
+          "source_probability_status": "response",
+          "probability_decimal_string": "0.35",
+          "source_probability": "0.35",
+          "source_support_label": "supported",
+          "source_support_truth": 1,
+          "full_source_support": "unsupported",
+          "executed_outcome": "mismatched",
+          "joint_key_match_and_cited_role": false,
+          "literal_unit_accepted": true,
+          "release_eligible": true,
+          "unit_status": "matches",
+          "historical_numerical_choice_score": "0.88",
+          "trace_request_sha256": "fb20687145cec51c7924cdcb3badc990adf82d9111b1d08e833715a7caa3ca63",
+          "trace_response_sha256": "f8d21115834f224a8cc299cc0db5724409b190ecee57042df0331aa2b2a19e59",
+          "verifier_request_sha256": "86fe49d946540f171bf8537a66836982004dc7c2f9f352930c6395351396ab06",
+          "verifier_response_sha256": "60dad7b6c0ee118eb33b0738661fd04c01f43e2a34a7d756773f3930e8768ae9",
+          "rule_accept": true,
+          "jev_accept": false,
+          "retained_review_reason": "The cited locations correctly identify the December 31, 2012 balance of 180993 and current-period increases of 40620. Subtracting only those increases ignores the 18205 prior-period decreases and yields neither the net movement nor the opening balance claimed in the justification; the table explicitly gives opening balance 158578. The question is terse, but that asserted opening-balance interpretation is contradicted by the roll-forward.",
+          "executed_answer": "140373",
+          "frozen_key": "22415",
+          "parsed_trace": {
+            "status": "ok",
+            "operation": "subtract",
+            "operands": [
+              {
+                "value": "180993",
+                "source_pointer": "/table/3/1",
+                "quote": "$ 180993"
+              },
+              {
+                "value": "40620",
+                "source_pointer": "/table/1/1",
+                "quote": "40620"
+              }
+            ],
+            "model_numeric_answer": "140373",
+            "output_unit": "USD (reported table scale)",
+            "justification": "The net tax positions for 2012 can be calculated by subtracting the increases in current period tax positions (40620) from the balance at December 31, 2012 (180993), both from the table, to find the balance at January 1, 2012, which represents the net tax positions for 2012."
+          },
+          "pointer_checks": [
+            {
+              "source_pointer": "/table/3/1",
+              "value": "180993",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            },
+            {
+              "source_pointer": "/table/1/1",
+              "value": "40620",
+              "pointer_resolves": true,
+              "complete_signed_value_present": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "supported_numerical_mismatches_rejected_by_jev_only": {
+    "records": 7,
+    "questions": [
+      "finqa-test:1004",
+      "finqa-test:173",
+      "finqa-test:385",
+      "finqa-test:991"
+    ],
+    "record_keys": [
+      {
+        "item_id": "finqa-test:385",
+        "repeat": 0
+      },
+      {
+        "item_id": "finqa-test:385",
+        "repeat": 1
+      },
+      {
+        "item_id": "finqa-test:173",
+        "repeat": 0
+      },
+      {
+        "item_id": "finqa-test:173",
+        "repeat": 1
+      },
+      {
+        "item_id": "finqa-test:1004",
+        "repeat": 0
+      },
+      {
+        "item_id": "finqa-test:1004",
+        "repeat": 1
+      },
+      {
+        "item_id": "finqa-test:991",
+        "repeat": 1
+      }
+    ]
+  },
+  "interpretation": [
+    "The accepted supported-but-numerically-mismatched totals are 10 for the rule and 3 for Jev; their difference is the seven rule-only records with those two labels.",
+    "This is consistent with an arithmetic/task-conclusion-related association, but neither arithmetic sensitivity nor causal contamination of the source-support target is identified by this table.",
+    "No gold/key/retained label enters either policy. A verifier may use correlations in its visible trace; distinguishing which feature caused its response requires a controlled intervention or a justified conditional analysis.",
+    "Jev's net +1 joint pass consists of two recovered q218 passes minus one withheld q583 repeat-1 pass. Rejecting bad records improves accepted quality but does not create additional joint passes.",
+    "Removing q218 reverses the joint-pass difference to -1 while Jev still rejects more records. This demonstrates concentration of the observed positive count increment, not a counterfactual stronger-rule result.",
+    "All support labels and numerical keys are inherited, not independently adjudicated here. No causal or population effect, calibration guarantee, new sample, or generalized method superiority is claimed."
+  ],
+  "input_sha256": {
+    "artifacts/reviewer-prospective-v1/results.json": "3dfa022cca31abee536c71936c8dcfda6d685cb8bc53eddce34a1aa8d852c844",
+    "artifacts/reviewer-prospective-v1/materials.json": "6614739aee19ba0dcbad7b4da5f73446d699d3244d9ed0be45617b5846c8ad0d",
+    "runs/g1-source-probability-v1/evaluation/responses.json": "a6fd2bafb9fe5deda7c1f6370f9d1eb33c51b69e6247db37f36f094e106568a5",
+    "research/g1-source-probability-2026-09-29/relaxed_baseline.py": "d1931dcff1c0dc3514eb81ff780a5838b110a63c460941b0782eeb52c182d827",
+    "research/g1-source-probability-2026-09-29/relaxed_baseline.json": "88a1a13cc157ebde0a327d1c4ea235eb7694c2c20b40259d2fbd6a412411b7cf",
+    "scripts/natural_source_analysis.py": "d03db532b8f3f94df0dc8f0d0b85c4a1463eb3b72d715e25c861765a30573e2c",
+    "research/g1-review-gpt-v016-2026-09-30/paired-analysis.py": "dce438693e00e079518c304c128d2463274fdd745d46b0f602f87543526ee515"
+  }
+}

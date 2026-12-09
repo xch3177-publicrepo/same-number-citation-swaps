@@ -1,21 +1,28 @@
 # Same-Number Citation Swaps
 
-This repository hosts a portable Git mirror of the v1.0.0 reproducibility artifact for *Same-Number Citation Swaps: Stress-Testing Jev as a Financial Evidence Judge*. The 205 archived files include saved model outputs, citation judgments, analysis scripts, the verification manifest, and the authors’ attribution and license notices. [Paper on arXiv](https://arxiv.org/abs/2610.08675) · [Original ZIP on Zenodo](https://doi.org/10.5281/zenodo.23178217)
+This repository mirrors version 1.0.0 of the experimental supplement for *Same-Number Citation Swaps: Stress-Testing Jev as a Financial Evidence Judge*. It contains the saved model outputs, source judgments and analysis scripts used to evaluate citations in financial calculations. [Paper on arXiv](https://arxiv.org/abs/2610.08675) · [Published supplement on Zenodo](https://doi.org/10.5281/zenodo.23178217)
 
-## Download and verify
+[Browse the extracted supplement](artifact/README.md) for the mapping from the paper's tables and figures to their source files. The [original ZIP](downloads/Agenthon_same-number-citation-swaps_CR8_experiment-package.zip) preserves the published bytes. Preparation notes in the extracted supplement reflect its status before the Zenodo deposit.
 
-[Download the Git bundle](https://github.com/xch3177-publicrepo/same-number-citation-swaps/raw/refs/heads/main/same-number-citation-swaps.bundle). In the folder where you saved it, run:
+## Browse the code and data
+
+| Paper result | Files |
+| --- | --- |
+| Tables 1 and 3 | [FinQA records, model traces and policy outcomes](artifact/artifacts/reviewer-prospective-v1/) |
+| Table 2 | [Saved source judgments](artifact/runs/g1-source-probability-v1/evaluation/) and [analysis code](artifact/scripts/natural_source_analysis.py) |
+| Figures 1 and 2 | [Same-number citation swaps and column-header experiments](artifact/artifacts/reviewer-source-verification-v0.17/) |
+| Figure 3 | [36-page follow-up, reviewer labels and sensitivity analysis](artifact/artifacts/reviewer-source-verification-v0.18.2/) |
+
+[Verification script](artifact/verify_release.py) · [Offline Git bundle](same-number-citation-swaps.bundle)
+
+## Verify the results offline
+
+From the repository root, run the bundled verifier with Python 3.10 or later. It uses the standard library to check the file inventory and checksums and reproduce the saved analyses.
 
 ```sh
-git clone ./same-number-citation-swaps.bundle citation-swaps-v1
-cd citation-swaps-v1
 python3 -B artifact/verify_release.py
 ```
 
-The clone contains the browsable files in `artifact/` and the original Zenodo ZIP in `downloads/`. The verifier checks the files and reproduces the saved analyses offline with Python 3.10 or later. See `artifact/README.md` for the mapping to the paper's tables and figures. Attribution and licenses are in `artifact/AUTHORS.json` and `artifact/LICENSE.md`.
+The published ZIP has SHA-256 `aa25ae2423c503477e4beb9fd71ddc99706727689121648c8268fa917accdbb2`.
 
-| Item | Verification value |
-| --- | --- |
-| Git commit inside the bundle | `49e5ba82b77ff9fcdc07430d9645c045982c2532` |
-| Git bundle SHA-256 | `a0c307e8d817a6336b2ed165c35ad65fd7c4bdf6985d933d3e94d4af16d053a2` |
-| Original Zenodo ZIP SHA-256 | `aa25ae2423c503477e4beb9fd71ddc99706727689121648c8268fa917accdbb2` |
+The supplement includes the authors' attribution and the licensing terms for code, data, documentation and third-party material. [Authors](artifact/AUTHORS.json) · [Licenses](artifact/LICENSE.md)

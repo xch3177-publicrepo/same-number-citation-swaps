@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Prospective offline answer-release audit record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "question_id",
+    "policy_id",
+    "condition",
+    "primary_outcome",
+    "released_outcome",
+    "transition",
+    "consulted",
+    "numerical_available",
+    "cited_identity",
+    "full_source_support",
+    "evaluation_use",
+    "annotation_origin"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "question_id": {
+      "type": "string"
+    },
+    "policy_id": {
+      "type": "string"
+    },
+    "condition": {
+      "type": "string"
+    },
+    "primary_outcome": {
+      "enum": [
+        "matched",
+        "mismatched",
+        "unavailable"
+      ]
+    },
+    "released_outcome": {
+      "enum": [
+        "matched",
+        "mismatched",
+        "unavailable"
+      ]
+    },
+    "transition": {
+      "enum": [
+        "correction",
+        "regression",
+        "other"
+      ]
+    },
+    "consulted": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "numerical_available": {
+      "type": "boolean"
+    },
+    "cited_identity": {
+      "enum": [
+        "supported",
+        "unsupported",
+        "ambiguous",
+        "unassessable",
+        "not_assessed"
+      ]
+    },
+    "full_source_support": {
+      "enum": [
+        "supported",
+        "unsupported",
+        "ambiguous",
+        "unassessable",
+        "not_assessed"
+      ]
+    },
+    "evaluation_use": {
+      "const": "fresh_sample_fixed_design_offline_replay"
+    },
+    "annotation_origin": {
+      "const": "saved_reference_and_offline_assistant_review"
+    }
+  }
+}
